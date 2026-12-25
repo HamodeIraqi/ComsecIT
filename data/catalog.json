@@ -4,7 +4,9 @@
       "name": "OpenAI",
       "category": "ai",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "نماذج GPT وChatGPT وواجهات البرمجة والوكلاء الذكيين",
+      "focus_ku": "مۆدێلەکانی GPT و ChatGPT و API و بریکارە زیرەکەکان",
       "website": "https://openai.com/",
       "contact": "https://openai.com/contact-sales/",
       "support": "https://help.openai.com/"
@@ -13,7 +15,9 @@
       "name": "Anthropic",
       "category": "ai",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "نماذج Claude وأبحاث أمان وموثوقية الذكاء الاصطناعي وبروتوكول MCP",
+      "focus_ku": "مۆدێلەکانی Claude و توێژینەوەی سەلامەتی زیرەکی دەستکرد و پرۆتۆکۆڵی MCP",
       "website": "https://www.anthropic.com/",
       "contact": "https://www.anthropic.com/contact-sales",
       "support": "https://support.anthropic.com/"
@@ -22,7 +26,9 @@
       "name": "Google DeepMind",
       "category": "ai",
       "country": "المملكة المتحدة / الولايات المتحدة",
+      "country_ku": "بەریتانیا / ویلایەتە یەکگرتووەکان",
       "focus": "نماذج Gemini وأبحاث الذكاء الاصطناعي والنماذج العلمية (AlphaFold)",
+      "focus_ku": "مۆدێلەکانی Gemini و توێژینەوەی زیرەکی دەستکرد و مۆدێلە زانستییەکان (AlphaFold)",
       "website": "https://deepmind.google/",
       "contact": "https://ai.google.dev/",
       "support": "https://cloud.google.com/contact"
@@ -31,7 +37,9 @@
       "name": "xAI",
       "category": "ai",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "نماذج Grok ومراكز الحوسبة الفائقة للذكاء الاصطناعي",
+      "focus_ku": "مۆدێلەکانی Grok و ناوەندە گەورەکانی ژمێریاری زیرەکی دەستکرد",
       "website": "https://x.ai/",
       "contact": "https://x.ai/api",
       "support": "https://docs.x.ai/"
@@ -40,7 +48,9 @@
       "name": "Mistral AI",
       "category": "ai",
       "country": "فرنسا",
+      "country_ku": "فەرەنسا",
       "focus": "نماذج أوروبية مفتوحة وتجارية عالية الكفاءة للمؤسسات",
+      "focus_ku": "مۆدێلی ئەوروپی سەرچاوە کراوە و بازرگانی بە کارایی بەرز بۆ دامەزراوەکان",
       "website": "https://mistral.ai/",
       "contact": "https://mistral.ai/contact/",
       "support": "https://docs.mistral.ai/"
@@ -49,7 +59,9 @@
       "name": "DeepSeek",
       "category": "ai",
       "country": "الصين",
+      "country_ku": "چین",
       "focus": "نماذج التفكير المفتوحة المصدر (DeepSeek-R / V) بكلفة تشغيل منخفضة",
+      "focus_ku": "مۆدێلەکانی بیرکردنەوەی سەرچاوە کراوە (DeepSeek-R / V) بە تێچووی کارپێکردنی کەم",
       "website": "https://www.deepseek.com/",
       "contact": "https://platform.deepseek.com/",
       "support": "https://api-docs.deepseek.com/"
@@ -58,7 +70,9 @@
       "name": "NVIDIA",
       "category": "ai",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "مسرّعات الذكاء الاصطناعي (Blackwell / Hopper) ومنصة CUDA وشبكات InfiniBand",
+      "focus_ku": "خێراکەرەکانی زیرەکی دەستکرد (Blackwell / Hopper) و سەکۆی CUDA و تۆڕی InfiniBand",
       "website": "https://www.nvidia.com/",
       "contact": "https://www.nvidia.com/en-us/contact/",
       "support": "https://www.nvidia.com/en-us/support/"
@@ -67,7 +81,9 @@
       "name": "Hugging Face",
       "category": "ai",
       "country": "الولايات المتحدة / فرنسا",
+      "country_ku": "ویلایەتە یەکگرتووەکان / فەرەنسا",
       "focus": "أكبر منصة مفتوحة المصدر للنماذج ومجموعات البيانات ومكتبة Transformers",
+      "focus_ku": "گەورەترین سەکۆی سەرچاوە کراوە بۆ مۆدێل و کۆمەڵە داتا و کتێبخانەی Transformers",
       "website": "https://huggingface.co/",
       "contact": "https://huggingface.co/enterprise",
       "support": "https://huggingface.co/docs"
@@ -76,7 +92,9 @@
       "name": "Cohere",
       "category": "ai",
       "country": "كندا",
+      "country_ku": "کەنەدا",
       "focus": "نماذج ذكاء اصطناعي للمؤسسات والبحث الدلالي (RAG وEmbed وRerank)",
+      "focus_ku": "مۆدێلی زیرەکی دەستکرد بۆ دامەزراوەکان و گەڕانی واتایی (RAG و Embed)",
       "website": "https://cohere.com/",
       "contact": "https://cohere.com/contact-sales",
       "support": "https://docs.cohere.com/"
@@ -85,7 +103,9 @@
       "name": "Perplexity AI",
       "category": "ai",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "محرك إجابات وبحث مدعوم بالذكاء الاصطناعي مع توثيق المصادر",
+      "focus_ku": "بزوێنەری وەڵام و گەڕان بە پشتیوانی زیرەکی دەستکرد لەگەڵ بەڵگەنامەکردنی سەرچاوەکان",
       "website": "https://www.perplexity.ai/",
       "contact": "https://www.perplexity.ai/enterprise",
       "support": "https://www.perplexity.ai/hub"
@@ -94,7 +114,9 @@
       "name": "Groq",
       "category": "ai",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "معالجات LPU مخصصة للاستدلال الفائق السرعة لنماذج اللغة",
+      "focus_ku": "پڕۆسێسەرەکانی LPU بۆ جێبەجێکردنی زۆر خێرای مۆدێلە زمانەوانییەکان",
       "website": "https://groq.com/",
       "contact": "https://groq.com/contact/",
       "support": "https://console.groq.com/docs"
@@ -103,7 +125,9 @@
       "name": "Meta AI",
       "category": "ai",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "سلسلة نماذج Llama مفتوحة الأوزان وأبحاث الرؤية والصوت",
+      "focus_ku": "زنجیرە مۆدێلەکانی Llamaی سەرچاوە کراوە و توێژینەوەی بینین و دەنگ",
       "website": "https://ai.meta.com/",
       "contact": "https://www.llama.com/",
       "support": "https://ai.meta.com/resources/"
@@ -112,7 +136,9 @@
       "name": "Cisco Systems",
       "category": "networking",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "مبدلات Catalyst وNexus، موجهات المؤسسات، وجدران الحماية وأمن الشبكات",
+      "focus_ku": "سویچەکانی Catalyst و Nexus و ڕاوتەری دامەزراوەکان و دیوارە ئاگرین و ئاسایشی تۆڕ",
       "website": "https://www.cisco.com/",
       "contact": "https://www.cisco.com/c/en/us/about/contact-cisco.html",
       "support": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x"
@@ -121,7 +147,9 @@
       "name": "Fortinet",
       "category": "networking",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "جدران الحماية FortiGate وSD-WAN ونقاط الوصول والحلول الأمنية الموحدة",
+      "focus_ku": "دیوارە ئاگرینی FortiGate و SD-WAN و خاڵی گەیشتن و چارەسەرە ئەمنییە یەکگرتووەکان",
       "website": "https://www.fortinet.com/",
       "contact": "https://www.fortinet.com/corporate/about-us/contact-us",
       "support": "https://www.fortiguard.com/psirt"
@@ -130,7 +158,9 @@
       "name": "Palo Alto Networks",
       "category": "networking",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "جدران الحماية من الجيل التالي (NGFW) ومنصات Zero Trust وSASE",
+      "focus_ku": "دیوارە ئاگرینی نەوەی نوێ (NGFW) و سەکۆکانی Zero Trust و SASE",
       "website": "https://www.paloaltonetworks.com/",
       "contact": "https://www.paloaltonetworks.com/company/contact-sales",
       "support": "https://security.paloaltonetworks.com/"
@@ -139,7 +169,9 @@
       "name": "Arista Networks",
       "category": "networking",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "مبدلات مراكز البيانات عالية السرعة (400G/800G) وشبكات الذكاء الاصطناعي",
+      "focus_ku": "سویچەکانی ناوەندی داتای زۆر خێرا (400G/800G) و تۆڕەکانی زیرەکی دەستکرد",
       "website": "https://www.arista.com/",
       "contact": "https://www.arista.com/en/company/contact-us",
       "support": "https://www.arista.com/en/support/advisories-notices"
@@ -148,7 +180,9 @@
       "name": "Juniper Networks (HPE)",
       "category": "networking",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "موجهات ومبدلات Junos ومنصة Mist AI للشبكات اللاسلكية والسلكية",
+      "focus_ku": "ڕاوتەر و سویچەکانی Junos و سەکۆی Mist AI بۆ تۆڕە وایەرلێس و کێبڵییەکان",
       "website": "https://www.juniper.net/",
       "contact": "https://www.juniper.net/us/en/contact-us.html",
       "support": "https://supportportal.juniper.net/"
@@ -157,7 +191,9 @@
       "name": "MikroTik",
       "category": "networking",
       "country": "لاتفيا",
+      "country_ku": "لاتڤیا",
       "focus": "موجهات ومبدلات RouterOS بأسعار اقتصادية وانتشار واسع لدى مزودي الخدمة والشركات",
+      "focus_ku": "ڕاوتەر و سویچەکانی RouterOS بە نرخی گونجاو و بڵاوبوونەوەی بەرفراوان لەلای دابینکەرانی ئینتەرنێت",
       "website": "https://mikrotik.com/",
       "contact": "https://mikrotik.com/aboutus",
       "support": "https://help.mikrotik.com/"
@@ -166,7 +202,9 @@
       "name": "Ubiquiti (UniFi)",
       "category": "networking",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "نقاط وصول Wi-Fi 7 ومبدلات UniFi وبوابات شبكية بدون رسوم ترخيص سنوية",
+      "focus_ku": "خاڵی گەیشتنی Wi-Fi 7 و سویچەکانی UniFi بەبێ کرێی مۆڵەتی ساڵانە",
       "website": "https://www.ui.com/",
       "contact": "https://www.ui.com/support/",
       "support": "https://help.ui.com/"
@@ -175,7 +213,9 @@
       "name": "Huawei Enterprise",
       "category": "networking",
       "country": "الصين",
+      "country_ku": "چین",
       "focus": "مبدلات CloudEngine ونقاط وصول AirEngine Wi-Fi 7 وحلول الألياف الضوئية",
+      "focus_ku": "سویچەکانی CloudEngine و خاڵی گەیشتنی AirEngine Wi-Fi 7 و چارەسەری فایبەر ئۆپتیک",
       "website": "https://e.huawei.com/",
       "contact": "https://e.huawei.com/en/how-to-buy/contact-us",
       "support": "https://support.huawei.com/enterprise/"
@@ -184,7 +224,9 @@
       "name": "Cloudflare",
       "category": "networking",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "حماية DDoS وWAF وشبكة CDN عالمية وDNS وخدمات Zero Trust للإنترنت",
+      "focus_ku": "پاراستنی DDoS و WAF و تۆڕی CDNی جیهانی و DNS و خزمەتگوزارییەکانی Zero Trust",
       "website": "https://www.cloudflare.com/",
       "contact": "https://www.cloudflare.com/plans/enterprise/contact/",
       "support": "https://developers.cloudflare.com/"
@@ -193,7 +235,9 @@
       "name": "Dell Technologies",
       "category": "servers",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "خوادم PowerEdge وأنظمة التخزين PowerStore وحلول مراكز بيانات الذكاء الاصطناعي",
+      "focus_ku": "سێرڤەرەکانی PowerEdge و سیستەمی کۆگاکردنی PowerStore و چارەسەری ناوەندی داتای AI",
       "website": "https://www.dell.com/",
       "contact": "https://www.dell.com/en-us/lp/contact-us",
       "support": "https://www.dell.com/support/"
@@ -202,7 +246,9 @@
       "name": "HPE (Hewlett Packard Enterprise)",
       "category": "servers",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "خوادم ProLiant وCray الفائقة ومنصة GreenLake وشبكات Aruba",
+      "focus_ku": "سێرڤەرەکانی ProLiant و Cray و سەکۆی GreenLake و تۆڕەکانی Aruba",
       "website": "https://www.hpe.com/",
       "contact": "https://www.hpe.com/us/en/contact-hpe.html",
       "support": "https://support.hpe.com/"
@@ -211,7 +257,9 @@
       "name": "Supermicro",
       "category": "servers",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "خوادم GPU المبردة بالسائل ومعمارية Building Block لمراكز البيانات",
+      "focus_ku": "سێرڤەرەکانی GPU بە ساردکردنەوەی شلە بۆ ناوەندەکانی داتا و زیرەکی دەستکرد",
       "website": "https://www.supermicro.com/",
       "contact": "https://www.supermicro.com/en/about/contact",
       "support": "https://www.supermicro.com/en/support"
@@ -220,7 +268,9 @@
       "name": "Lenovo Infrastructure (ISG)",
       "category": "servers",
       "country": "هونغ كونغ / الولايات المتحدة",
+      "country_ku": "هۆنگ کۆنگ / ویلایەتە یەکگرتووەکان",
       "focus": "خوادم ThinkSystem والتبريد المائي المباشر Neptune وأنظمة التخزين المؤسسية",
+      "focus_ku": "سێرڤەرەکانی ThinkSystem و ساردکردنەوەی ئاوی Neptune و سیستەمی کۆگاکردنی دامەزراوەیی",
       "website": "https://www.lenovo.com/us/en/servers-storage/",
       "contact": "https://www.lenovo.com/us/en/contact/",
       "support": "https://datacentersupport.lenovo.com/"
@@ -229,7 +279,9 @@
       "name": "IBM",
       "category": "servers",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "خوادم IBM Z وPower للمؤسسات الكبرى والبنوك ومنصة watsonx وRed Hat",
+      "focus_ku": "سێرڤەرەکانی IBM Z و Power بۆ بانک و دامەزراوە گەورەکان و سەکۆی watsonx و Red Hat",
       "website": "https://www.ibm.com/",
       "contact": "https://www.ibm.com/contact",
       "support": "https://www.ibm.com/support/"
@@ -238,7 +290,9 @@
       "name": "Microsoft Azure",
       "category": "servers",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "البنية السحابية وخوادم Windows Server ومنصات الذكاء الاصطناعي المؤسسية",
+      "focus_ku": "ژێرخانی هەوری و سێرڤەرەکانی Windows Server و سەکۆکانی زیرەکی دەستکرد",
       "website": "https://azure.microsoft.com/",
       "contact": "https://azure.microsoft.com/en-us/contact/",
       "support": "https://azure.microsoft.com/en-us/support/"
@@ -247,7 +301,9 @@
       "name": "Amazon Web Services (AWS)",
       "category": "servers",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "الحوسبة السحابية ومعالجات Graviton وTrainium ومراكز البيانات العالمية",
+      "focus_ku": "ژمێریاری هەوری و پڕۆسێسەرەکانی Graviton و Trainium و ناوەندی داتای جیهانی",
       "website": "https://aws.amazon.com/",
       "contact": "https://aws.amazon.com/contact-us/",
       "support": "https://aws.amazon.com/premiumsupport/"
@@ -256,7 +312,9 @@
       "name": "HP Inc.",
       "category": "printing",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "طابعات LaserJet المؤسسية وSmart Tank وسكنرات ScanJet وأمن الطباعة Wolf Security",
+      "focus_ku": "پرینتەرەکانی LaserJet و Smart Tank و سکانەرەکانی ScanJet و ئاسایشی چاپکردنی Wolf Security",
       "website": "https://www.hp.com/",
       "contact": "https://www.hp.com/us-en/contact-hp/contact.html",
       "support": "https://support.hp.com/"
@@ -265,7 +323,9 @@
       "name": "Canon",
       "category": "printing",
       "country": "اليابان",
+      "country_ku": "ژاپۆن",
       "focus": "أجهزة imageRUNNER متعددة الوظائف وطابعات PIXMA/MAXIFY وسكنرات imageFORMULA",
+      "focus_ku": "ئامێرە فرەکارەکانی imageRUNNER و پرینتەری PIXMA/MAXIFY و سکانەری imageFORMULA",
       "website": "https://global.canon/",
       "contact": "https://www.usa.canon.com/support/contact-us",
       "support": "https://www.usa.canon.com/support"
@@ -274,7 +334,9 @@
       "name": "Epson",
       "category": "printing",
       "country": "اليابان",
+      "country_ku": "ژاپۆن",
       "focus": "طابعات EcoTank وWorkForce Enterprise الخالية من الحرارة وسكنرات WorkForce السريعة",
+      "focus_ku": "پرینتەرەکانی EcoTank و WorkForce بێ گەرمی و سکانەرە خێراکانی WorkForce",
       "website": "https://epson.com/",
       "contact": "https://epson.com/contact-us",
       "support": "https://epson.com/Support/sl/s"
@@ -283,7 +345,9 @@
       "name": "Brother",
       "category": "printing",
       "country": "اليابان",
+      "country_ku": "ژاپۆن",
       "focus": "طابعات الليزر المكتبية عالية التحمل وسكنرات المستندات ADS وطابعات الملصقات P-touch",
+      "focus_ku": "پرینتەری لەیزەری ئۆفیس و سکانەری بەڵگەنامەی ADS و پرینتەری لەیبڵی P-touch",
       "website": "https://www.brother.com/",
       "contact": "https://www.brother-usa.com/contact-us",
       "support": "https://support.brother.com/"
@@ -292,7 +356,9 @@
       "name": "Ricoh",
       "category": "printing",
       "country": "اليابان",
+      "country_ku": "ژاپۆن",
       "focus": "أجهزة الطباعة المؤسسية IM Series وأنظمة الأرشفة الرقمية وسكنرات fi Series (سابقاً Fujitsu)",
+      "focus_ku": "ئامێرەکانی چاپی دامەزراوەیی IM Series و ئەرشیفی دیجیتاڵی و سکانەرەکانی fi Series",
       "website": "https://www.ricoh.com/",
       "contact": "https://www.ricoh-usa.com/en/about-us/contact-us",
       "support": "https://www.ricoh.com/support"
@@ -301,7 +367,9 @@
       "name": "Xerox",
       "category": "printing",
       "country": "الولايات المتحدة",
+      "country_ku": "ویلایەتە یەکگرتووەکان",
       "focus": "أجهزة VersaLink وAltaLink متعددة الوظائف وإدارة الطباعة المؤسسية (MPS)",
+      "focus_ku": "ئامێرە فرەکارەکانی VersaLink و AltaLink و بەڕێوەبردنی چاپی دامەزراوەیی (MPS)",
       "website": "https://www.xerox.com/",
       "contact": "https://www.xerox.com/en-us/about/contact-us",
       "support": "https://www.support.xerox.com/"
@@ -310,7 +378,9 @@
       "name": "Kyocera Document Solutions",
       "category": "printing",
       "country": "اليابان",
+      "country_ku": "ژاپۆن",
       "focus": "طابعات ECOSYS وTASKalfa طويلة العمر منخفضة كلفة الصفحة للمؤسسات",
+      "focus_ku": "پرینتەرەکانی ECOSYS و TASKalfa بە تەمەنی درێژ و تێچووی کەمی هەر لاپەڕەیەک",
       "website": "https://www.kyoceradocumentsolutions.com/",
       "contact": "https://www.kyoceradocumentsolutions.com/en/about-us/contact-us.html",
       "support": "https://www.kyoceradocumentsolutions.com/en/support-and-downloads.html"
@@ -319,7 +389,9 @@
       "name": "Konica Minolta",
       "category": "printing",
       "country": "اليابان",
+      "country_ku": "ژاپۆن",
       "focus": "أجهزة bizhub المكتبية والإنتاجية وحلول إدارة المستندات الآمنة",
+      "focus_ku": "ئامێرەکانی bizhub بۆ ئۆفیس و چاپخانە و چارەسەری بەڕێوەبردنی بەڵگەنامەی پارێزراو",
       "website": "https://www.konicaminolta.com/",
       "contact": "https://www.konicaminolta.com/selector/index.html",
       "support": "https://www.konicaminolta.com/about/contact/"
@@ -329,129 +401,201 @@
     "networking": [
       {
         "title": "الموجهات وبوابات الشبكة (Routers & Core Gateways)",
+        "title_ku": "ڕاوتەرەکان و دەروازەکانی تۆڕ (Routers & Core Gateways)",
         "tag": "طبقة التوجيه L3",
-        "summary": "تربط الشبكات الداخلية بالإنترنت وتدير بروتوكولات التوجيه مثل BGP وOSPF مع دعم تعدد خطوط الاتصال (Failover) وIPsec VPN."
+        "tag_ku": "چینی ئاڕاستەکردن L3",
+        "summary": "تربط الشبكات الداخلية بالإنترنت وتدير بروتوكولات التوجيه مثل BGP وOSPF مع دعم تعدد خطوط الاتصال (Failover) وIPsec VPN.",
+        "summary_ku": "تۆڕە ناوخۆییەکان بە ئینتەرنێت دەبەستنەوە و پرۆتۆکۆڵەکانی وەک BGP و OSPF بەڕێوەدەبەن لەگەڵ پشتگیری فرەهێڵی (Failover) و IPsec VPN."
       },
       {
         "title": "المبدلات المُدارة (Managed Switches L2/L3 & PoE++)",
+        "title_ku": "سویچە بەڕێوەبراوەکان (Managed Switches L2/L3 & PoE++)",
         "tag": "التبديل والربط",
-        "summary": "توزع الاتصال الداخلي عبر VLANs وQoS، وتوفّر النسخ الحديثة منافذ Multi-Gigabit (2.5G/10G) مع طاقة PoE++ لتشغيل نقاط الوصول والكاميرات."
+        "tag_ku": "گۆڕینەوە و بەستنەوە",
+        "summary": "توزع الاتصال الداخلي عبر VLANs وQoS، وتوفّر النسخ الحديثة منافذ Multi-Gigabit (2.5G/10G) مع طاقة PoE++ لتشغيل نقاط الوصول والكاميرات.",
+        "summary_ku": "پەیوەندی ناوخۆیی دابەش دەکەن لە ڕێگەی VLAN و QoS، و دەرچەی خێرای 2.5G/10G و وزەی PoE++ دابین دەکەن بۆ کامێرا و خاڵی گەیشتن."
       },
       {
         "title": "جدران الحماية الحديثة (NGFW & Zero-Trust SASE)",
+        "title_ku": "دیوارە ئاگرینە نوێیەکان (NGFW & Zero-Trust SASE)",
         "tag": "أمن المحيط",
-        "summary": "تفحص حركة البيانات بعمق (DPI) وتكشف التهديدات المشفرة (TLS Inspection) وتطبق سياسات الوصول الصفري بدل الاعتماد على الثقة بالشبكة الداخلية."
+        "tag_ku": "ئاسایشی دەوروبەر",
+        "summary": "تفحص حركة البيانات بعمق (DPI) وتكشف التهديدات المشفرة (TLS Inspection) وتطبق سياسات الوصول الصفري بدل الاعتماد على الثقة بالشبكة الداخلية.",
+        "summary_ku": "پشکنینی قووڵ بۆ هاتوچۆی داتا (DPI) دەکەن و هەڕەشە کۆدکراوەکان ئاشکرا دەکەن و سیاسەتی متمانەی سفر (Zero Trust) جێبەجێ دەکەن."
       },
       {
         "title": "نقاط الوصول اللاسلكية Wi-Fi 7 (802.11be)",
+        "title_ku": "خاڵی گەیشتنی بێ تەلی Wi-Fi 7 (802.11be)",
         "tag": "لاسلكي فائق",
-        "summary": "تعمل على نطاق 6GHz بعرض قناة 320MHz وتقنية MLO (الربط متعدد القنوات) لتقليل زمن الاستجابة ورفع السعة في المكاتب الكثيفة."
+        "tag_ku": "وایەرلێسی خێرا",
+        "summary": "تعمل على نطاق 6GHz بعرض قناة 320MHz وتقنية MLO (الربط متعدد القنوات) لتقليل زمن الاستجابة ورفع السعة في المكاتب الكثيفة.",
+        "summary_ku": "لەسەر شەپۆلی 6GHz بە فراوانی 320MHz و تەکنەلۆژیای MLO کار دەکات بۆ کەمکردنەوەی دواکەوتن و زیادکردنی توانای پەیوەندی."
       },
       {
         "title": "الربط الضوئي السريع (25G / 100G / 400G / 800G)",
+        "title_ku": "بەستنەوەی فایبەر ئۆپتیکی خێرا (25G / 100G / 400G / 800G)",
         "tag": "العمود الفقري",
-        "summary": "تعتمد مراكز البيانات وشبكات الذكاء الاصطناعي على وحدات SFP28 وQSFP-DD وOSFP لنقل البيانات بزمن تأخير متدنٍ للغاية (RoCEv2 / InfiniBand)."
+        "tag_ku": "بڕبڕەی پشتی تۆڕ",
+        "summary": "تعتمد مراكز البيانات وشبكات الذكاء الاصطناعي على وحدات SFP28 وQSFP-DD وOSFP لنقل البيانات بزمن تأخير متدنٍ للغاية (RoCEv2 / InfiniBand).",
+        "summary_ku": "ناوەندەکانی داتا و تۆڕی زیرەکی دەستکرد پشت بە SFP28 و QSFP-DD و OSFP دەبەستن بۆ گواستنەوەی داتا بە کەمترین دواکەوتن."
       },
       {
         "title": "الشبكات المعرّفة بالبرمجيات (SD-WAN & Automation)",
+        "title_ku": "تۆڕی پێناسەکراو بە نەرمەکاڵا (SD-WAN & Automation)",
         "tag": "الأتمتة والإدارة",
-        "summary": "توحّد إدارة الفروع عن بُعد وتوجّه حركة التطبيقات الحساسة تلقائياً عبر أفضل مسار متاح، مع أتمتة الإعدادات لتقليل الأخطاء البشرية."
+        "tag_ku": "خۆکارکردن و بەڕێوەبردن",
+        "summary": "توحّد إدارة الفروع عن بُعد وتوجّه حركة التطبيقات الحساسة تلقائياً عبر أفضل مسار متاح، مع أتمتة الإعدادات لتقليل الأخطاء البشرية.",
+        "summary_ku": "بەڕێوەبردنی لقەکان لە دوورەوە یەکدەخات و هاتوچۆی ئەپە گرنگەکان بە خۆکارانە لە باشترین ڕێگاوە دەنێرێت."
       }
     ],
     "internet": [
       {
         "title": "الألياف الضوئية (FTTH / GPON / XGS-PON)",
+        "title_ku": "فایبەر ئۆپتیک (FTTH / GPON / XGS-PON)",
         "tag": "اتصال فائق",
-        "summary": "توفر سرعات متناظرة تصل إلى 10Gbps بزمن تأخير منخفض جداً وثبات عالٍ مقارنة بالاتصالات النحاسية أو اللاسلكية التقليدية."
+        "tag_ku": "پەیوەندی خێرا",
+        "summary": "توفر سرعات متناظرة تصل إلى 10Gbps بزمن تأخير منخفض جداً وثبات عالٍ مقارنة بالاتصالات النحاسية أو اللاسلكية التقليدية.",
+        "summary_ku": "خێرایی هاوسەنگی تا 10Gbps دابین دەکات بە کەمترین دواکەوتن و جێگیری بەرز بەراورد بە کێبڵی مسی و وایەرلێسی کۆن."
       },
       {
         "title": "إنترنت الأقمار الصناعية المنخفضة (LEO / Starlink)",
+        "title_ku": "ئینتەرنێتی مانگی دەستکرد (LEO / Starlink)",
         "tag": "تغطية شاملة",
-        "summary": "تتيح اتصالاً عالي السرعة في المناطق النائية وتُستخدم كخط احتياطي (Backup Failover) للمؤسسات عند انقطاع الكابلات الأرضية."
+        "tag_ku": "داپۆشینی گشتگیر",
+        "summary": "تتيح اتصالاً عالي السرعة في المناطق النائية وتُستخدم كخط احتياطي (Backup Failover) للمؤسسات عند انقطاع الكابلات الأرضية.",
+        "summary_ku": "پەیوەندی خێرا لە ناوچە دوورەکان دابین دەکات و وەک هێڵی یەدەگ بۆ دامەزراوەکان بەکاردێت لە کاتی پچڕانی فایبەر."
       },
       {
         "title": "نظام الأسماء والتوجيه العالمي (DNS & BGP / RPKI)",
+        "title_ku": "سیستەمی ناوەکان و ئاڕاستەکردنی جیهانی (DNS & BGP / RPKI)",
         "tag": "قلب الإنترنت",
-        "summary": "يعتمد استقرار خدمات الإنترنت على DNS المشفّر (DoH/DoT) وDNSSEC وتوقيع مسارات BGP عبر RPKI لمنع اختطاف حركة الإنترنت."
+        "tag_ku": "دڵی ئینتەرنێت",
+        "summary": "يعتمد استقرار خدمات الإنترنت على DNS المشفّر (DoH/DoT) وDNSSEC وتوقيع مسارات BGP عبر RPKI لمنع اختطاف حركة الإنترنت.",
+        "summary_ku": "جێگیری خزمەتگوزارییەکانی ئینتەرنێت پشت بە DNSی کۆدکراو و DNSSEC و واژۆکردنی ڕێگاکانی BGP لە ڕێگەی RPKI دەبەستێت."
       },
       {
         "title": "شبكات توزيع المحتوى وحماية DDoS (CDN & Anycast)",
+        "title_ku": "تۆڕی دابەشکردنی ناوەڕۆک و پاراستنی DDoS (CDN & Anycast)",
         "tag": "السرعة والحماية",
-        "summary": "توزع الطلبات على أقرب عقدة جغرافية للمستخدم وتمتص هجمات حجب الخدمة الضخمة قبل وصولها إلى الخادم الأصلي."
+        "tag_ku": "خێرایی و پاراستن",
+        "summary": "توزع الطلبات على أقرب عقدة جغرافية للمستخدم وتمتص هجمات حجب الخدمة الضخمة قبل وصولها إلى الخادم الأصلي.",
+        "summary_ku": "داواکارییەکان دابەش دەکات بەسەر نزیکترین خاڵی جوگرافی و هێرشە گەورەکانی DDoS ڕادەگرێت پێش گەیشتن بە سێرڤەری سەرەکی."
       },
       {
         "title": "الكابلات البحرية ونقاط التبادل (Subsea & IXP)",
+        "title_ku": "کێبڵە ژێردەریاییەکان و خاڵی ئاڵوگۆڕ (Subsea & IXP)",
         "tag": "بنية دولية",
-        "summary": "تحمل الكابلات البحرية أكثر من 98% من حركة الإنترنت العالمية، وتقلل نقاط التبادل المحلي (IXP) زمن الاستجابة وكلفة العبور الدولي."
+        "tag_ku": "ژێرخانی نێودەوڵەتی",
+        "summary": "تحمل الكابلات البحرية أكثر من 98% من حركة الإنترنت العالمية، وتقلل نقاط التبادل المحلي (IXP) زمن الاستجابة وكلفة العبور الدولي.",
+        "summary_ku": "کێبڵە ژێردەریاییەکان زیاتر لە 98%ی هاتوچۆی ئینتەرنێتی جیهان هەڵدەگرن، و خاڵەکانی IXP دواکەوتن و تێچوو کەم دەکەنەوە."
       },
       {
         "title": "التحول إلى IPv6 وجودة الخدمة (SLA)",
+        "title_ku": "گواستنەوە بۆ IPv6 و کوالێتی خزمەتگوزاری (SLA)",
         "tag": "معايير حديثة",
-        "summary": "يحل IPv6 مشكلة نفاد عناوين IPv4 ويلغي الحاجة لـ CGNAT، بينما تضمن اتفاقيات SLA للمؤسسات نسب توفر مضمونة (99.9% فأعلى)."
+        "tag_ku": "ستانداردی نوێ",
+        "summary": "يحل IPv6 مشكلة نفاد عناوين IPv4 ويلغي الحاجة لـ CGNAT، بينما تضمن اتفاقيات SLA للمؤسسات نسب توفر مضمونة (99.9% فأعلى).",
+        "summary_ku": "IPv6 کێشەی تەواوبوونی ناونیشانی IPv4 چارەسەر دەکات، و گرێبەستەکانی SLA بەردەستبوونی 99.9% بۆ دامەزراوەکان مسۆگەر دەکەن."
       }
     ],
     "servers": [
       {
         "title": "خوادم الذكاء الاصطناعي (GPU / AI Servers)",
+        "title_ku": "سێرڤەرەکانی زیرەکی دەستکرد (GPU / AI Servers)",
         "tag": "حوسبة AI",
-        "summary": "أنظمة عالية الكثافة (4U–8U) تضم 8 معالجات رسومية مترابطة بـ NVLink وتبريد سائل مباشر لتدريب وتشغيل النماذج اللغوية الكبيرة محلياً."
+        "tag_ku": "ژمێریاری AI",
+        "summary": "أنظمة عالية الكثافة (4U–8U) تضم 8 معالجات رسومية مترابطة بـ NVLink وتبريد سائل مباشر لتدريب وتشغيل النماذج اللغوية الكبيرة محلياً.",
+        "summary_ku": "سیستەمی بەهێزن 8 کارتی گرافیکی پێکەوەبەستراو بە NVLink و ساردکردنەوەی شلە لەخۆدەگرن بۆ ڕاهێنان و کارپێکردنی مۆدێلە گەورەکان."
       },
       {
         "title": "خوادم الرفوف المؤسسية (Rack Servers 1U / 2U)",
+        "title_ku": "سێرڤەرەکانی ڕەفەی دامەزراوەیی (Rack Servers 1U / 2U)",
         "tag": "الأكثر انتشاراً",
-        "summary": "مثل Dell PowerEdge وHPE ProLiant وLenovo ThinkSystem، بمعالجات Xeon وEPYC الحديثة وذاكرة DDR5 ECC لتطبيقات المؤسسات وقواعد البيانات."
+        "tag_ku": "زۆرترین بەکارهێنان",
+        "summary": "مثل Dell PowerEdge وHPE ProLiant وLenovo ThinkSystem، بمعالجات Xeon وEPYC الحديثة وذاكرة DDR5 ECC لتطبيقات المؤسسات وقواعد البيانات.",
+        "summary_ku": "وەک Dell PowerEdge و HPE ProLiant و Lenovo ThinkSystem بە پڕۆسێسەری Xeon و EPYC و بیرگەی DDR5 ECC بۆ ئەپ و بنکەدراوەکان."
       },
       {
         "title": "أنظمة التخزين السريع (NVMe-oF & SAN / NAS)",
+        "title_ku": "سیستەمی کۆگاکردنی خێرا (NVMe-oF & SAN / NAS)",
         "tag": "التخزين",
-        "summary": "مصفوفات All-Flash المعتمدة على أقراص NVMe مع مستويات RAID ونسخ احتياطي غير قابل للتعديل (Immutable Backups) للحماية من برامج الفدية."
+        "tag_ku": "کۆگاکردن",
+        "summary": "مصفوفات All-Flash المعتمدة على أقراص NVMe مع مستويات RAID ونسخ احتياطي غير قابل للتعديل (Immutable Backups) للحماية من برامج الفدية.",
+        "summary_ku": "سیستەمی All-Flash پشت بە دیسکی NVMe و RAID و کۆپییەکی یەدەگی نەگۆڕاو (Immutable) دەبەستێت بۆ پاراستن لە فیدیە."
       },
       {
         "title": "المحاكاة الافتراضية والحاويات (Hypervisors & K8s)",
+        "title_ku": "خەیاڵیکردن و کۆنتەینەرەکان (Hypervisors & K8s)",
         "tag": "التشغيل السحابي",
-        "summary": "تشغيل عشرات الخوادم الافتراضية على عتاد واحد عبر Proxmox VE أو VMware ESXi أو Hyper-V أو KVM مع دعم التوفر العالي (HA) والترحيل الحي."
+        "tag_ku": "کارپێکردنی هەوری",
+        "summary": "تشغيل عشرات الخوادم الافتراضية على عتاد واحد عبر Proxmox VE أو VMware ESXi أو Hyper-V أو KVM مع دعم التوفر العالي (HA) والترحيل الحي.",
+        "summary_ku": "کارپێکردنی دەیان سێرڤەری خەیاڵی لەسەر یەک ئامێر بە Proxmox VE یان ESXi یان Hyper-V لەگەڵ پشتگیری بەردەستبوونی بەرز (HA)."
       },
       {
         "title": "أمن إدارة الخوادم عن بُعد (iDRAC / iLO / IPMI)",
+        "title_ku": "ئاسایشی بەڕێوەبردنی سێرڤەر لە دوورەوە (iDRAC / iLO / IPMI)",
         "tag": "حماية حرجة",
-        "summary": "يجب عزل منافذ الإدارة Out-of-Band في VLAN مستقل غير مكشوف للإنترنت وتحديث Firmware وBIOS دورياً وتفعيل المصادقة الثنائية."
+        "tag_ku": "پاراستنی هەستیار",
+        "summary": "يجب عزل منافذ الإدارة Out-of-Band في VLAN مستقل غير مكشوف للإنترنت وتحديث Firmware وBIOS دورياً وتفعيل المصادقة الثنائية.",
+        "summary_ku": "پێویستە دەرچەکانی بەڕێوەبردن لە VLANێکی جیاوازدا داببڕێن و نەکرێنەوە بەڕووی ئینتەرنێتدا و Firmware بەردەوام نوێ بکرێتەوە."
       },
       {
         "title": "الطاقة والتبريد ومراقبة الحالة (UPS & Telemetry)",
+        "title_ku": "وزە و ساردکردنەوە و چاودێری دۆخ (UPS & Telemetry)",
         "tag": "الاستمرارية",
-        "summary": "مزودات طاقة مزدوجة (Redundant PSU) مع UPS وتبريد منضبط ومراقبة فورية لدرجة الحرارة واستهلاك الموارد عبر Prometheus/Grafana وSNMPv3."
+        "tag_ku": "بەردەوامی کار",
+        "summary": "مزودات طاقة مزدوجة (Redundant PSU) مع UPS وتبريد منضبط ومراقبة فورية لدرجة الحرارة واستهلاك الموارد عبر Prometheus/Grafana وSNMPv3.",
+        "summary_ku": "دابینکەری وزەی دووانە لەگەڵ UPS و ساردکردنەوەی گونجاو و چاودێری ڕاستەوخۆی پلەی گەرما و سەرچاوەکان بە Prometheus/Grafana."
       }
     ],
     "printing": [
       {
         "title": "الطابعات الليزرية متعددة الوظائف (Enterprise MFP)",
+        "title_ku": "پرینتەری لەیزەری فرەکار (Enterprise MFP)",
         "tag": "المؤسسات",
-        "summary": "تجمع الطباعة والنسخ والمسح الضوئي بسرعة عالية (35–80 صفحة/دقيقة) مع دعم الطباعة الآمنة بالبطاقة (Pull Printing) والتحكم بحصص المستخدمين."
+        "tag_ku": "دامەزراوەکان",
+        "summary": "تجمع الطباعة والنسخ والمسح الضوئي بسرعة عالية (35–80 صفحة/دقيقة) مع دعم الطباعة الآمنة بالبطاقة (Pull Printing) والتحكم بحصص المستخدمين.",
+        "summary_ku": "چاپکردن و کۆپیکردن و سکانکردن بە خێرایی 35–80 لاپەڕە لە خولەکێکدا کۆدەکاتەوە لەگەڵ پشتگیری چاپی پارێزراو بە کارت."
       },
       {
         "title": "طابعات خزانات الحبر (InkTank / Heat-Free)",
+        "title_ku": "پرینتەری تانکی مەرەکەب (InkTank / Heat-Free)",
         "tag": "اقتصادية",
-        "summary": "مثل Epson EcoTank وHP Smart Tank وCanon MegaTank، تتميز بكلفة منخفضة جداً للصفحة واستهلاك طاقة أقل للمكاتب الصغيرة والمتوسطة."
+        "tag_ku": "ئابووری",
+        "summary": "مثل Epson EcoTank وHP Smart Tank وCanon MegaTank، تتميز بكلفة منخفضة جداً للصفحة واستهلاك طاقة أقل للمكاتب الصغيرة والمتوسطة.",
+        "summary_ku": "وەک Epson EcoTank و HP Smart Tank و Canon MegaTank، تێچووی هەر لاپەڕەیەکیان زۆر کەمە و کارەبای کەمتر بەکاردەهێنن."
       },
       {
         "title": "الماسحات الضوئية السريعة (Duplex ADF Scanners)",
+        "title_ku": "سکانەرە خێراکانی بەڵگەنامە (Duplex ADF Scanners)",
         "tag": "الأرشفة الرقمية",
-        "summary": "أجهزة مسح ضوئي متخصصة (مثل Ricoh fi / ScanSnap وCanon imageFORMULA وBrother ADS) بمسح مزدوج الوجه وتعرف ضوئي على النصوص (OCR) وحساسات التغذية المزدوجة."
+        "tag_ku": "ئەرشیفی دیجیتاڵی",
+        "summary": "أجهزة مسح ضوئي متخصصة (مثل Ricoh fi / ScanSnap وCanon imageFORMULA وBrother ADS) بمسح مزدوج الوجه وتعرف ضوئي على النصوص (OCR) وحساسات التغذية المزدوجة.",
+        "summary_ku": "سکانەری تایبەتمەندن (وەک Ricoh fi و Canon imageFORMULA و Brother ADS) کە هەردوو دیوی کاغەز پێکەوە سکان دەکەن و OCR پشتگیری دەکەن."
       },
       {
         "title": "الطابعات الحرارية والباركود (Thermal & Label)",
+        "title_ku": "پرینتەری گەرمی و بارکۆد (Thermal & Label)",
         "tag": "المتاجر والمستودعات",
-        "summary": "طابعات الإيصالات وملصقات الشحن والباركود (Direct Thermal / Thermal Transfer) بدون حبر تقليدي وبسرعة استجابة فورية للمخازن ونقاط البيع."
+        "tag_ku": "فرۆشگا و کۆگاکان",
+        "summary": "طابعات الإيصالات وملصقات الشحن والباركود (Direct Thermal / Thermal Transfer) بدون حبر تقليدي وبسرعة استجابة فورية للمخازن ونقاط البيع.",
+        "summary_ku": "پرینتەری پسوڵە و لەیبڵ و بارکۆد بەبێ مەرەکەبی ئاسایی و بە خێرایی زۆر بۆ کۆگاکان و خاڵەکانی فرۆشتن."
       },
       {
         "title": "طابعات المخططات العريضة (Wide-Format / CAD)",
+        "title_ku": "پرینتەری نەخشە گەورەکان (Wide-Format / CAD)",
         "tag": "الهندسة والتصميم",
-        "summary": "مخصصة لطباعة الخرائط الهندسية ومخططات البناء واللوحات الإعلانية بدقة لونية عالية على ورق A1 وA0."
+        "tag_ku": "ئەندازیاری و دیزاین",
+        "summary": "مخصصة لطباعة الخرائط الهندسية ومخططات البناء واللوحات الإعلانية بدقة لونية عالية على ورق A1 وA0.",
+        "summary_ku": "تایبەتە بە چاپکردنی نەخشەی ئەندازیاری و بیناسازی و پۆستەرەکان بە کوالێتی ڕەنگی بەرز لەسەر کاغەزی A1 و A0."
       },
       {
         "title": "أمن الطابعات والسكنرات في الشبكة (Print Security)",
+        "title_ku": "ئاسایشی پرینتەر و سکانەر لە تۆڕدا (Print Security)",
         "tag": "أمن سيبراني",
-        "summary": "تُعد الطابعات الشبكية هدفاً شائعاً للاختراق؛ يجب تغيير كلمة سر الإدارة، تعطيل البروتوكولات القديمة (SMB1/Telnet/FTP)، عزلها في VLAN خاص وتحديث Firmware باستمرار."
+        "tag_ku": "ئاسایشی سایبەری",
+        "summary": "تُعد الطابعات الشبكية هدفاً شائعاً للاختراق؛ يجب تغيير كلمة سر الإدارة، تعطيل البروتوكولات القديمة (SMB1/Telnet/FTP)، عزلها في VLAN خاص وتحديث Firmware باستمرار.",
+        "summary_ku": "پرینتەرە تۆڕییەکان ئامانجێکی باوی هاککەرانن؛ پێویستە وشەی نهێنی بگۆڕدرێت، پرۆتۆکۆڵە کۆنەکان بکوژێنرێنەوە و لە VLANێکی تایبەتدا داببڕێن."
       }
     ]
   },
@@ -461,216 +605,312 @@
       "severity": "critical",
       "code": "OWASP A01 / BOLA",
       "title": "كسر صلاحيات الوصول في التطبيقات والواجهات (Broken Access Control / IDOR)",
+      "title_ku": "شکاندنی دەسەڵاتی گەیشتن لە ئەپ و APIدا (Broken Access Control / IDOR)",
       "cause": "تغيير معرّف المستخدم أو الطلب في الرابط أو API دون تحقق الخادم من ملكية البيانات.",
+      "cause_ku": "گۆڕینی ناسنامەی بەکارهێنەر لە بەستەر یان API بەبێ پشکنینی خاوەندارێتی لەلایەن سێرڤەرەوە.",
       "impact": "اطلاع غير مصرح به على بيانات مستخدمين آخرين أو تعديلها وحذفها بالكامل.",
-      "mitigation": "فرض التحقق من الملكية والصلاحيات على الخادم في كل استعلام، وعدم الاعتماد على إخفاء الأزرار في الواجهة الأمامية."
+      "impact_ku": "بینین یان دەستکاری و سڕینەوەی داتای بەکارهێنەرانی تر بە شێوەی نایاسایی.",
+      "mitigation": "فرض التحقق من الملكية والصلاحيات على الخادم في كل استعلام، وعدم الاعتماد على إخفاء الأزرار في الواجهة الأمامية.",
+      "mitigation_ku": "پشکنینی خاوەندارێتی و دەسەڵات لەسەر سێرڤەر بۆ هەموو داواکارییەک، و پشتنەبەستن بە شاردنەوەی دوگمە لە ڕووکاردا."
     },
     {
       "domain": "apps",
       "severity": "critical",
       "code": "OWASP A03",
       "title": "هجمات الحقن في قواعد البيانات والمتصفحات (SQL Injection & XSS)",
+      "title_ku": "هێرشەکانی تێکردنی کۆد لە بنکەدراوە و وێبگەڕدا (SQL Injection & XSS)",
       "cause": "دمج مدخلات المستخدم مباشرة في أوامر SQL أو عرض محتوى غير منقّى داخل HTML.",
+      "cause_ku": "تێکەڵکردنی ڕاستەوخۆی داخڵکراوی بەکارهێنەر لە فەرمانەکانی SQL یان پیشاندانی دەقی پاکنەکراوە لە HTMLدا.",
       "impact": "سرقة قاعدة البيانات بالكامل، اختطاف جلسات المستخدمين، أو تنفيذ شيفرات خبيثة داخل المنصة.",
-      "mitigation": "استخدام الاستعلامات المعلّمة (Parameterized Queries)، وتفعيل CSP صارم، وبناء الواجهة عبر textContent دون innerHTML."
+      "impact_ku": "دزینی تەواوی بنکەدراوە، دزینی دانیشتنی بەکارهێنەران، یان جێبەجێکردنی کۆدی زیانبەخش لە سەکۆکەدا.",
+      "mitigation": "استخدام الاستعلامات المعلّمة (Parameterized Queries)، وتفعيل CSP صارم، وبناء الواجهة عبر textContent دون innerHTML.",
+      "mitigation_ku": "بەکارهێنانی Parameterized Queries و چالاککردنی CSPی توند و بەکارنەهێنانی innerHTML."
     },
     {
       "domain": "apps",
       "severity": "critical",
       "code": "OWASP A07",
       "title": "ضعف المصادقة وسرقة رموز الجلسات (Broken Auth & Session Hijacking)",
+      "title_ku": "لاوازی پشتڕاستکردنەوە و دزینی کۆدی دانیشتن (Broken Auth & Session Hijacking)",
       "cause": "تخزين رموز JWT في localStorage، غياب المصادقة الثنائية (MFA)، أو كلمات مرور ضعيفة دون تقييد المحاولات.",
+      "cause_ku": "هەڵگرتنی JWT لە localStorage، نەبوونی MFA، یان وشەی نهێنی لاواز بەبێ سنووردارکردنی هەوڵەکان.",
       "impact": "الاستيلاء الكامل على حسابات المدراء والمستخدمين وتنفيذ عمليات مالية أو إدارية باسمهم.",
-      "mitigation": "حفظ الرموز في ملفات تعريف ارتباط httpOnly وSecure وSameSite=Strict، وفرض MFA وRate Limiting على تسجيل الدخول."
+      "impact_ku": "دەستبەسەرداگرتنی تەواوی هەژماری بەڕێوەبەران و بەکارهێنەران و ئەنجامدانی کاری دارایی بە ناویانەوە.",
+      "mitigation": "حفظ الرموز في ملفات تعريف ارتباط httpOnly وSecure وSameSite=Strict، وفرض MFA وRate Limiting على تسجيل الدخول.",
+      "mitigation_ku": "هەڵگرتنی تۆکن لە کووکی httpOnly و Secure و SameSite=Strict و سەپاندنی MFA و Rate Limiting."
     },
     {
       "domain": "apps",
       "severity": "high",
       "code": "API-04",
       "title": "ثغرات واجهات API واستنزاف الموارد (Unrestricted API & Rate Abuse)",
+      "title_ku": "کەلێنەکانی API و بەفیڕۆدانی سەرچاوەکان (Unrestricted API & Rate Abuse)",
       "cause": "فتح نقاط API دون حدود طلبات أو التحقق من حجم الحقول أو السماح بتمرير حقول حساسة (Mass Assignment).",
+      "cause_ku": "کردنەوەی خاڵەکانی API بەبێ سنووری داواکاری یان پشکنینی قەبارە و ڕێگەدان بە گۆڕینی خانە هەستیارەکان.",
       "impact": "تعطيل التطبيق، استخراج البيانات بالجملة (Scraping)، أو رفع صلاحيات الحساب لحساب مدير.",
-      "mitigation": "تطبيق Rate Limiting وValidation صارم بنماذج بيانات محددة (DTOs) ومراجعة صلاحيات كل نقطة نهاية."
+      "impact_ku": "وەستانی ئەپ، دەرهێنانی داتا بە کۆمەڵ، یان بەرزکردنەوەی دەسەڵاتی هەژمار بۆ بەڕێوەبەر.",
+      "mitigation": "تطبيق Rate Limiting وValidation صارم بنماذج بيانات محددة (DTOs) ومراجعة صلاحيات كل نقطة نهاية.",
+      "mitigation_ku": "جێبەجێکردنی Rate Limiting و پشکنینی توند بە DTO دیاریکراو و پێداچوونەوەی دەسەڵاتی هەموو خاڵەکان."
     },
     {
       "domain": "apps",
       "severity": "critical",
       "code": "OWASP A06",
       "title": "تسميم سلاسل التوريد والمكتبات الخارجية (Supply Chain & Malicious Packages)",
+      "title_ku": "ژەهراویکردنی زنجیرەی دابینکردن و پاکێجە دەرەکییەکان (Supply Chain Attacks)",
       "cause": "استخدام حزم NPM/PyPI قديمة أو مزيفة أو إجراءات CI/CD غير مثبّتة ببصمة SHA.",
+      "cause_ku": "بەکارهێنانی پاکێجی کۆن یان ساختەی NPM/PyPI یان CI/CD کە بە SHA نەبەستراونەتەوە.",
       "impact": "زرع أبواب خلفية داخل التطبيق أثناء البناء وسرقة أسرار البيئة والمفاتيح تلقائياً.",
-      "mitigation": "فحص الاعتماديات دورياً (npm audit / pip-audit / Dependabot) وتثبيت الإصدارات وتقييد صلاحيات CI/CD."
+      "impact_ku": "چاندنی دەرگای پشتەوە لە ناو ئەپدا لە کاتی دروستکردن و دزینی نهێنی و کلیلەکان بە خۆکارانە.",
+      "mitigation": "فحص الاعتماديات دورياً (npm audit / pip-audit / Dependabot) وتثبيت الإصدارات وتقييد صلاحيات CI/CD.",
+      "mitigation_ku": "پشکنینی بەردەوامی پاکێجەکان (npm audit / pip-audit) و جێگیرکردنی وەشانەکان و سنووردارکردنی دەسەڵاتی CI/CD."
     },
     {
       "domain": "apps",
       "severity": "high",
       "code": "APP-06",
       "title": "التطبيقات المزيفة والأذونات المفرطة على الهواتف والمنصات",
+      "title_ku": "ئەپە ساختەکان و مۆڵەتە زیادەکان لەسەر مۆبایل و سەکۆکان",
       "cause": "تثبيت تطبيقات من خارج المتاجر الرسمية أو منحها أذونات الوصول للرسائل والملفات وإمكانية الوصول دون داعٍ.",
+      "cause_ku": "دامەزراندنی ئەپ لە دەرەوەی کۆگا فەرمییەکان یان پێدانی مۆڵەتی خوێندنەوەی نامە و فایل بەبێ پێویست.",
       "impact": "سرقة رموز التحقق المصرفية (OTP)، التجسس على البيانات، واختراق البريد المؤسسي.",
-      "mitigation": "اعتماد المتاجر الرسمية ومراجعة أذونات كل تطبيق وتطبيق إدارة الأجهزة المؤسسية (MDM) وتفعيل التحديث التلقائي."
+      "impact_ku": "دزینی کۆدی بانکی (OTP)، سیخوڕیکردن بەسەر داتا، و هاککردنی ئیمەیڵی دامەزراوەیی.",
+      "mitigation": "اعتماد المتاجر الرسمية ومراجعة أذونات كل تطبيق وتطبيق إدارة الأجهزة المؤسسية (MDM) وتفعيل التحديث التلقائي.",
+      "mitigation_ku": "بەکارهێنانی کۆگا فەرمییەکان و پێداچوونەوەی مۆڵەتی ئەپەکان و بەکارهێنانی MDM و نوێکردنەوەی خۆکار."
     },
     {
       "domain": "networks",
       "severity": "critical",
       "code": "NET-01",
       "title": "استغلال ثغرات جدران الحماية وبوابات VPN المكشوفة للإنترنت",
+      "title_ku": "قۆستنەوەی کەلێنی دیوارە ئاگرین و دەروازەکانی VPNی کراوە بەڕووی ئینتەرنێتدا",
       "cause": "تأخر ترقيع ثغرات يوم صفر في أجهزة المحيط (Firewalls / SSL-VPN / Routers) أو كشف لوحات الإدارة للخارج.",
+      "cause_ku": "دواکەوتنی نوێکردنەوەی کەلێنەکانی ڕۆژی سفر لە Firewall و VPN یان کردنەوەی پانێڵی بەڕێوەبردن بۆ دەرەوە.",
       "impact": "دخول مباشر للمهاجم إلى الشبكة الداخلية المؤسسية خلال دقائق دون الحاجة لتصيد الموظفين.",
-      "mitigation": "إغلاق واجهات الإدارة عن الإنترنت تماماً، تفعيل التحديثات الأمنية الفورية، والانتقال إلى Zero-Trust Access."
+      "impact_ku": "چوونەژوورەوەی ڕاستەوخۆی هاککەر بۆ ناو تۆڕی ناوخۆیی دامەزراوە لە ماوەی چەند خولەکێکدا.",
+      "mitigation": "إغلاق واجهات الإدارة عن الإنترنت تماماً، تفعيل التحديثات الأمنية الفورية، والانتقال إلى Zero-Trust Access.",
+      "mitigation_ku": "داخستنی تەواوەتی ڕووکاری بەڕێوەبردن لە ئینتەرنێت و نوێکردنەوەی خێرا و گواستنەوە بۆ Zero-Trust."
     },
     {
       "domain": "networks",
       "severity": "high",
       "code": "NET-02",
       "title": "هجمات حجب الخدمة الموزعة (DDoS Volumetric & L7)",
+      "title_ku": "هێرشەکانی وەستاندنی خزمەتگوزاری (DDoS Volumetric & L7)",
       "cause": "إغراق خطوط الإنترنت أو خوادم الويب بملايين الطلبات الوهمية من شبكات أجهزة مخترقة (Botnets).",
+      "cause_ku": "پڕکردنی هێڵی ئینتەرنێت یان سێرڤەر بە ملیۆنان داواکاری ساختە لە ڕێگەی تۆڕی ئامێرە هاککراوەکان (Botnets).",
       "impact": "خروج المواقع والخدمات والإنترنت المؤسسي عن الخدمة كلياً وخسائر تشغيلية مباشرة.",
-      "mitigation": "الاستعانة بخدمات امتصاص الهجمات (CDN/Anycast WAF)، تقييد المعدل (Rate Limiting)، وتكوين BGP Flowspec مع المزود."
+      "impact_ku": "لەکارکەوتنی تەواوەتی ماڵپەڕ و خزمەتگوزارییەکان و زیانی دارایی و کارکردنی ڕاستەوخۆ.",
+      "mitigation": "الاستعانة بخدمات امتصاص الهجمات (CDN/Anycast WAF)، تقييد المعدل (Rate Limiting)، وتكوين BGP Flowspec مع المزود.",
+      "mitigation_ku": "بەکارهێنانی CDN و Anycast WAF و سنووردارکردنی داواکاری و ڕێکخستنی BGP Flowspec لەگەڵ دابینکەر."
     },
     {
       "domain": "networks",
       "severity": "critical",
       "code": "NET-03",
       "title": "هجمات الاعتراض وانتحال المسار (MITM / ARP Spoofing / BGP Hijacking)",
+      "title_ku": "هێرشەکانی نێوەندگیری و دزینی ڕێگا (MITM / ARP Spoofing / BGP Hijacking)",
       "cause": "غياب التشفير الشامل أو ضعف حماية المبدلات الداخلية (DHCP Snooping / DAI) وعدم تفعيل RPKI.",
+      "cause_ku": "نەبوونی کۆدکردنی تەواو یان لاوازی پاراستنی سویچە ناوخۆییەکان و چالاکنەکردنی RPKI.",
       "impact": "التنصت على حركة البيانات الداخلية أو تحويل حركة النطاقات العالمية إلى خوادم المهاجم.",
-      "mitigation": "تفعيل Dynamic ARP Inspection وPort Security و802.1X داخلياً، وفرض HTTPS/TLS 1.3 وتوقيع RPKI/DNSSEC خارجياً."
+      "impact_ku": "گوێگرتن لە هاتوچۆی داتای ناوخۆیی یان گۆڕینی ئاڕاستەی دۆمەینەکان بۆ سێرڤەری هێرشبەر.",
+      "mitigation": "تفعيل Dynamic ARP Inspection وPort Security و802.1X داخلياً، وفرض HTTPS/TLS 1.3 وتوقيع RPKI/DNSSEC خارجياً.",
+      "mitigation_ku": "چالاککردنی DAI و Port Security و 802.1X لە ناوخۆ و سەپاندنی TLS 1.3 و RPKI/DNSSEC لە دەرەوە."
     },
     {
       "domain": "networks",
       "severity": "high",
       "code": "NET-04",
       "title": "غياب عزل الشبكات الداخلية وتسهيل الحركة الجانبية (Flat Network)",
+      "title_ku": "نەبوونی دابڕانی تۆڕی ناوخۆیی و ئاسانکاری بڵاوبوونەوە (Flat Network)",
       "cause": "وضع الخوادم والطابعات وكاميرات المراقبة وأجهزة الموظفين والضيوف في شبكة واحدة مفتوحة.",
+      "cause_ku": "دانانی سێرڤەر و پرینتەر و کامێرا و ئامێری فەرمانبەران و میوانان لە یەک تۆڕی کراوەدا.",
       "impact": "اختراق جهاز واحد (مثل طابعة أو كاميرا) يسمح للمهاجم بالانتقال مباشرة نحو خوادم قواعد البيانات.",
-      "mitigation": "تقسيم الشبكة إلى VLANs معزولة مع قوائم تحكم صارمة (ACLs / Micro-segmentation) بين القطاعات."
+      "impact_ku": "هاککردنی یەک ئامێر (وەک پرینتەر یان کامێرا) ڕێگە بە هاککەر دەدات ڕاستەوخۆ بچێتە سەر سێرڤەری داتا.",
+      "mitigation": "تقسيم الشبكة إلى VLANs معزولة مع قوائم تحكم صارمة (ACLs / Micro-segmentation) بين القطاعات.",
+      "mitigation_ku": "دابەشکردنی تۆڕ بۆ VLANی جیاواز لەگەڵ یاسای توندی ACL و دابڕانی ورد لە نێوان بەشەکاندا."
     },
     {
       "domain": "networks",
       "severity": "medium",
       "code": "NET-05",
       "title": "اختراق الشبكات اللاسلكية ونقاط الوصول المزيفة (Evil Twin / Weak Wi-Fi)",
+      "title_ku": "هاککردنی تۆڕی وایەرلێس و خاڵی گەیشتنی ساختە (Evil Twin / Weak Wi-Fi)",
       "cause": "استخدام تشفير قديم (WPA2-PSK بكلمة سر مشتركة) أو غياب مراقبة نقاط الوصول الدخيلة.",
+      "cause_ku": "بەکارهێنانی کۆدکردنی کۆن (WPA2-PSK بە یەک وشەی نهێنی) یان نەبوونی چاودێری خاڵە ساختەکان.",
       "impact": "التقاط بيانات الدخول والتسلل للشبكة الداخلية من محيط المبنى دون اتصال سلكي.",
-      "mitigation": "الترقية إلى WPA3-Enterprise (802.1X)، عزل شبكة الضيوف تماماً، وتفعيل كشف نقاط الوصول المزيفة (WIPS)."
+      "impact_ku": "گرتنی زانیاری چوونەژوورەوە و دزەکردنە ناو تۆڕی ناوخۆیی لە دەرەوەی بیناکەوە.",
+      "mitigation": "الترقية إلى WPA3-Enterprise (802.1X)، عزل شبكة الضيوف تماماً، وتفعيل كشف نقاط الوصول المزيفة (WIPS).",
+      "mitigation_ku": "بەرزکردنەوە بۆ WPA3-Enterprise، دابڕینی تەواوی تۆڕی میوانان، و چالاککردنی WIPS."
     },
     {
       "domain": "networks",
       "severity": "critical",
       "code": "NET-06",
       "title": "بقاء البروتوكولات القديمة وكلمات السر الافتراضية على الأجهزة",
+      "title_ku": "مانەوەی پرۆتۆکۆڵە کۆنەکان و وشەی نهێنی بنەڕەتی لەسەر ئامێرەکان",
       "cause": "تشغيل Telnet وHTTP وSNMPv1/v2 وSMBv1 أو ترك حسابات المصنع الافتراضية على الموجهات والمبدلات.",
+      "cause_ku": "کارکردنی Telnet و HTTP و SNMPv1 و SMBv1 یان هێشتنەوەی وشەی نهێنی کارگە لەسەر ڕاوتەر و سویچ.",
       "impact": "انتقال كلمات المرور بنص واضح في الشبكة وسيطرة فورية على البنية التحتية.",
-      "mitigation": "تعطيل كل البروتوكولات غير المشفرة واستخدام SSHv2 وSNMPv3 وHTTPS مع مصادقة مركزية (RADIUS/TACACS+)."
+      "impact_ku": "گواستنەوەی وشەی نهێنی بە دەقی ئاشکرا لە تۆڕدا و کۆنترۆڵکردنی خێرای تەواوی ژێرخان.",
+      "mitigation": "تعطيل كل البروتوكولات غير المشفرة واستخدام SSHv2 وSNMPv3 وHTTPS مع مصادقة مركزية (RADIUS/TACACS+).",
+      "mitigation_ku": "کوژاندنەوەی پرۆتۆکۆڵە بێ کۆدەکان و بەکارهێنانی SSHv2 و SNMPv3 و HTTPS لەگەڵ RADIUS/TACACS+."
     },
     {
       "domain": "servers",
       "severity": "critical",
       "code": "SRV-01",
       "title": "هجمات برامج الفدية وتشفير الخوادم والنسخ الاحتياطي (Ransomware)",
+      "title_ku": "هێرشی نەرمەکاڵای فیدیە و کۆدکردنی سێرڤەر و باکئەپ (Ransomware)",
       "cause": "دخول عبر RDP مكشوف أو تصيد أو ثغرة خادم ثم انتشار سريع لتشفير الملفات والـ Hypervisors والنسخ الاحتياطية المتصلة.",
+      "cause_ku": "چوونەژوورەوە لە ڕێگەی RDPی کراوە یان فیشینگ و کۆدکردنی خێرای فایل و Hypervisor و باکئەپە بەستراوەکان.",
       "impact": "شلل تام للمؤسسة وفقدان البيانات الحساسة أو تسريبها للابتزاز المالي.",
-      "mitigation": "تطبيق قاعدة النسخ الاحتياطي 3-2-1 مع نسخة غير قابلة للتعديل ومعزولة (Immutable/Air-gapped) وEDR على كل خادم."
+      "impact_ku": "وەستانی تەواوی دامەزراوە و لەدەستدانی داتا هەستیارەکان یان بڵاوکردنەوەیان بۆ هەڕەشەی دارایی.",
+      "mitigation": "تطبيق قاعدة النسخ الاحتياطي 3-2-1 مع نسخة غير قابلة للتعديل ومعزولة (Immutable/Air-gapped) وEDR على كل خادم.",
+      "mitigation_ku": "جێبەجێکردنی یاسای باکئەپی 3-2-1 لەگەڵ کۆپییەکی دابڕاو و نەگۆڕاو (Immutable) و دانانی EDR."
     },
     {
       "domain": "servers",
       "severity": "critical",
       "code": "SRV-02",
       "title": "كشف منافذ الإدارة العتادية والبعيدة للإنترنت (iDRAC / iLO / RDP / SSH)",
+      "title_ku": "کردنەوەی دەرچەکانی بەڕێوەبردنی سێرڤەر بۆ ئینتەرنێت (iDRAC / iLO / RDP / SSH)",
       "cause": "ربط منافذ إدارة الخوادم أو سطح المكتب البعيد مباشرة بعنوان IP عام دون VPN أو جدار حماية.",
+      "cause_ku": "بەستنەوەی ڕاستەوخۆی دەرچەی بەڕێوەبردنی سێرڤەر یان RDP بە IPی گشتی بەبێ VPN و Firewall.",
       "impact": "هجمات تخمين مستمرة أو استغلال ثغرات Firmware والسيطرة الكاملة على الخادم من مستوى BIOS.",
-      "mitigation": "عزل iDRAC/iLO/IPMI في شبكة إدارة داخلية فقط، إغلاق RDP عن الإنترنت، واستخدام Bastion/VPN مع مفاتيح SSH وMFA."
+      "impact_ku": "هێرشی بەردەوامی تاقیکردنەوەی وشەی نهێنی و دەستبەسەرداگرتنی سێرڤەر لە ئاستی BIOSدا.",
+      "mitigation": "عزل iDRAC/iLO/IPMI في شبكة إدارة داخلية فقط، إغلاق RDP عن الإنترنت، واستخدام Bastion/VPN مع مفاتيح SSH وMFA.",
+      "mitigation_ku": "دابڕینی iDRAC/iLO لە تۆڕی ناوخۆیی و داخستنی RDP لە ئینتەرنێت و بەکارهێنانی VPN و کلیلی SSH و MFA."
     },
     {
       "domain": "servers",
       "severity": "critical",
       "code": "SRV-03",
       "title": "سوء إعدادات الخوادم السحابية وقواعد البيانات المكشوفة",
+      "title_ku": "ڕێکخستنی هەڵەی سێرڤەرە هەورییەکان و بنکەدراوە کراوەکان",
       "cause": "ترك حاويات التخزين (S3/Blob) أو قواعد بيانات (MongoDB/Redis/Elasticsearch) عامة دون مصادقة.",
+      "cause_ku": "هێشتنەوەی کۆگای هەوری (S3/Blob) یان بنکەدراوەی MongoDB/Redis بە کراوەیی بەبێ پشتڕاستکردنەوە.",
       "impact": "تسريب ملايين السجلات خلال ساعات عبر محركات البحث عن الأجهزة المكشوفة مثل Shodan.",
-      "mitigation": "إغلاق الوصول العام افتراضياً، تفعيل التشفير أثناء التخزين والنقل، وتنفيذ فحص إعدادات سحابية مستمر (CSPM)."
+      "impact_ku": "دزەکردنی ملیۆنان تۆمار لە چەند کاتژمێرێکدا لە ڕێگەی بزوێنەرەکانی وەک Shodan.",
+      "mitigation": "إغلاق الوصول العام افتراضياً، تفعيل التشفير أثناء التخزين والنقل، وتنفيذ فحص إعدادات سحابية مستمر (CSPM).",
+      "mitigation_ku": "داخستنی گەیشتنی گشتی بە شێوەی بنەڕەتی و چالاککردنی کۆدکردن و پشکنینی بەردەوامی CSPM."
     },
     {
       "domain": "servers",
       "severity": "critical",
       "code": "SRV-04",
       "title": "تأخر ترقيع أنظمة التشغيل والـ Hypervisors (Unpatched Servers)",
+      "title_ku": "دواکەوتنی نوێکردنەوەی سیستەمی کارپێکردن و Hypervisor (Unpatched Servers)",
       "cause": "ترك خوادم الإنتاج أو أنظمة المحاكاة الافتراضية (ESXi/Linux/Windows Server) أشهراً دون تحديثات أمنية.",
+      "cause_ku": "هێشتنەوەی سێرڤەرەکانی کارپێکردن و ESXi/Linux/Windows بۆ چەند مانگێک بەبێ نوێکردنەوەی ئەمنی.",
       "impact": "استغلال ثغرات معروفة ومنشورة علناً (CISA KEV) للسيطرة على عشرات الخوادم الافتراضية دفعة واحدة.",
-      "mitigation": "اعتماد جدول ترقيع شهري إلزامي وترقيع طارئ خلال 48 ساعة للثغرات الحرجة مع اختبار التحديث في بيئة تجريبية أولاً."
+      "impact_ku": "قۆستنەوەی کەلێنە ناسراوەکان بۆ دەستبەسەرداگرتنی دەیان سێرڤەری خەیاڵی پێکەوە.",
+      "mitigation": "اعتماد جدول ترقيع شهري إلزامي وترقيع طارئ خلال 48 ساعة للثغرات الحرجة مع اختبار التحديث في بيئة تجريبية أولاً.",
+      "mitigation_ku": "دانانی خشتەی مانگانەی نوێکردنەوە و چارەسەری بەپەلە لە 48 کاتژمێردا بۆ کەلێنە مەترسیدارەکان."
     },
     {
       "domain": "servers",
       "severity": "high",
       "code": "SRV-05",
       "title": "تصعيد الصلاحيات وإساءة استخدام حسابات المدير (Privilege Escalation)",
+      "title_ku": "بەرزکردنەوەی دەسەڵات و خراپ بەکارهێنانی هەژماری بەڕێوەبەر (Privilege Escalation)",
       "cause": "تشغيل الخدمات والتطبيقات بصلاحيات root أو Domain Admin بدل حسابات خدمة محدودة.",
+      "cause_ku": "کارپێکردنی خزمەتگوزاری و ئەپەکان بە دەسەڵاتی root یان Domain Admin لەجیاتی هەژماری سنووردار.",
       "impact": "تحول أي ثغرة صغيرة في تطبيق ويب إلى سيطرة شاملة على الخادم بالكامل.",
-      "mitigation": "تطبيق مبدأ أقل الصلاحيات (Least Privilege)، فصل حسابات الخدمة، وتفعيل نظام PAM لمراقبة جلسات المدراء."
+      "impact_ku": "گۆڕینی بچووکترین کەلێن لە ئەپێکدا بۆ کۆنترۆڵکردنی تەواوی سێرڤەرەکە.",
+      "mitigation": "تطبيق مبدأ أقل الصلاحيات (Least Privilege)، فصل حسابات الخدمة، وتفعيل نظام PAM لمراقبة جلسات المدراء.",
+      "mitigation_ku": "جێبەجێکردنی کەمترین دەسەڵات (Least Privilege) و جیاکردنەوەی هەژمارەکان و بەکارهێنانی PAM."
     },
     {
       "domain": "servers",
       "severity": "medium",
       "code": "SRV-06",
       "title": "غياب الرصد المركزي وسجلات التدقيق (Logging & Monitoring Blind Spots)",
+      "title_ku": "نەبوونی چاودێری ناوەندی و تۆمارەکانی وردبینی (Logging Blind Spots)",
       "cause": "بقاء السجلات محلياً على الخادم فقط حيث يمكن للمهاجم مسحها، دون تنبيهات فورية للأنشطة المشبوهة.",
+      "cause_ku": "مانەوەی تۆمارەکان تەنها لەسەر سێرڤەر کە هاککەر دەتوانێت بیسڕێتەوە بەبێ ئاگادارکردنەوەی خێرا.",
       "impact": "بقاء الاختراق مخفياً لأسابيع أو أشهر دون اكتشاف حتى وقوع الضرر الأكبر.",
-      "mitigation": "إرسال سجلات الخوادم وجدران الحماية فورياً إلى منصة SIEM مركزية مع تنبيهات لمحاولات الدخول وتغيير الصلاحيات."
+      "impact_ku": "مانەوەی هاککردن بە شاراوەیی بۆ چەند هەفتە یان مانگێک تا کاتی زیانی گەورە.",
+      "mitigation": "إرسال سجلات الخوادم وجدران الحماية فورياً إلى منصة SIEM مركزية مع تنبيهات لمحاولات الدخول وتغيير الصلاحيات.",
+      "mitigation_ku": "ناردنی ڕاستەوخۆی تۆمارەکان بۆ سەکۆی ناوەندی SIEM لەگەڵ ئاگادارکردنەوە بۆ چالاکییە گوماناوییەکان."
     },
     {
       "domain": "global_errors",
       "severity": "critical",
       "code": "ERR-01",
       "title": "أعطال توجيه BGP العالمية وتوقف المنصات الكبرى",
+      "title_ku": "لەکارکەوتنی ئاڕاستەکردنی BGPی جیهانی و وەستانی سەکۆ گەورەکان",
       "cause": "خطأ بشري أو تحديث آلي غير مفحوص يسحب مسارات BGP أو يعلن مسارات خاطئة على مستوى العالم.",
+      "cause_ku": "هەڵەی مرۆیی یان نوێکردنەوەی نەپشکنراو کە ڕێگاکانی BGP دەسڕێتەوە یان بە هەڵە ڕایدەگەیەنێت.",
       "impact": "اختفاء منصات كبرى ومزودي إنترنت بالكامل عن الشبكة العالمية لساعات كما سُجّل في حوادث شهيرة.",
-      "mitigation": "تطبيق فحص التغييرات الآلي (Pre-flight Validation)، النشر التدريجي (Canary)، وتوفير وصول إدارة بديل (Out-of-Band)."
+      "impact_ku": "دیارنەمانی تەواوەتی سەکۆ گەورەکان و دابینکەرانی ئینتەرنێت بۆ چەند کاتژمێرێک لە جیهاندا.",
+      "mitigation": "تطبيق فحص التغييرات الآلي (Pre-flight Validation)، النشر التدريجي (Canary)، وتوفير وصول إدارة بديل (Out-of-Band).",
+      "mitigation_ku": "پشکنینی خۆکاری گۆڕانکارییەکان و بڵاوکردنەوەی قۆناغ بە قۆناغ و بوونی ڕێگای بەڕێوەبردنی جێگرەوە."
     },
     {
       "domain": "global_errors",
       "severity": "critical",
       "code": "ERR-02",
       "title": "تحديثات غير مختبرة على مستوى النواة والوكلاء الأمنيين (Kernel Outages)",
+      "title_ku": "نوێکردنەوەی تاقینەکراوە لە ئاستی ناوکی سیستەمدا (Kernel Outages)",
       "cause": "دفع ملفات تعريف أو تحديثات سريعة إلى ملايين الأجهزة دفعة واحدة دون طرح مرحلي (Staged Rollout).",
+      "cause_ku": "ناردنی نوێکردنەوەی خێرا بۆ ملیۆنان ئامێر پێکەوە بەبێ بڵاوکردنەوەی قۆناغ بە قۆناغ.",
       "impact": "انهيار شامل لأنظمة التشغيل (شاشة زرقاء) وتوقف مطارات وبنوك ومستشفيات حول العالم.",
-      "mitigation": "فرض الطرح المرحلي (Rings: 1% → 10% → 50% → 100%)، وإجراء اختبارات تكاملية قبل تعميم أي تحديث نواة."
+      "impact_ku": "ڕووخانی گشتگیری سیستەمەکان (شاشەی شین) و وەستانی فڕۆکەخانە و بانک و نەخۆشخانەکان لە جیهاندا.",
+      "mitigation": "فرض الطرح المرحلي (Rings: 1% → 10% → 50% → 100%)، وإجراء اختبارات تكاملية قبل تعميم أي تحديث نواة.",
+      "mitigation_ku": "سەپاندنی بڵاوکردنەوەی قۆناغ بە قۆناغ (1% → 10% → 50% → 100%) و تاقیکردنەوەی پێشوەختە."
     },
     {
       "domain": "global_errors",
       "severity": "high",
       "code": "ERR-03",
       "title": "انتهاء صلاحية شهادات التشفير SSL/TLS فجأة",
+      "title_ku": "بەسەرچوونی کتوپڕی بڕوانامەکانی کۆدکردنی SSL/TLS",
       "cause": "الاعتماد على التجديد اليدوي للشهادات أو نسيان شهادة داخلية لخدمة مصادقة أو بوابة API.",
+      "cause_ku": "پشتبەستن بە نوێکردنەوەی دەستی یان لەبیرکردنی بڕوانامەیەکی ناوخۆیی بۆ API یان چوونەژوورەوە.",
       "impact": "توقف المواقع والتطبيقات وواجهات الدفع فوراً مع تحذيرات أمنية للمستخدمين.",
-      "mitigation": "أتمتة التجديد عبر ACME/Certbot ومراقبة تواريخ الانتهاء مع تنبيهات مبكرة قبل 30 و14 و7 أيام."
+      "impact_ku": "وەستانی دەستبەجێی ماڵپەڕ و ئەپ و دەروازەکانی پارەدان لەگەڵ ئاگادارکردنەوەی ئەمنی بۆ بەکارهێنەران.",
+      "mitigation": "أتمتة التجديد عبر ACME/Certbot ومراقبة تواريخ الانتهاء مع تنبيهات مبكرة قبل 30 و14 و7 أيام.",
+      "mitigation_ku": "خۆکارکردنی نوێکردنەوە بە ACME/Certbot و چاودێری بەرواری بەسەرچوون بە ئاگادارکردنەوەی پێشوەختە."
     },
     {
       "domain": "global_errors",
       "severity": "critical",
       "code": "ERR-04",
       "title": "تسريب البيانات بسبب أخطاء إعدادات السحابة والصلاحيات العامة",
+      "title_ku": "دزەکردنی داتا بەهۆی هەڵەی ڕێکخستنی هەوری و دەسەڵاتی گشتی",
       "cause": "إتاحة حاويات النسخ الاحتياطي أو لوحات الاختبار للعموم بالخطأ أثناء التطوير ونسيان إغلاقها.",
+      "cause_ku": "کردنەوەی کۆگای باکئەپ یان پانێڵی تاقیکردنەوە بۆ گشتی بە هەڵە و لەبیرکردنی داخستنی.",
       "impact": "أحد أكثر أسباب تسريب البيانات تسجيلاً عالمياً، ويؤدي لغرامات قانونية وفقدان ثقة العملاء.",
-      "mitigation": "تفعيل سياسات المنع التلقائي للوصول العام (Org Guardrails) ومراجعة أسبوعية آلية لأي مورد مكشوف."
+      "impact_ku": "یەکێک لە زۆرترین هۆکارە تۆمارکراوەکانی دزەکردنی داتا لە جیهاندا و دەبێتە هۆی سزای یاسایی.",
+      "mitigation": "تفعيل سياسات المنع التلقائي للوصول العام (Org Guardrails) ومراجعة أسبوعية آلية لأي مورد مكشوف.",
+      "mitigation_ku": "چالاککردنی سیاسەتی ڕێگری خۆکار لە گەیشتنی گشتی و پشکنینی هەفتانەی سەرچاوە کراوەکان."
     },
     {
       "domain": "global_errors",
       "severity": "high",
       "code": "ERR-05",
       "title": "أخطاء إعدادات DNS وتوجيه النطاقات",
+      "title_ku": "هەڵەی ڕێکخستنەکانی DNS و ئاڕاستەکردنی دۆمەینەکان",
       "cause": "حذف سجل أساسي (A/MX/NS) أو تعديل خاطئ لـ TTL أو تعطل مزود DNS وحيد دون بديل.",
+      "cause_ku": "سڕینەوەی تۆمارێکی سەرەکی (A/MX/NS) یان دەستکاری هەڵەی TTL یان لەکارکەوتنی تاکە دابینکەری DNS.",
       "impact": "توقف الموقع والبريد الإلكتروني المؤسسي بالكامل رغم سلامة الخوادم نفسها.",
-      "mitigation": "إدارة سجلات DNS كـ Infrastructure-as-Code مع مراجعة مزدوجة واستخدام مزود DNS ثانوي احتياطي وتفعيل DNSSEC."
+      "impact_ku": "وەستانی تەواوی ماڵپەڕ و ئیمەیڵی دامەزراوە سەرەڕای سەلامەتی سێرڤەرەکان خۆیان.",
+      "mitigation": "إدارة سجلات DNS كـ Infrastructure-as-Code مع مراجعة مزدوجة واستخدام مزود DNS ثانوي احتياطي وتفعيل DNSSEC.",
+      "mitigation_ku": "بەڕێوەبردنی DNS بە کۆد لەگەڵ پێداچوونەوەی دوولایەنە و دابینکەری DNSی یەدەگ و DNSSEC."
     },
     {
       "domain": "global_errors",
       "severity": "critical",
       "code": "ERR-06",
       "title": "رفع مفاتيح API وكلمات المرور داخل المستودعات العامة",
+      "title_ku": "بارکردنی کلیلەکانی API و وشەی نهێنی بۆ ناو کۆگا گشتییەکان",
       "cause": "إدراج ملفات .env أو مفاتيح السحابة وقواعد البيانات في Git بالخطأ ورفعها إلى GitHub.",
+      "cause_ku": "دانانی فایلی .env یان کلیلی هەوری و بنکەدراوە لە Git بە هەڵە و بارکردنی بۆ GitHub.",
       "impact": "مسح تلقائي من مهاجمين خلال ثوانٍ لاستغلال المفاتيح في اختراق الخوادم أو تعدين العملات واستنزاف الفواتير.",
-      "mitigation": "حظر .env في .gitignore، تفعيل GitHub Secret Scanning وPush Protection، وتدوير أي مفتاح يُكشف فوراً."
+      "impact_ku": "پشکنینی خۆکار لەلایەن هاککەرانەوە لە چەند چرکەیەکدا بۆ هاککردنی سێرڤەر و تێچووی دارایی زۆر.",
+      "mitigation": "حظر .env في .gitignore، تفعيل GitHub Secret Scanning وPush Protection، وتدوير أي مفتاح يُكشف فوراً.",
+      "mitigation_ku": "قەدەغەکردنی .env لە .gitignore و چالاککردنی Secret Scanning و گۆڕینی دەستبەجێی هەر کلیلێکی ئاشکرابوو."
     }
   ]
 }

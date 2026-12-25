@@ -1,4 +1,4 @@
-"""اختبارات شاملة للتحقق من الأمان وسلامة البيانات ودليل الشركات ومخاطر الأمن وبناء صفحة مرصد ComsecIT."""
+"""اختبارات شاملة للتحقق من الأمان وسلامة البيانات والثيمات الـ 3 واللغة الكردية وبناء صفحة مرصد ComsecIT."""
 import base64
 import hashlib
 import json
@@ -28,7 +28,7 @@ class SecurityAndIntegrityTests(unittest.TestCase):
             seen_sections.add(sec)
         self.assertEqual(seen_sections, valid_sections)
 
-    def test_catalog_companies_guides_and_cyber_risks_valid(self):
+    def test_catalog_companies_guides_and_cyber_risks_bilingual_valid(self):
         cat = json.loads((ROOT / "data" / "catalog.json").read_text("utf-8"))
         companies = cat.get("companies", [])
         self.assertGreaterEqual(len(companies), 30)
@@ -36,13 +36,17 @@ class SecurityAndIntegrityTests(unittest.TestCase):
         for c in companies:
             self.assertTrue(c.get("name"))
             self.assertIn(c.get("category"), valid_cats)
-            self.assertTrue(c.get("focus"))
+            self.assertTrue(c.get("focus") and c.get("focus_ku"))
+            self.assertTrue(c.get("country") and c.get("country_ku"))
             for field in ("website", "contact", "support"):
                 if c.get(field):
                     self.assertTrue(c[field].startswith("https://"), f"رابط شركة غير آمن: {c}")
         guides = cat.get("guides", {})
         for key in ("internet", "networking", "servers", "printing"):
             self.assertGreaterEqual(len(guides.get(key, [])), 4)
+            for g in guides[key]:
+                for field in ("title", "title_ku", "tag", "tag_ku", "summary", "summary_ku"):
+                    self.assertTrue(g.get(field), f"حقل ناقص في الدليل {key}: {field}")
         risks = cat.get("cyber_risks", [])
         self.assertGreaterEqual(len(risks), 20)
         valid_domains = {"apps", "networks", "servers", "global_errors"}
@@ -51,7 +55,7 @@ class SecurityAndIntegrityTests(unittest.TestCase):
             self.assertIn(r.get("domain"), valid_domains)
             seen_domains.add(r["domain"])
             self.assertIn(r.get("severity"), {"critical", "high", "medium"})
-            for field in ("code", "title", "cause", "impact", "mitigation"):
+            for field in ("code", "title", "title_ku", "cause", "cause_ku", "impact", "impact_ku", "mitigation", "mitigation_ku"):
                 self.assertTrue(r.get(field), f"حقل ناقص في المخاطر: {field}")
         self.assertEqual(seen_domains, valid_domains)
 
@@ -149,13 +153,23 @@ class SecurityAndIntegrityTests(unittest.TestCase):
         self.assertNotIn("\u2028", encoded)
         self.assertEqual(json.loads(encoded), payload)
 
-    def test_built_site_has_valid_csp_omni_search_and_font_controls(self):
+    def test_built_site_has_csp_three_themes_kurdish_and_controls(self):
         out_file = build.build(ROOT)
         html_text = out_file.read_text("utf-8")
         self.assertTrue((ROOT / "_site" / ".nojekyll").exists())
         self.assertIsNone(build.PLACEHOLDER_RE.search(html_text))
-        for required_id in ('id="omni"', 'id="fontUp"', 'id="fontDown"', 'id="cyber-risks"', 'id="internet"', 'id="apps"'):
-            self.assertIn(required_id, html_text)
+        for token in (
+            'data-theme-val="sky"',
+            'data-theme-val="claude"',
+            'data-theme-val="gemini"',
+            'data-lang-val="ar"',
+            'data-lang-val="ku"',
+            'id="omni"',
+            'id="fontUp"',
+            'id="fontDown"',
+            'ڕوانگەی ComsecIT',
+        ):
+            self.assertIn(token, html_text)
 
         m_csp = re.search(r"script-src 'sha256-([^']+)'", html_text)
         self.assertIsNotNone(m_csp, "لم يُعثر على بصمة CSP في الصفحة المبنية")
