@@ -22,11 +22,11 @@
 :root{
  --bg:#080d1a;
  --bg-alt:#0d1426;
- --card:rgba(15,23,42,.82);
+ --card:rgba(15,23,42,.84);
  --card-solid:#0f172a;
  --card-hover:#162036;
  --line:rgba(51,65,85,.78);
- --line-strong:rgba(100,116,139,.55);
+ --line-strong:rgba(100,116,139,.58);
  --ink:#f1f5f9;
  --mute:#94a3b8;
  --subtle:#cbd5e1;
@@ -43,6 +43,10 @@
  --blue-glow:rgba(56,189,248,.14);
  --purple:#a78bfa;
  --purple-glow:rgba(167,139,250,.15);
+ --teal:#2dd4bf;
+ --teal-glow:rgba(45,212,191,.15);
+ --orange:#fb923c;
+ --orange-glow:rgba(251,146,60,.15);
  --shadow:0 10px 30px rgba(2,6,23,.45);
  --radius:14px;
  --radius-sm:9px;
@@ -50,7 +54,7 @@
 [data-theme="light"]{
  --bg:#f8fafc;
  --bg-alt:#f1f5f9;
- --card:rgba(255,255,255,.94);
+ --card:rgba(255,255,255,.95);
  --card-solid:#ffffff;
  --card-hover:#f8fafc;
  --line:#e2e8f0;
@@ -65,13 +69,17 @@
  --blue-glow:rgba(2,132,199,.1);
  --purple:#6d28d9;
  --purple-glow:rgba(109,40,217,.1);
+ --teal:#0f766e;
+ --teal-glow:rgba(15,118,110,.1);
+ --orange:#c2410c;
+ --orange-glow:rgba(194,65,12,.1);
  --shadow:0 6px 24px rgba(15,23,42,.08);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:5rem}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem;font-size:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 .98rem/1.75 Plex,Tahoma,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4{font-family:Kufi,Tahoma,sans-serif;font-weight:600;margin:0;text-wrap:balance}
-h2{font-size:clamp(1.45rem,2.4vw,1.9rem);line-height:1.35}
+h2{font-size:clamp(1.4rem,2.3vw,1.85rem);line-height:1.35}
 h3{font-size:1.1rem;line-height:1.45}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
@@ -79,48 +87,69 @@ a{color:inherit}
 [dir=ltr]{unicode-bidi:isolate}
 .skip{position:absolute;inset-inline-start:-9999px;top:0;background:var(--gold);color:#0f172a;font-weight:600;padding:.5rem 1rem;z-index:100;text-decoration:none}
 .skip:focus{inset-inline-start:.75rem;top:.75rem;border-radius:6px}
-.wrap{max-width:78rem;margin:auto;padding-inline:1.25rem}
+.wrap{max-width:80rem;margin:auto;padding-inline:1.25rem}
 
-/* شريط التنقل الثابت */
-.topbar{position:sticky;top:0;z-index:40;background:rgba(8,13,26,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-[data-theme="light"] .topbar{background:rgba(248,250,252,.9)}
-.nav{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;padding-block:.7rem}
-.brand{display:flex;align-items:center;gap:.6rem;font:600 1.25rem Kufi,Tahoma;text-decoration:none;margin-inline-end:auto;color:var(--ink)}
+/* شريط التنقل الثابت وأدوات الخط والمظهر */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(8,13,26,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+[data-theme="light"] .topbar{background:rgba(248,250,252,.94)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .85rem;padding-block:.65rem}
+.brand{display:flex;align-items:center;gap:.55rem;font:600 1.2rem Kufi,Tahoma;text-decoration:none;margin-inline-end:auto;color:var(--ink)}
 .brand-dot{width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
-.nav-links{display:flex;flex-wrap:wrap;gap:.2rem .35rem;align-items:center}
-.nav-links a{padding:.35rem .65rem;border-radius:7px;text-decoration:none;font-size:.88rem;color:var(--subtle);transition:background .15s,color .15s}
+.nav-links{display:flex;flex-wrap:wrap;gap:.15rem .25rem;align-items:center}
+.nav-links a{padding:.3rem .55rem;border-radius:7px;text-decoration:none;font-size:.84rem;color:var(--subtle);transition:background .15s,color .15s}
 .nav-links a:hover{background:var(--card-hover);color:var(--gold-hi)}
-.theme-btn{font:600 .84rem Plex,Tahoma;padding:.4rem .8rem;border-radius:8px;border:1px solid var(--line-strong);background:var(--card);color:var(--ink);cursor:pointer;transition:border-color .15s}
+.ctrl-group{display:inline-flex;align-items:center;gap:.3rem}
+.font-ctrl{display:inline-flex;align-items:center;border:1px solid var(--line-strong);border-radius:8px;overflow:hidden;background:var(--card)}
+.font-ctrl button{font:600 .8rem Plex,Tahoma;padding:.34rem .58rem;border:0;border-inline-start:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:background .15s,color .15s}
+.font-ctrl button:first-child{border-inline-start:0}
+.font-ctrl button:hover{background:var(--gold-glow);color:var(--gold-hi)}
+.font-ctrl button:disabled{opacity:.4;cursor:not-allowed}
+.theme-btn{font:600 .8rem Plex,Tahoma;padding:.36rem .72rem;border-radius:8px;border:1px solid var(--line-strong);background:var(--card);color:var(--ink);cursor:pointer;transition:border-color .15s}
 .theme-btn:hover{border-color:var(--gold)}
 
+/* شريط البحث الشامل السريع في أعلى المنصة */
+.omni-bar{background:var(--bg-alt);border-bottom:1px solid var(--line);padding-block:.85rem}
+.omni-box{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem}
+.omni-input-wrap{flex:1 1 22rem;position:relative;display:flex;align-items:center}
+.omni-input{width:100%;font:inherit;font-size:.96rem;color:var(--ink);padding:.62rem 1rem .62rem 4.8rem;border:1.5px solid var(--line-strong);border-radius:11px;background:var(--card);transition:border-color .15s,box-shadow .15s}
+.omni-input::placeholder{color:var(--mute)}
+.omni-input:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 3px var(--gold-glow)}
+.omni-kbd{position:absolute;inset-inline-end:.75rem;font:600 .75rem Plex,Tahoma;color:var(--mute);background:var(--bg);border:1px solid var(--line);padding:.12rem .45rem;border-radius:5px;pointer-events:none}
+.omni-clear{font:600 .84rem Plex,Tahoma;padding:.55rem .9rem;border-radius:9px;border:1px solid var(--line-strong);background:var(--card);color:var(--ink);cursor:pointer}
+.omni-clear:hover{border-color:var(--red-hi);color:#fda4af}
+.omni-panel{margin-top:1rem;padding:1.1rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--gold);box-shadow:var(--shadow)}
+.omni-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem;margin-bottom:.9rem}
+.omni-head strong{color:var(--gold-hi)}
+[data-theme="light"] .omni-head strong{color:var(--green)}
+
 /* الترويسة الرئيسية وشريط حالة التحديث */
-.hero-sec{padding-block:2.2rem 2.5rem;background:radial-gradient(circle at 18% 0%,rgba(0,103,71,.18),transparent 42%),radial-gradient(circle at 85% 10%,rgba(197,165,114,.14),transparent 40%),var(--bg);border-bottom:1px solid var(--line)}
-.status-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;padding:.75rem 1rem;margin-bottom:1.6rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);backdrop-filter:blur(16px);font-size:.88rem}
+.hero-sec{padding-block:1.8rem 2.2rem;background:radial-gradient(circle at 18% 0%,rgba(0,103,71,.18),transparent 42%),radial-gradient(circle at 85% 10%,rgba(197,165,114,.14),transparent 40%),var(--bg);border-bottom:1px solid var(--line)}
+.status-bar{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;padding:.7rem 1rem;margin-bottom:1.4rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);backdrop-filter:blur(16px);font-size:.86rem}
 .status-live{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;color:var(--green-hi)}
 .status-warn{color:var(--gold-hi)}
 .pulse{width:9px;height:9px;border-radius:50%;background:var(--green-hi);box-shadow:0 0 0 4px var(--green-glow)}
 .status-sep{color:var(--line-strong)}
-.status-link{margin-inline-start:auto;display:inline-flex;align-items:center;gap:.35rem;padding:.3rem .75rem;border-radius:7px;background:var(--gold-glow);border:1px solid rgba(197,165,114,.4);color:var(--gold-hi);text-decoration:none;font-weight:600;font-size:.84rem}
+.status-link{margin-inline-start:auto;display:inline-flex;align-items:center;gap:.35rem;padding:.28rem .72rem;border-radius:7px;background:var(--gold-glow);border:1px solid rgba(197,165,114,.4);color:var(--gold-hi);text-decoration:none;font-weight:600;font-size:.82rem}
 [data-theme="light"] .status-link{color:#7a5b24}
 .status-link:hover{background:var(--gold);color:#0f172a}
 
-.hero-grid{display:grid;grid-template-columns:minmax(0,5.2fr) minmax(0,6.8fr);gap:2rem;align-items:center}
-.hero-copy h1{font-size:clamp(1.85rem,3.4vw,2.75rem);line-height:1.3;letter-spacing:-.01em}
-.hero-copy .lead{margin:.8rem 0 1.4rem;color:var(--mute);max-width:38rem;font-size:1rem}
-.kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin-bottom:1.3rem}
-.kpi{padding:.9rem 1rem;border-radius:var(--radius-sm);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:.2rem}
-.kpi-val{font:600 1.55rem/1.15 Kufi,Tahoma;color:var(--gold-hi);font-variant-numeric:tabular-nums}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5.2fr) minmax(0,6.8fr);gap:1.8rem;align-items:center}
+.hero-copy h1{font-size:clamp(1.75rem,3.2vw,2.55rem);line-height:1.3}
+.hero-copy .lead{margin:.7rem 0 1.25rem;color:var(--mute);max-width:38rem;font-size:.96rem}
+.kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.kpi{padding:.85rem .95rem;border-radius:var(--radius-sm);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:.18rem}
+.kpi-val{font:600 1.5rem/1.15 Kufi,Tahoma;color:var(--gold-hi);font-variant-numeric:tabular-nums}
 [data-theme="light"] .kpi-val{color:var(--green)}
 .kpi-lbl{font-size:.82rem;color:var(--mute)}
-.kpi-sub{font-size:.76rem;color:var(--subtle);font-variant-numeric:tabular-nums}
+.kpi-sub{font-size:.75rem;color:var(--subtle);font-variant-numeric:tabular-nums}
 
-.radar-box{padding:1.1rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
-.pick{margin-top:.85rem;padding:.85rem 1rem;border-radius:var(--radius-sm);background:var(--bg-alt);border-inline-start:3px solid var(--gold);min-height:4.8rem}
-.pick a{font-weight:600;font-size:1.02rem;line-height:1.5;text-decoration:none}
+.radar-box{padding:1rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}
+.pick{margin-top:.8rem;padding:.8rem .95rem;border-radius:var(--radius-sm);background:var(--bg-alt);border-inline-start:3px solid var(--gold);min-height:4.5rem}
+.pick a{font-weight:600;font-size:1rem;line-height:1.5;text-decoration:none}
 .pick a:hover{color:var(--gold-hi);text-decoration:underline;text-underline-offset:.3em}
-.pick span{display:block;margin-top:.25rem;font-size:.84rem;color:var(--mute)}
+.pick span{display:block;margin-top:.22rem;font-size:.82rem;color:var(--mute)}
 #sky{display:block;width:100%;height:auto;overflow:visible}
-#sky text{font-family:Plex,Tahoma;fill:var(--mute);font-size:14px}
+#sky text{font-family:Plex,Tahoma;fill:var(--mute);font-size:13px}
 #sky .ring{fill:none;stroke:rgba(148,163,184,.28);stroke-width:1}
 #sky .rim{fill:#0b1329;stroke:var(--gold);stroke-width:2.5}
 [data-theme="light"] #sky .rim{fill:#0f172a}
@@ -132,125 +161,146 @@ a{color:inherit}
 #sky .net .dot{fill:var(--green-hi)}
 #sky .srv .dot{fill:var(--blue)}
 #sky .prt .dot{fill:var(--purple)}
+#sky .int .dot{fill:var(--teal)}
+#sky .app .dot{fill:var(--orange)}
 #sky .halo{fill:none;stroke:none;stroke-width:2}
 #sky .star:hover .halo,#sky .star:focus-visible .halo{stroke:#fff}
 #sky .star[aria-pressed=true] .dot{fill:#fff}
 #sky .star[aria-pressed=true] .halo{stroke:var(--gold)}
 
 /* الأقسام وعناوينها */
-main section{padding-block:3.2rem;border-bottom:1px solid var(--line)}
+main section{padding-block:3rem;border-bottom:1px solid var(--line)}
 main section.alt{background:var(--bg-alt)}
-.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.75rem 1.5rem;margin-bottom:1.4rem}
-.sec-eyebrow{display:inline-flex;align-items:center;gap:.45rem;font-size:.78rem;font-weight:600;letter-spacing:.02em;padding:.22rem .65rem;border-radius:99px;margin-bottom:.5rem;border:1px solid transparent}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:.75rem 1.5rem;margin-bottom:1.3rem}
+.sec-eyebrow{display:inline-flex;align-items:center;gap:.45rem;font-size:.76rem;font-weight:600;padding:.2rem .62rem;border-radius:99px;margin-bottom:.45rem;border:1px solid transparent}
 .ey-red{background:var(--red-glow);color:#fda4af;border-color:rgba(220,20,60,.35)}
 .ey-gold{background:var(--gold-glow);color:var(--gold-hi);border-color:rgba(197,165,114,.35)}
 .ey-green{background:var(--green-glow);color:#34d399;border-color:rgba(0,168,107,.35)}
 .ey-blue{background:var(--blue-glow);color:#7dd3fc;border-color:rgba(56,189,248,.35)}
 .ey-purple{background:var(--purple-glow);color:#c4b5fd;border-color:rgba(167,139,250,.35)}
+.ey-teal{background:var(--teal-glow);color:#5eead4;border-color:rgba(45,212,191,.35)}
+.ey-orange{background:var(--orange-glow);color:#fdba74;border-color:rgba(251,146,60,.35)}
 [data-theme="light"] .ey-red{color:#9f1239}
 [data-theme="light"] .ey-gold{color:#7a5b24}
 [data-theme="light"] .ey-green{color:#006747}
 [data-theme="light"] .ey-blue{color:#0369a1}
 [data-theme="light"] .ey-purple{color:#6d28d9}
-.sec-lead{margin:.35rem 0 0;color:var(--mute);max-width:48rem;font-size:.94rem}
-.sec-count{font-size:.86rem;color:var(--mute);background:var(--card);border:1px solid var(--line);padding:.3rem .75rem;border-radius:99px;font-variant-numeric:tabular-nums}
-.subhead{margin:2.2rem 0 1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+[data-theme="light"] .ey-teal{color:#0f766e}
+[data-theme="light"] .ey-orange{color:#c2410c}
+.sec-lead{margin:.32rem 0 0;color:var(--mute);max-width:50rem;font-size:.93rem}
+.sec-count{font-size:.84rem;color:var(--mute);background:var(--card);border:1px solid var(--line);padding:.28rem .72rem;border-radius:99px;font-variant-numeric:tabular-nums}
+.subhead{margin:2rem 0 .95rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
 
-/* شريط البحث والتصفية */
-.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.25rem;align-items:center}
-.tools input{flex:1 1 16rem;min-width:0;font:inherit;font-size:.92rem;color:var(--ink);padding:.52rem .9rem;border:1px solid var(--line-strong);border-radius:var(--radius-sm);background:var(--card)}
+/* شريط البحث والتصفية داخل الأقسام */
+.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;align-items:center}
+.tools input{flex:1 1 16rem;min-width:0;font:inherit;font-size:.9rem;color:var(--ink);padding:.5rem .88rem;border:1px solid var(--line-strong);border-radius:var(--radius-sm);background:var(--card)}
 .tools input::placeholder{color:var(--mute)}
 .tools input:focus{border-color:var(--gold);outline:none;box-shadow:0 0 0 2px var(--gold-glow)}
-.chips{display:flex;flex-wrap:wrap;gap:.4rem}
-.chip{font:600 .83rem Plex,Tahoma;color:var(--subtle);padding:.44rem .8rem;border:1px solid var(--line);background:var(--card);border-radius:8px;cursor:pointer;transition:all .15s}
+.chips{display:flex;flex-wrap:wrap;gap:.38rem}
+.chip{font:600 .82rem Plex,Tahoma;color:var(--subtle);padding:.42rem .76rem;border:1px solid var(--line);background:var(--card);border-radius:8px;cursor:pointer;transition:all .15s}
 .chip:hover{border-color:var(--gold);color:var(--ink)}
 .chip[aria-pressed=true]{background:var(--gold);color:#0f172a;border-color:var(--gold)}
 
-/* بطاقات الأخبار الاحترافية */
+/* بطاقات الأخبار والمخاطر الاحترافية */
 .cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:1rem}
-.card{display:flex;flex-direction:column;gap:.55rem;padding:1.1rem 1.15rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);transition:transform .16s ease,border-color .16s ease,background .16s ease;position:relative}
-.card:hover{transform:translateY(-2px);background:var(--card-hover);border-color:var(--line-strong);border-top-color:var(--gold-hi)}
+.card{display:flex;flex-direction:column;gap:.5rem;padding:1.08rem 1.12rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);transition:transform .16s ease,border-color .16s ease,background .16s ease}
+.card:hover{transform:translateY(-2px);background:var(--card-hover);border-color:var(--line-strong)}
 .card.t-sec{border-top-color:var(--red-hi)}
 .card.t-net{border-top-color:var(--green-hi)}
 .card.t-srv{border-top-color:var(--blue)}
 .card.t-prt{border-top-color:var(--purple)}
-.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.78rem;color:var(--mute)}
-.badge{display:inline-flex;align-items:center;gap:.3rem;padding:.16rem .55rem;border-radius:6px;font-weight:600;font-size:.76rem;background:var(--bg-alt);border:1px solid var(--line);color:var(--subtle)}
+.card.t-int{border-top-color:var(--teal)}
+.card.t-app{border-top-color:var(--orange)}
+.card-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.45rem;font-size:.77rem;color:var(--mute)}
+.badge{display:inline-flex;align-items:center;gap:.3rem;padding:.15rem .52rem;border-radius:6px;font-weight:600;font-size:.75rem;background:var(--bg-alt);border:1px solid var(--line);color:var(--subtle)}
 .badge-red{background:var(--red-glow);border-color:rgba(220,20,60,.4);color:#fda4af}
 .badge-green{background:var(--green-glow);border-color:rgba(0,168,107,.4);color:#34d399}
 .badge-gold{background:var(--gold-glow);border-color:rgba(197,165,114,.4);color:var(--gold-hi)}
 .badge-blue{background:var(--blue-glow);border-color:rgba(56,189,248,.4);color:#7dd3fc}
 .badge-purple{background:var(--purple-glow);border-color:rgba(167,139,250,.4);color:#c4b5fd}
+.badge-teal{background:var(--teal-glow);border-color:rgba(45,212,191,.4);color:#5eead4}
+.badge-orange{background:var(--orange-glow);border-color:rgba(251,146,60,.4);color:#fdba74}
 [data-theme="light"] .badge-red{color:#9f1239}
 [data-theme="light"] .badge-green{color:#006747}
 [data-theme="light"] .badge-gold{color:#7a5b24}
 [data-theme="light"] .badge-blue{color:#0369a1}
 [data-theme="light"] .badge-purple{color:#6d28d9}
-.card-title{font:600 1.02rem/1.55 Plex,Tahoma,sans-serif;text-decoration:none;color:var(--ink);overflow-wrap:anywhere}
+[data-theme="light"] .badge-teal{color:#0f766e}
+[data-theme="light"] .badge-orange{color:#c2410c}
+.card-title{font:600 1rem/1.55 Plex,Tahoma,sans-serif;text-decoration:none;color:var(--ink);overflow-wrap:anywhere}
 .card-title:hover{color:var(--gold-hi);text-decoration:underline;text-underline-offset:.28em}
-.card-orig{font-size:.82rem;color:var(--mute);line-height:1.5;text-align:right;overflow-wrap:anywhere}
-.card-desc{margin:0;font-size:.88rem;color:var(--subtle);line-height:1.6}
-.card-foot{margin-top:auto;padding-top:.55rem;border-top:1px dashed var(--line);display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.8rem;color:var(--mute)}
+.card-orig{font-size:.81rem;color:var(--mute);line-height:1.5;text-align:right;overflow-wrap:anywhere}
+.card-desc{margin:0;font-size:.87rem;color:var(--subtle);line-height:1.6}
+.card-foot{margin-top:auto;padding-top:.5rem;border-top:1px dashed var(--line);display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.79rem;color:var(--mute)}
 .card-link{color:var(--gold-hi);text-decoration:none;font-weight:600}
 [data-theme="light"] .card-link{color:var(--green)}
 .card-link:hover{text-decoration:underline}
 
-/* بطاقات الأدلة التقنية (الشبكات، الخوادم، الطابعات) */
-.guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:.85rem;margin-bottom:1.8rem}
-.guide-card{padding:1rem 1.1rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:.45rem}
-.guide-card h4{font-size:.98rem;color:var(--ink)}
-.guide-card p{margin:0;font-size:.86rem;color:var(--mute);line-height:1.65}
+/* بطاقات مخاطر الأمن السيبراني والأخطاء العالمية */
+.risk-rows{display:flex;flex-direction:column;gap:.4rem;margin-top:.2rem;font-size:.84rem}
+.risk-row{padding:.45rem .6rem;border-radius:7px;background:var(--bg-alt);border:1px solid var(--line);line-height:1.55}
+.risk-row strong{color:var(--ink);margin-inline-end:.3rem}
+.risk-row.mit{border-inline-start:3px solid var(--green-hi)}
+.risk-row.imp{border-inline-start:3px solid var(--red-hi)}
+
+/* بطاقات الأدلة التقنية */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr));gap:.85rem;margin-bottom:1.6rem}
+.guide-card{padding:.98rem 1.05rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:.42rem}
+.guide-card h4{font-size:.96rem;color:var(--ink)}
+.guide-card p{margin:0;font-size:.85rem;color:var(--mute);line-height:1.62}
 
 /* بطاقات الشركات العالمية والتواصل */
 .comp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:1rem}
-.comp-card{padding:1.1rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:.6rem;transition:border-color .15s,transform .15s}
+.comp-card{padding:1.05rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:.55rem;transition:border-color .15s,transform .15s}
 .comp-card:hover{border-color:var(--gold);transform:translateY(-2px)}
 .comp-top{display:flex;align-items:flex-start;justify-content:space-between;gap:.6rem}
-.comp-name{font:600 1.08rem Kufi,Tahoma;color:var(--ink)}
+.comp-name{font:600 1.05rem Kufi,Tahoma;color:var(--ink)}
 .comp-country{font-size:.78rem;color:var(--mute)}
-.comp-actions{margin-top:auto;padding-top:.65rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.45rem}
-.btn-sm{display:inline-flex;align-items:center;gap:.3rem;padding:.34rem .68rem;border-radius:7px;font-size:.79rem;font-weight:600;text-decoration:none;border:1px solid var(--line-strong);background:var(--bg-alt);color:var(--ink);transition:all .15s}
+.comp-actions{margin-top:auto;padding-top:.6rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.42rem}
+.btn-sm{display:inline-flex;align-items:center;gap:.3rem;padding:.32rem .65rem;border-radius:7px;font-size:.78rem;font-weight:600;text-decoration:none;border:1px solid var(--line-strong);background:var(--bg-alt);color:var(--ink);transition:all .15s}
 .btn-sm:hover{border-color:var(--gold);color:var(--gold-hi)}
 .btn-sm.primary{background:var(--green);border-color:var(--green-hi);color:#fff}
 .btn-sm.primary:hover{background:var(--green-hi);color:#fff}
 
 /* الإصدارات والأزرار */
 .rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,15rem),1fr));gap:.85rem}
-.rel-card{padding:.9rem 1rem;border-radius:var(--radius-sm);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:.25rem}
+.rel-card{padding:.88rem .98rem;border-radius:var(--radius-sm);background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:.25rem}
 .rel-card a{font-weight:600;text-decoration:none}
 .rel-card a:hover{color:var(--gold-hi)}
-.rel-date{color:var(--mute);font-size:.82rem}
-.more{display:inline-flex;align-items:center;gap:.4rem;margin-top:1.15rem;font:600 .9rem Plex,Tahoma;color:#0f172a;background:var(--gold);border:0;border-radius:9px;padding:.62rem 1.35rem;cursor:pointer;transition:background .15s}
+.rel-date{color:var(--mute);font-size:.8rem}
+.more{display:inline-flex;align-items:center;gap:.4rem;margin-top:1.1rem;font:600 .88rem Plex,Tahoma;color:#0f172a;background:var(--gold);border:0;border-radius:9px;padding:.58rem 1.3rem;cursor:pointer;transition:background .15s}
 .more:hover{background:var(--gold-hi)}
-.empty{padding:1.25rem;border-radius:var(--radius-sm);background:var(--card);border:1px dashed var(--line-strong);color:var(--mute);text-align:center}
+.empty{padding:1.2rem;border-radius:var(--radius-sm);background:var(--card);border:1px dashed var(--line-strong);color:var(--mute);text-align:center}
 
 /* التعلّم والقاموس */
-.learn-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
-.panel{padding:1.35rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line)}
-.panel label{display:flex;gap:.85rem;padding-block:.85rem;border-top:1px solid var(--line);cursor:pointer}
-.panel input[type=checkbox]{width:1.25rem;height:1.25rem;margin-top:.2rem;accent-color:var(--green-hi);flex:none}
+.learn-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem}
+.panel{padding:1.3rem;border-radius:var(--radius);background:var(--card);border:1px solid var(--line)}
+.panel label{display:flex;gap:.82rem;padding-block:.8rem;border-top:1px solid var(--line);cursor:pointer}
+.panel input[type=checkbox]{width:1.2rem;height:1.2rem;margin-top:.2rem;accent-color:var(--green-hi);flex:none}
 .panel label b{display:block;color:var(--ink)}
-.panel label span{color:var(--mute);font-size:.9rem}
-.panel progress{width:100%;height:.55rem;accent-color:var(--green-hi);margin:.5rem 0 1rem}
-details{border-top:1px solid var(--line);padding-block:.72rem}
+.panel label span{color:var(--mute);font-size:.88rem}
+.panel progress{width:100%;height:.55rem;accent-color:var(--green-hi);margin:.5rem 0 .9rem}
+details{border-top:1px solid var(--line);padding-block:.68rem}
 summary{font-weight:600;cursor:pointer;color:var(--ink)}
-details p{margin:.35rem 0 0;color:var(--mute);font-size:.9rem}
+details p{margin:.32rem 0 0;color:var(--mute);font-size:.88rem}
 
-/* التذييل ولوحة التأكد من التحديث */
-footer{background:var(--card-solid);border-top:1px solid var(--line);padding-block:2.2rem;color:var(--mute);font-size:.88rem}
-.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:1.5rem;align-items:start}
-.foot-box{padding:1rem 1.15rem;border-radius:var(--radius-sm);background:var(--bg-alt);border:1px solid var(--line)}
-.foot-box h3{font-size:.98rem;color:var(--ink);margin-bottom:.45rem}
-.foot-box p{margin:.25rem 0}
+/* التذييل */
+footer{background:var(--card-solid);border-top:1px solid var(--line);padding-block:2.1rem;color:var(--mute);font-size:.86rem}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:1.4rem;align-items:start}
+.foot-box{padding:1rem 1.1rem;border-radius:var(--radius-sm);background:var(--bg-alt);border:1px solid var(--line)}
+.foot-box h3{font-size:.96rem;color:var(--ink);margin-bottom:.4rem}
+.foot-box p{margin:.24rem 0}
+.foot-brand{color:var(--ink);font-weight:600}
 
-@media(max-width:58rem){
+@media(max-width:60rem){
  .hero-grid,.learn-grid,.foot-grid{grid-template-columns:minmax(0,1fr)}
  .status-link{margin-inline-start:0}
- #sky text{font-size:18px}
+ #sky text{font-size:17px}
 }
-@media(max-width:36rem){
+@media(max-width:38rem){
  .kpi-grid{grid-template-columns:minmax(0,1fr)}
- main section{padding-block:2.2rem}
+ main section{padding-block:2.1rem}
+ .omni-kbd{display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -262,18 +312,47 @@ footer{background:var(--card-solid);border-top:1px solid var(--line);padding-blo
  <div class="wrap nav">
   <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span><span>{{NAME}}</span></a>
   <nav class="nav-links" aria-label="أقسام المنصة">
+   <a href="#cyber-risks">مخاطر الأمن</a>
    <a href="#security">الاختراقات</a>
    <a href="#news">الذكاء الاصطناعي</a>
+   <a href="#internet">الإنترنت</a>
+   <a href="#apps">التطبيقات</a>
    <a href="#networking">الشبكات</a>
    <a href="#servers">الخوادم</a>
    <a href="#printing">الطابعات</a>
-   <a href="#companies">الشركات العالمية</a>
+   <a href="#companies">الشركات</a>
    <a href="#github">GitHub</a>
-   <a href="#learn">تعلّم</a>
   </nav>
-  <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل المظهر">الوضع النهاري</button>
+  <div class="ctrl-group">
+   <div class="font-ctrl" role="group" aria-label="تكبير وتصغير الخط">
+    <button id="fontDown" type="button" title="تصغير الخط" aria-label="تصغير الخط">A-</button>
+    <button id="fontReset" type="button" title="الحجم الافتراضي للخط" aria-label="إعادة حجم الخط للافتراضي" class="num">100%</button>
+    <button id="fontUp" type="button" title="تكبير الخط" aria-label="تكبير الخط">A+</button>
+   </div>
+   <button class="theme-btn" id="themeBtn" type="button" aria-label="تبديل المظهر">الوضع النهاري</button>
+  </div>
  </div>
 </header>
+
+<div class="omni-bar" role="search" aria-label="البحث الشامل في كل محتويات المنصة">
+ <div class="wrap">
+  <div class="omni-box">
+   <div class="omni-input-wrap">
+    <input id="omni" class="omni-input" type="search" placeholder="ابحث فوراً في كل المنصة: الأخبار، الاختراقات، مخاطر الشبكات والتطبيقات والخوادم، الإنترنت، الطابعات، الشركات، الثغرات..." aria-label="البحث الشامل في كل محتويات المنصة">
+    <span class="omni-kbd" aria-hidden="true">/ للبحث</span>
+   </div>
+   <button id="omniClear" class="omni-clear" type="button" hidden>مسح البحث</button>
+  </div>
+  <div id="omniPanel" class="omni-panel" hidden aria-live="polite">
+   <div class="omni-head">
+    <strong id="omniCount" class="num"></strong>
+    <span style="font-size:.82rem;color:var(--mute)">نتائج فورية من كافة أقسام المنصة</span>
+   </div>
+   <div id="omniResults" class="cards-grid"></div>
+   <button id="omniMore" class="more" type="button" hidden>عرض المزيد من نتائج البحث</button>
+  </div>
+ </div>
+</div>
 
 <div id="top" class="hero-sec">
  <div class="wrap">
@@ -284,14 +363,14 @@ footer{background:var(--card-solid);border-top:1px solid var(--line);padding-blo
    <span class="status-sep">|</span>
    <span id="statusHealth" class="num"></span>
    <span class="status-sep">|</span>
-   <span>التحديث التلقائي: 6:17 ص و6:17 م (بغداد)</span>
+   <span>تحديث تلقائي: 6:17 ص و6:17 م (بغداد)</span>
    <a class="status-link" href="{{REPO_URL}}/actions" target="_blank" rel="noopener noreferrer">سجل التحديثات على GitHub ↗</a>
   </div>
 
   <div class="hero-grid">
    <div class="hero-copy">
-    <h1>مرصد الذكاء الاصطناعي والبنية التحتية والأمن السيبراني</h1>
-    <p class="lead">بوابة تقنية عربية مُحدّثة تلقائياً مرتين يومياً لمتابعة أخبار الذكاء الاصطناعي، الاختراقات والثغرات، الشبكات، الخوادم، الطابعات والسكنرات، ودليل التواصل مع الشركات العالمية.</p>
+    <h1>مرصد الذكاء الاصطناعي والأمن السيبراني والبنية التحتية</h1>
+    <p class="lead">بوابة تقنية عربية شاملة ومؤمّنة تتحدث تلقائياً مرتين يومياً لمتابعة الاختراقات، مخاطر الشبكات والتطبيقات والخوادم، أخبار الإنترنت والتطبيقات، الخوادم، الطابعات والسكنرات، ودليل الشركات العالمية.</p>
     <div class="kpi-grid" id="kpis"></div>
    </div>
    <div class="radar-box">
@@ -303,19 +382,37 @@ footer{background:var(--card-solid);border-top:1px solid var(--line);padding-blo
 </div>
 
 <main id="main">
- <section id="security" class="alt">
+ <section id="cyber-risks" class="alt">
   <div class="wrap">
    <div class="sec-head">
     <div>
-     <span class="sec-eyebrow ey-red">أمن سيبراني وتهديدات</span>
-     <h2>الاختراقات والهجمات وثغرات المكتبات</h2>
-     <p class="sec-lead">أحدث الهجمات المستغلة للذكاء الاصطناعي وثغرات اليوم الصفر والتنبيهات الأمنية لمكتبات Python.</p>
+     <span class="sec-eyebrow ey-red">حماية استباقية وتدقيق عالمي</span>
+     <h2>مخاطر الأمن السيبراني وأمن التطبيقات وأكثر الأخطاء العالمية المسجلة</h2>
+     <p class="sec-lead">دليل تنفيذي تفاعلي يوضح أخطر تهديدات الشبكات والتطبيقات والمنصات والخوادم، وأشهر الأخطاء التشغيلية المسجلة عالمياً مع أسبابها وطرق الوقاية العملية.</p>
+    </div>
+    <span class="sec-count" id="riskCount"></span>
+   </div>
+   <div class="tools">
+    <input id="rq" type="search" placeholder="ابحث في المخاطر والأخطاء (BGP, OWASP, Ransomware, SSL, iDRAC, API)..." aria-label="ابحث في مخاطر الأمن السيبراني">
+    <div class="chips" id="rcats"></div>
+   </div>
+   <div class="cards-grid" id="rlist"></div>
+  </div>
+ </section>
+
+ <section id="security">
+  <div class="wrap">
+   <div class="sec-head">
+    <div>
+     <span class="sec-eyebrow ey-red">تنبيهات واختراقات حية</span>
+     <h2>الاختراقات والهجمات وثغرات المكتبات والمنصات</h2>
+     <p class="sec-lead">تغطية يومية مباشرة من CISA وBleepingComputer وThe Hacker News وDark Reading وSecurityWeek وKrebs on Security بالإضافة إلى ثغرات CVE / GHSA.</p>
     </div>
     <span class="sec-count" id="secCount"></span>
    </div>
-   <div class="tools"><input id="sq" type="search" placeholder="ابحث في الاختراقات والهجمات..." aria-label="ابحث في الاختراقات والهجمات"><div class="chips" id="ssrc"></div></div>
+   <div class="tools"><input id="sq" type="search" placeholder="ابحث في الاختراقات وتنبيهات CISA..." aria-label="ابحث في الاختراقات والهجمات"><div class="chips" id="ssrc"></div></div>
    <div class="cards-grid" id="slist"></div>
-   <button class="more" id="smore" type="button" hidden>عرض المزيد من أخبار الاختراقات</button>
+   <button class="more" id="smore" type="button" hidden>عرض المزيد من التنبيهات الأمنية</button>
    <div id="advs" hidden>
     <div class="subhead"><h3>ثغرات مكتبات الذكاء الاصطناعي (CVE / GHSA)</h3><span class="sec-count" id="advCount"></span></div>
     <div class="cards-grid" id="adv"></div>
@@ -323,7 +420,7 @@ footer{background:var(--card-solid);border-top:1px solid var(--line);padding-blo
   </div>
  </section>
 
- <section id="news">
+ <section id="news" class="alt">
   <div class="wrap">
    <div class="sec-head">
     <div>
@@ -339,11 +436,45 @@ footer{background:var(--card-solid);border-top:1px solid var(--line);padding-blo
   </div>
  </section>
 
- <section id="networking" class="alt">
+ <section id="internet">
   <div class="wrap">
    <div class="sec-head">
     <div>
-     <span class="sec-eyebrow ey-green">الشبكات والبنية التحتية</span>
+     <span class="sec-eyebrow ey-teal">الإنترنت وخدمات الاتصال</span>
+     <h2>أخبار الإنترنت وخدمات الإنترنت العالمية</h2>
+     <p class="sec-lead">البنية التحتية للإنترنت، الألياف الضوئية، الأقمار الصناعية، أعطال BGP وDNS وحماية DDoS من Cloudflare وAPNIC وBroadband Breakfast وRIPE Labs.</p>
+    </div>
+    <span class="sec-count" id="intCount"></span>
+   </div>
+   <div class="guide-grid" id="intGuides"></div>
+   <div class="subhead"><h3>آخر أخبار الإنترنت وخدمات الإنترنت</h3></div>
+   <div class="tools"><input id="iq" type="search" placeholder="ابحث في أخبار الإنترنت (Fiber, DNS, BGP, DDoS, Starlink, IPv6)..." aria-label="ابحث في أخبار الإنترنت"><div class="chips" id="isrc"></div></div>
+   <div class="cards-grid" id="ilist"></div>
+   <button class="more" id="imore" type="button" hidden>عرض أخبار إنترنت أقدم</button>
+  </div>
+ </section>
+
+ <section id="apps" class="alt">
+  <div class="wrap">
+   <div class="sec-head">
+    <div>
+     <span class="sec-eyebrow ey-orange">التطبيقات والمنصات</span>
+     <h2>أخبار التطبيقات وتحديثات الأنظمة والمنصات</h2>
+     <p class="sec-lead">أحدث إطلاقات التطبيقات وتحديثات Android وiOS وWindows والمتصفحات والمنصات الرقمية من TechCrunch Apps و9to5Google و9to5Mac وgHacks.</p>
+    </div>
+    <span class="sec-count" id="appCount"></span>
+   </div>
+   <div class="tools"><input id="aq" type="search" placeholder="ابحث في أخبار التطبيقات (Android, iOS, Chrome, Windows, WhatsApp)..." aria-label="ابحث في أخبار التطبيقات"><div class="chips" id="asrc"></div></div>
+   <div class="cards-grid" id="alist"></div>
+   <button class="more" id="amore" type="button" hidden>عرض أخبار تطبيقات أقدم</button>
+  </div>
+ </section>
+
+ <section id="networking">
+  <div class="wrap">
+   <div class="sec-head">
+    <div>
+     <span class="sec-eyebrow ey-green">الشبكات وأجهزتها</span>
      <h2>الشبكات وأجهزة الشبكات وآخر أخبارها</h2>
      <p class="sec-lead">دليل منظم لأهم أجهزة ومعايير الشبكات الحديثة، تليه آخر أخبار الشبكات العالمية يومياً.</p>
     </div>
@@ -351,19 +482,19 @@ footer{background:var(--card-solid);border-top:1px solid var(--line);padding-blo
    </div>
    <div class="guide-grid" id="netGuides"></div>
    <div class="subhead"><h3>آخر أخبار الشبكات والأجهزة الشبكية</h3></div>
-   <div class="tools"><input id="nq" type="search" placeholder="ابحث في أخبار الشبكات (Cisco, Wi-Fi, BGP, Firewall)..." aria-label="ابحث في أخبار الشبكات"><div class="chips" id="nsrc"></div></div>
+   <div class="tools"><input id="nq" type="search" placeholder="ابحث في أخبار الشبكات (Cisco, Wi-Fi, Switch, Firewall)..." aria-label="ابحث في أخبار الشبكات"><div class="chips" id="nsrc"></div></div>
    <div class="cards-grid" id="nlist"></div>
    <button class="more" id="nmore" type="button" hidden>عرض أخبار شبكات أقدم</button>
   </div>
  </section>
 
- <section id="servers">
+ <section id="servers" class="alt">
   <div class="wrap">
    <div class="sec-head">
     <div>
      <span class="sec-eyebrow ey-blue">الخوادم ومراكز البيانات</span>
      <h2>الخوادم وأحدث بياناتها والأحداث المهمة</h2>
-     <p class="sec-lead">نظرة عملية على منظومة الخوادم الحديثة ومراكز البيانات، وأحدث الأخبار التقنية من ServeTheHome وDataCenterDynamics وPhoronix.</p>
+     <p class="sec-lead">منظومة الخوادم الحديثة ومراكز البيانات وأحدث الأخبار التقنية من ServeTheHome وDataCenterDynamics وPhoronix.</p>
     </div>
     <span class="sec-count" id="srvCount"></span>
    </div>
@@ -375,7 +506,7 @@ footer{background:var(--card-solid);border-top:1px solid var(--line);padding-blo
   </div>
  </section>
 
- <section id="printing" class="alt">
+ <section id="printing">
   <div class="wrap">
    <div class="sec-head">
     <div>
@@ -393,7 +524,7 @@ footer{background:var(--card-solid);border-top:1px solid var(--line);padding-blo
   </div>
  </section>
 
- <section id="companies">
+ <section id="companies" class="alt">
   <div class="wrap">
    <div class="sec-head">
     <div>
@@ -404,14 +535,14 @@ footer{background:var(--card-solid);border-top:1px solid var(--line);padding-blo
     <span class="sec-count" id="compCount"></span>
    </div>
    <div class="tools">
-    <input id="cq" type="search" placeholder="ابحث باسم الشركة أو التخصص (OpenAI, Cisco, Dell, HP, MikroTik)..." aria-label="ابحث في دليل الشركات">
+    <input id="cq" type="search" placeholder="ابحث باسم الشركة أو التخصص (OpenAI, Cisco, Cloudflare, Dell, HP)..." aria-label="ابحث في دليل الشركات">
     <div class="chips" id="ccats"></div>
    </div>
    <div class="comp-grid" id="clist"></div>
   </div>
  </section>
 
- <section id="github" class="alt">
+ <section id="github">
   <div class="wrap">
    <div class="sec-head">
     <div>
@@ -429,7 +560,7 @@ footer{background:var(--card-solid);border-top:1px solid var(--line);padding-blo
   </div>
  </section>
 
- <section id="learn">
+ <section id="learn" class="alt">
   <div class="wrap learn-grid">
    <div class="panel">
     <h2>مسار التعلّم في 12 أسبوعاً</h2>
@@ -439,7 +570,7 @@ footer{background:var(--card-solid);border-top:1px solid var(--line);padding-blo
    </div>
    <div class="panel">
     <h2>قاموس المصطلحات التقنية والأمنية</h2>
-    <p class="sec-lead">مصطلحات أساسية تتكرر في أخبار الذكاء الاصطناعي والأمن السيبراني والبنية التحتية.</p>
+    <p class="sec-lead">مصطلحات أساسية تتكرر في أخبار الذكاء الاصطناعي والأمن السيبراني والإنترنت والبنية التحتية.</p>
     <div id="terms"></div>
    </div>
   </div>
@@ -449,13 +580,13 @@ footer{background:var(--card-solid);border-top:1px solid var(--line);padding-blo
 <footer>
  <div class="wrap foot-grid">
   <div>
-   <p><strong style="color:var(--ink)">{{NAME}}</strong> — {{TAGLINE}}</p>
+   <p><span class="foot-brand">{{NAME}}</span> — {{TAGLINE}}</p>
    <p id="upd"></p>
    <p>العناوين والبيانات ملك لناشريها، وكل رابط يفتح المصدر الرسمي مباشرة مع حماية الخصوصية (No-Referrer) وسياسة أمان محتوى صارمة (CSP SHA-256).</p>
   </div>
   <div class="foot-box">
    <h3>كيف تطمئن من استمرار التحديث اليومي؟</h3>
-   <p>1. راقب شريط الحالة الأخضر في أعلى الصفحة وتاريخ آخر تحديث بتوقيت بغداد.</p>
+   <p>1. راقب شريط الحالة الأخضر في أعلى الصفحة وتاريخ آخر تحديث بتوقيت بغداد وعدد المصادر السليمة.</p>
    <p>2. اضغط على <a class="card-link" href="{{REPO_URL}}/actions" target="_blank" rel="noopener noreferrer">سجل GitHub Actions ↗</a> لمشاهدة كل عملية تحديث صباحاً ومساءً وتقرير كل مصدر.</p>
   </div>
  </div>
@@ -472,6 +603,15 @@ const num=n=>Number(n||0).toLocaleString('en-US');
 const norm=t=>(t||'').toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[\u064b-\u0652]/g,'');
 const extLink=(u,text,cls='',dir='')=>el('a',{href:safe(u),target:'_blank',rel:'noopener noreferrer',className:cls,...(dir?{dir}:{})},text);
 
+/* التحكم في حجم الخط (تكبير / تصغير / افتراضي) */
+(()=>{const MIN=85,MAX=135,STEP=10,root=document.documentElement;
+ let size=100;try{const v=Number(localStorage.getItem('marsad_font'));if(Number.isFinite(v)&&v>=MIN&&v<=MAX)size=Math.round(v/5)*5}catch{}
+ const apply=s=>{size=Math.min(MAX,Math.max(MIN,s));root.style.fontSize=size+'%';$('fontReset').textContent=size+'%';$('fontDown').disabled=size<=MIN;$('fontUp').disabled=size>=MAX;try{localStorage.setItem('marsad_font',String(size))}catch{}};
+ apply(size);
+ $('fontUp').onclick=()=>apply(size+STEP);
+ $('fontDown').onclick=()=>apply(size-STEP);
+ $('fontReset').onclick=()=>apply(100)})();
+
 /* تبديل الوضع الليلي / النهاري */
 (()=>{const root=document.documentElement,btn=$('themeBtn');
  let saved='dark';try{const t=localStorage.getItem('marsad_theme');if(t==='light'||t==='dark')saved=t}catch{}
@@ -479,7 +619,7 @@ const extLink=(u,text,cls='',dir='')=>el('a',{href:safe(u),target:'_blank',rel:'
  apply(saved);
  btn.onclick=()=>{saved=saved==='dark'?'light':'dark';apply(saved);try{localStorage.setItem('marsad_theme',saved)}catch{}}})();
 
-/* تصنيف البيانات */
+/* تجهيز البيانات */
 const sources=Array.isArray(D.sources)?D.sources:[];
 const srcSec=new Map(sources.map(s=>[s.name,s.section||(s.security?'security':'ai')]));
 const newsList=(Array.isArray(D.news)?D.news:[]).map(n=>({...n,section:n.section||srcSec.get(n.source)||'ai'}));
@@ -488,10 +628,36 @@ const releases=Array.isArray(D.releases)?D.releases:[];
 const advisories=Array.isArray(D.advisories)?D.advisories:[];
 const companies=Array.isArray(D.companies)?D.companies:[];
 const guides=D.guides||{};
+const risks=Array.isArray(D.cyber_risks)?D.cyber_risks:[];
 const probs=Array.isArray(D.problems)?D.problems:[];
 const health=D.health||{sources_ok:Math.max(0,sources.length-probs.length),sources_total:sources.length};
 
-/* شريط الاطمئنان والتحديث ومؤشرات الأداء KPI */
+const SEC_LABELS={ai:'الذكاء الاصطناعي',security:'الاختراقات والأمن',internet:'الإنترنت وخدماته',apps:'التطبيقات والمنصات',networking:'الشبكات',servers:'الخوادم',printing:'الطابعات والسكنرات'};
+const THEME={
+ ai:{card:'',badge:'badge-gold'},
+ security:{card:'t-sec',badge:'badge-red'},
+ internet:{card:'t-int',badge:'badge-teal'},
+ apps:{card:'t-app',badge:'badge-orange'},
+ networking:{card:'t-net',badge:'badge-green'},
+ servers:{card:'t-srv',badge:'badge-blue'},
+ printing:{card:'t-prt',badge:'badge-purple'}
+};
+const TERMS=[
+ ['LLM','نموذج لغوي كبير يفهم النص ويولّده ويعالج الكود والمستندات.'],
+ ['وكيل (Agent)','نموذج يستخدم أدوات وينفذ خطوات متتالية لتحقيق هدف محدد.'],
+ ['RAG','البحث في وثائقك أولاً ثم صياغة الإجابة اعتماداً عليها لتقليل الهلوسة.'],
+ ['MCP','معيار مفتوح يربط النماذج بالأدوات وقواعد البيانات بأمان.'],
+ ['Prompt injection','نص خبيث مخفي في صفحة أو ملف يخدع النموذج لتنفيذ أوامر المهاجم.'],
+ ['Zero-day','ثغرة تُستغل فعلياً قبل صدور تحديث أمني لإغلاقها.'],
+ ['BGP / RPKI','بروتوكول التوجيه الأساسي للإنترنت العالمي وتقنية التحقق التشفيري لحمايته من الاختطاف.'],
+ ['NGFW / SASE','جدران حماية حديثة تجمع الفحص العميق لحركة الشبكة ومبدأ الثقة الصفرية.'],
+ ['iDRAC / iLO / BMC','واجهة إدارة الخادم على مستوى العتاد عن بُعد، ويجب عزلها أمنياً في VLAN مستقل.'],
+ ['Pull Printing','نظام طباعة آمن لا يطبع المستند إلا بعد مصادقة الموظف عند الطابعة بالبطاقة أو الرمز.'],
+ ['OWASP Top 10','القائمة العالمية المرجعية لأخطر عشر ثغرات أمنية في التطبيقات والمنصات.'],
+ ['CVE / KEV','المعرّف العالمي لكل ثغرة أمنية، وسجل CISA للثغرات المستغلة فعلياً.']
+];
+
+/* شريط الاطمئنان ومؤشرات KPI */
 (()=>{const updText=fmt(D.updated,{dateStyle:'medium',timeStyle:'short'});
  const todayStr=day(D.updated||new Date().toISOString());
  const todayCount=newsList.filter(n=>day(n.date)===todayStr).length;
@@ -500,16 +666,17 @@ const health=D.health||{sources_ok:Math.max(0,sources.length-probs.length),sourc
  $('statusTime').textContent=updText?`آخر تحديث: ${updText} (بغداد)`:'لم يُحدّث بعد';
  $('statusHealth').textContent=`المصادر النشطة: ${health.sources_ok}/${health.sources_total}`;
  const secN=newsList.filter(n=>n.section==='security').length;
- const infraN=newsList.filter(n=>['networking','servers','printing'].includes(n.section)).length;
+ const netIntApp=newsList.filter(n=>['internet','apps','networking'].includes(n.section)).length;
+ const srvPrt=newsList.filter(n=>['servers','printing'].includes(n.section)).length;
  const kpiData=[
-  [num(newsList.length),'إجمالي الأخبار النشطة',todayCount?`منها ${num(todayCount)} خبراً اليوم`:'أحدث الأخبار خلال 30 يوماً'],
-  [num(secN+advisories.length),'الاختراقات والثغرات',`${num(secN)} خبر أمني • ${num(advisories.length)} ثغرة CVE`],
-  [num(infraN),'الشبكات والخوادم والطباعة',`${num(newsList.filter(n=>n.section==='networking').length)} شبكات • ${num(newsList.filter(n=>n.section==='servers').length)} خوادم • ${num(newsList.filter(n=>n.section==='printing').length)} طباعة`],
+  [num(newsList.length),'إجمالي الأخبار الحية',todayCount?`منها ${num(todayCount)} خبراً اليوم • 7 أقسام`:'موزعة على 7 أقسام تقنية'],
+  [num(secN+advisories.length+risks.length),'الأمن السيبراني والمخاطر',`${num(secN)} خبر • ${num(advisories.length)} ثغرة • ${num(risks.length)} خطر وخطأ عالمي`],
+  [num(netIntApp+srvPrt),'الإنترنت والتطبيقات والبنية',`${num(netIntApp)} إنترنت وتطبيقات وشبكات • ${num(srvPrt)} خوادم وطباعة`],
   [num(companies.length+repos.length),'الشركات ومشاريع GitHub',`${num(companies.length)} شركة عالمية • ${num(repos.length)} مشروعاً صاعداً`]
  ];
  $('kpis').replaceChildren(...kpiData.map(([v,l,s])=>el('div',{className:'kpi'},el('span',{className:'kpi-val'},v),el('span',{className:'kpi-lbl'},l),el('span',{className:'kpi-sub'},s))))})();
 
-/* رادار الأخبار التفاعلي */
+/* رادار الأخبار التفاعلي (7 أقسام) */
 (()=>{const NS='http://www.w3.org/2000/svg',sky=$('sky'),cx=350,cy=335,R=295,r0=82;
  const s=(t,a,p=sky)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
  const arc=r=>`M${cx-r} ${cy}A${r} ${r} 0 0 1 ${cx+r} ${cy}`;
@@ -518,18 +685,18 @@ const health=D.health||{sources_ok:Math.max(0,sources.length-probs.length),sourc
  const MAX=8,rad=d=>r0+(R-r0-16)*Math.min(d,MAX)/MAX;
  s('path',{d:arc(R)+'Z',class:'rim'});
  for(const d of [2,4,6])s('path',{d:arc(rad(d)),class:'ring'});
- const S=[['ai','الذكاء الاصطناعي','star'],['security','الاختراقات','star sec'],['networking','الشبكات','star net'],['servers','الخوادم','star srv'],['printing','الطابعات','star prt']];
+ const S=[['ai','ذكاء اصطناعي','star'],['security','اختراقات','star sec'],['internet','إنترنت','star int'],['apps','تطبيقات','star app'],['networking','شبكات','star net'],['servers','خوادم','star srv'],['printing','طابعات','star prt']];
  const idx=new Map(S.map((x,i)=>[x[0],i])),clsMap=new Map(S.map(x=>[x[0],x[2]])),w=Math.PI/S.length;
  S.forEach(([,label],i)=>{if(i)s('line',{x1:cx+r0*Math.cos(i*w),y1:cy-r0*Math.sin(i*w),x2:cx+R*Math.cos(i*w),y2:cy-R*Math.sin(i*w),class:'ray'});
   const a=(i+.5)*w,x=cx+(R+16)*Math.cos(a),y=cy-(R+16)*Math.sin(a);
   const t=s('text',{x,y,'text-anchor':'middle',direction:'rtl',transform:`rotate(${90-a*180/Math.PI} ${x} ${y})`});t.textContent=label});
  for(const [d,l] of [[0,'الآن'],[2,'يومان'],[4,'4 أيام'],[6,'6 أيام']]){const t=s('text',{x:cx+(d?rad(d):0),y:cy+24,'text-anchor':'middle'});t.textContent=l}
  let on;const show=(n,g)=>{on&&on.setAttribute('aria-pressed','false');(on=g).setAttribute('aria-pressed','true');
-  $('pick').replaceChildren(extLink(n.url,n.ar||n.title,'',n.ar?'rtl':'auto'),el('span',{},el('bdi',{},n.source),' • '+fmt(n.date,{weekday:'short',day:'numeric',month:'long'})))};
+  $('pick').replaceChildren(extLink(n.url,n.ar||n.title,'',n.ar?'rtl':'auto'),el('span',{},el('bdi',{},n.source),' • '+(SEC_LABELS[n.section]||'')+' • '+fmt(n.date,{weekday:'short',day:'numeric',month:'long'})))};
  const count={},put=[];let first;
- newsList.filter(n=>age(n)<=MAX).slice(0,55).forEach(n=>{const i=idx.get(n.section);if(i===undefined)return;
+ newsList.filter(n=>age(n)<=MAX).slice(0,65).forEach(n=>{const i=idx.get(n.section);if(i===undefined)return;
   const k=count[i]=(count[i]||0)+1,r=rad(age(n));let x,y;
-  for(let t=0;t<12;t++){const f=.14+.72*(((k+t)*.618)%1);x=cx+r*Math.cos((i+f)*w);y=cy-r*Math.sin((i+f)*w);if(put.every(p=>Math.hypot(p[0]-x,p[1]-y)>24))break}
+  for(let t=0;t<12;t++){const f=.14+.72*(((k+t)*.618)%1);x=cx+r*Math.cos((i+f)*w);y=cy-r*Math.sin((i+f)*w);if(put.every(p=>Math.hypot(p[0]-x,p[1]-y)>22))break}
   put.push([x,y]);
   const g=s('g',{class:clsMap.get(n.section)||'star',tabindex:0,role:'button','aria-pressed':'false','aria-label':n.ar||n.title});
   s('circle',{cx:x,cy:y,r:16,class:'hit'},g);s('circle',{cx:x,cy:y,r:12,class:'halo'},g);
@@ -538,8 +705,75 @@ const health=D.health||{sources_ok:Math.max(0,sources.length-probs.length),sourc
   first=first||[n,g]});
  if(first)show(...first);else $('pick').textContent='لا أخبار جديدة خلال آخر 8 أيام.'})();
 
-/* مصنع بطاقات الأخبار والأقسام */
-const THEME={ai:{card:'',badge:'badge-gold'},security:{card:'t-sec',badge:'badge-red'},networking:{card:'t-net',badge:'badge-green'},servers:{card:'t-srv',badge:'badge-blue'},printing:{card:'t-prt',badge:'badge-purple'}};
+/* البحث الشامل السريع في كل محتويات المنصة */
+(()=>{const index=[];
+ newsList.forEach(n=>index.push({kind:SEC_LABELS[n.section]||'خبر',badge:(THEME[n.section]||THEME.ai).badge,card:(THEME[n.section]||THEME.ai).card,title:n.ar||n.title,sub:n.ar&&n.ar!==n.title?n.title:n.source,meta:n.source+' • '+fmt(n.date,{day:'numeric',month:'short'}),url:n.url,hay:norm(`${n.title} ${n.ar||''} ${n.source} ${SEC_LABELS[n.section]||''}`)}));
+ risks.forEach(r=>index.push({kind:'مخاطر وأخطاء عالمية',badge:'badge-red',card:'t-sec',title:`${r.code}: ${r.title}`,sub:r.cause,meta:r.mitigation,anchor:'#cyber-risks',hay:norm(`${r.code} ${r.title} ${r.cause} ${r.impact} ${r.mitigation} ${r.domain}`)}));
+ advisories.forEach(a=>index.push({kind:'ثغرة CVE/GHSA',badge:'badge-red',card:'t-sec',title:`${a.package} — ${a.id}`,sub:a.ar||a.about,meta:a.fixed?`الإصدار المُصلَح: ${a.fixed}`:'بدون إصدار مُصلَح بعد',url:a.url,hay:norm(`${a.package} ${a.id} ${a.about} ${a.ar||''} ${a.severity||''}`)}));
+ companies.forEach(c=>index.push({kind:'دليل الشركات',badge:'badge-gold',card:'',title:c.name,sub:c.focus,meta:c.country,url:c.website,anchor:'#companies',hay:norm(`${c.name} ${c.focus} ${c.country} ${c.category}`)}));
+ repos.forEach(r=>index.push({kind:'مشروع GitHub',badge:'badge-gold',card:'',title:r.name,sub:r.ar||r.about||'',meta:`★ ${num(r.stars)} • ${r.language||''}`,url:r.url,hay:norm(`${r.name} ${r.about||''} ${r.ar||''} ${r.language||''}`)}));
+ Object.entries(guides).forEach(([k,arr])=>(arr||[]).forEach(g=>index.push({kind:`دليل ${SEC_LABELS[k]||k}`,badge:(THEME[k]||THEME.ai).badge,card:(THEME[k]||THEME.ai).card,title:g.title,sub:g.summary,meta:g.tag,anchor:'#'+k,hay:norm(`${g.title} ${g.summary} ${g.tag} ${k}`)})));
+ TERMS.forEach(([t,d])=>index.push({kind:'قاموس المصطلحات',badge:'badge-gold',card:'',title:t,sub:d,meta:'مصطلح تقني',anchor:'#learn',hay:norm(`${t} ${d}`)}));
+
+ const inp=$('omni'),panel=$('omniPanel'),resBox=$('omniResults'),clearBtn=$('omniClear'),moreBtn=$('omniMore');
+ let lim=12;
+ function renderOmni(){
+  const raw=inp.value.trim(),q=norm(raw);
+  clearBtn.hidden=!raw;
+  if(!q){panel.hidden=true;return}
+  const tokens=q.split(/\s+/).filter(Boolean);
+  const hits=index.filter(item=>tokens.every(tk=>item.hay.includes(tk)));
+  panel.hidden=false;
+  $('omniCount').textContent=`تم العثور على ${num(hits.length)} نتيجة لـ «${raw}»`;
+  if(!hits.length){resBox.replaceChildren(el('div',{className:'empty'},'لا توجد نتائج مطابقة في المنصة. جرّب كلمة أقصر أو بالإنجليزية/العربية.'));moreBtn.hidden=true;return}
+  resBox.replaceChildren(...hits.slice(0,lim).map(h=>el('article',{className:'card '+h.card},
+   el('div',{className:'card-meta'},el('span',{className:'badge '+h.badge},h.kind)),
+   h.url?extLink(h.url,h.title,'card-title'):el('a',{href:h.anchor||'#top',className:'card-title'},h.title),
+   el('p',{className:'card-desc'},h.sub),
+   el('div',{className:'card-foot'},el('span',{},h.meta),h.url?extLink(h.url,'فتح ↗','card-link'):el('a',{href:h.anchor||'#top',className:'card-link'},'الانتقال للقسم ↓')))));
+  moreBtn.hidden=hits.length<=lim;
+ }
+ inp.oninput=()=>{lim=12;renderOmni()};
+ moreBtn.onclick=()=>{lim+=18;renderOmni()};
+ clearBtn.onclick=()=>{inp.value='';renderOmni();inp.focus()};
+ document.addEventListener('keydown',e=>{
+  if((e.key==='/'&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName))||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k')){e.preventDefault();inp.focus();inp.select()}
+  else if(e.key==='Escape'&&document.activeElement===inp){inp.value='';renderOmni();inp.blur()}
+ })})();
+
+/* مركز مخاطر الأمن السيبراني وأمن التطبيقات وأكثر الأخطاء العالمية */
+(()=>{const DOMS=[['','الكل'],['apps','أمن التطبيقات والمنصات'],['networks','مخاطر الشبكات'],['servers','مخاطر الخوادم'],['global_errors','أشهر الأخطاء العالمية']];
+ const DOM_META={apps:['تطبيقات ومنصات','badge-orange','t-app'],networks:['الشبكات','badge-green','t-net'],servers:['الخوادم','badge-blue','t-srv'],global_errors:['أخطاء عالمية مسجلة','badge-red','t-sec']};
+ const SEV_META={critical:['خطر حرج','badge-red'],high:['خطر مرتفع','badge-orange'],medium:['خطر متوسط','badge-gold']};
+ $('riskCount').textContent=`${num(risks.length)} بنداً أمنياً`;
+ let dom='';
+ function drawRisks(){
+  const q=norm($('rq').value.trim());
+  const list=risks.filter(r=>(!dom||r.domain===dom)&&(!q||norm(`${r.code} ${r.title} ${r.cause} ${r.impact} ${r.mitigation}`).includes(q)));
+  if(!list.length){$('rlist').replaceChildren(el('div',{className:'empty'},'لا توجد بنود مطابقة للبحث.'));return}
+  $('rlist').replaceChildren(...list.map(r=>{
+   const [dlbl,dcls,ccls]=DOM_META[r.domain]||['أمن','badge','t-sec'];
+   const [slbl,scls]=SEV_META[r.severity]||['متوسط','badge'];
+   return el('article',{className:'card '+ccls},
+    el('div',{className:'card-meta'},
+     el('span',{className:'badge '+dcls},dlbl),
+     el('span',{className:'badge '+scls},slbl)),
+    el('div',{className:'card-title'},`${r.title}`),
+    el('div',{className:'card-meta'},el('span',{className:'badge num',dir:'ltr'},r.code)),
+    el('div',{className:'risk-rows'},
+     el('div',{className:'risk-row'},el('strong',{},'السبب:'),r.cause),
+     el('div',{className:'risk-row imp'},el('strong',{},'التأثير:'),r.impact),
+     el('div',{className:'risk-row mit'},el('strong',{},'الوقاية والحماية:'),r.mitigation)));}));
+ }
+ DOMS.forEach(([id,lbl])=>{
+  const cnt=id?risks.filter(r=>r.domain===id).length:risks.length;
+  const b=el('button',{type:'button',className:'chip','aria-pressed':String(id===dom)},`${lbl} (${num(cnt)})`);
+  b.onclick=()=>{dom=id;for(const x of $('rcats').children)x.setAttribute('aria-pressed',String(x===b));drawRisks()};
+  $('rcats').append(b);
+ });
+ $('rq').oninput=drawRisks;drawRisks()})();
+
+/* مصنع بطاقات الأخبار والأقسام الـ 7 */
 function newsCard(n){
  const th=THEME[n.section]||THEME.ai;
  const kids=[
@@ -550,7 +784,7 @@ function newsCard(n){
  kids.push(el('div',{className:'card-foot'},el('span',{className:'num'},fmt(n.date,{weekday:'long'})),extLink(n.url,'فتح المصدر ↗','card-link')));
  return el('article',{className:'card '+th.card},...kids);
 }
-function mountSection({section,listId,moreId,inputId,chipsId,countId,initial=9,step=9}){
+function mountSection({section,listId,moreId,inputId,chipsId,countId,initial=6,step=9}){
  const items=newsList.filter(n=>n.section===section);
  const secSources=sources.filter(s=>(s.section||(s.security?'security':'ai'))===section).map(s=>s.name);
  if(countId)$(countId).textContent=`${num(items.length)} خبر`;
@@ -559,7 +793,7 @@ function mountSection({section,listId,moreId,inputId,chipsId,countId,initial=9,s
   const q=norm($(inputId).value.trim());
   const filtered=items.filter(n=>(!chosen||n.source===chosen)&&(!q||norm(n.title+' '+(n.ar||'')+' '+n.source).includes(q)));
   const box=$(listId);
-  if(!filtered.length){box.replaceChildren(el('div',{className:'empty'},'لا توجد عناوين مطابقة حالياً. جرّب كلمة بحث أخرى أو اختر كل المصادر.'));$(moreId).hidden=true;return}
+  if(!filtered.length){box.replaceChildren(el('div',{className:'empty'},'لا توجد عناوين مطابقة حالياً. جرّب كلمة بحث أخرى أو اختر الكل.'));$(moreId).hidden=true;return}
   box.replaceChildren(...filtered.slice(0,limit).map(newsCard));
   $(moreId).hidden=filtered.length<=limit;
  }
@@ -573,18 +807,21 @@ function mountSection({section,listId,moreId,inputId,chipsId,countId,initial=9,s
  render();
 }
 mountSection({section:'security',listId:'slist',moreId:'smore',inputId:'sq',chipsId:'ssrc',countId:'secCount',initial:6,step:9});
-mountSection({section:'ai',listId:'list',moreId:'more',inputId:'q',chipsId:'src',countId:'aiCount',initial:9,step:12});
+mountSection({section:'ai',listId:'list',moreId:'more',inputId:'q',chipsId:'src',countId:'aiCount',initial:6,step:9});
+mountSection({section:'internet',listId:'ilist',moreId:'imore',inputId:'iq',chipsId:'isrc',countId:'intCount',initial:6,step:9});
+mountSection({section:'apps',listId:'alist',moreId:'amore',inputId:'aq',chipsId:'asrc',countId:'appCount',initial:6,step:9});
 mountSection({section:'networking',listId:'nlist',moreId:'nmore',inputId:'nq',chipsId:'nsrc',countId:'netCount',initial:6,step:9});
 mountSection({section:'servers',listId:'vlist',moreId:'vmore',inputId:'vq',chipsId:'vsrc',countId:'srvCount',initial:6,step:9});
 mountSection({section:'printing',listId:'plist',moreId:'pmore',inputId:'pq',chipsId:'psrc',countId:'prtCount',initial:6,step:9});
 
-/* الأدلة التقنية (الشبكات، الخوادم، الطابعات) */
+/* الأدلة التقنية */
 function mountGuides(key,targetId,badgeCls){
  const arr=Array.isArray(guides[key])?guides[key]:[];
  $(targetId).replaceChildren(...arr.map(g=>el('article',{className:'guide-card'},
   el('div',{className:'card-meta'},el('span',{className:'badge '+badgeCls},g.tag)),
   el('h4',{},g.title),el('p',{},g.summary))));
 }
+mountGuides('internet','intGuides','badge-teal');
 mountGuides('networking','netGuides','badge-green');
 mountGuides('servers','srvGuides','badge-blue');
 mountGuides('printing','prtGuides','badge-purple');
@@ -605,8 +842,8 @@ if(advisories.length){
 }
 
 /* دليل الشركات العالمية والتواصل */
-(()=>{const CATS=[['','الكل'],['ai','الذكاء الاصطناعي'],['networking','الشبكات'],['servers','الخوادم والسحابة'],['printing','الطابعات والسكنرات']];
- const CAT_BADGE={ai:['الذكاء الاصطناعي','badge-gold'],networking:['الشبكات','badge-green'],servers:['الخوادم والسحابة','badge-blue'],printing:['الطابعات والسكنرات','badge-purple']};
+(()=>{const CATS=[['','الكل'],['ai','الذكاء الاصطناعي'],['networking','الشبكات والإنترنت'],['servers','الخوادم والسحابة'],['printing','الطابعات والسكنرات']];
+ const CAT_BADGE={ai:['الذكاء الاصطناعي','badge-gold'],networking:['الشبكات والإنترنت','badge-green'],servers:['الخوادم والسحابة','badge-blue'],printing:['الطابعات والسكنرات','badge-purple']};
  $('compCount').textContent=`${num(companies.length)} شركة`;
  let cat='';
  function drawCompanies(){
@@ -651,13 +888,12 @@ if(releases.length){
 }
 
 /* مسار التعلّم والقاموس */
-const steps=[['الأسبوعان 1 و2','Python وGit وأساسيات استدعاء واجهات API وبنية الشبكات'],['الأسبوعان 3 و4','كتابة التعليمات للنماذج وتشغيل نموذج محلي عبر Ollama'],['الأسابيع 5 إلى 8','بناء مساعد RAG كامل يجيب من وثائق مؤسسية ويذكر المصدر'],['الأسابيع 9 إلى 12','أمن النماذج والخوادم والشبكات وقياس الجودة والنشر الآمن']];
+const steps=[['الأسبوعان 1 و2','Python وGit وأساسيات استدعاء واجهات API وبنية الشبكات والإنترنت'],['الأسبوعان 3 و4','كتابة التعليمات للنماذج وتشغيل نموذج محلي عبر Ollama'],['الأسابيع 5 إلى 8','بناء مساعد RAG كامل يجيب من وثائق مؤسسية ويذكر المصدر'],['الأسابيع 9 إلى 12','أمن التطبيقات والشبكات والخوادم وقياس الجودة والنشر الآمن']];
 let done=[];try{const v=JSON.parse(localStorage.getItem('marsad'));if(Array.isArray(v))done=[...new Set(v.filter(x=>Number.isInteger(x)&&x>=0&&x<steps.length))]}catch{}
 const prog=()=>{$('prog').value=done.length;$('ptext').textContent=done.length?`أنجزت ${done.length} من 4 مراحل. يُحفظ تقدمك محلياً في متصفحك.`:'علّم كل مرحلة عند إنهائها. يُحفظ تقدمك محلياً في متصفحك.'};
 steps.forEach(([a,b],i)=>{const c=el('input',{type:'checkbox',checked:done.includes(i)});c.onchange=()=>{done=done.filter(x=>x!==i);if(c.checked)done.push(i);try{localStorage.setItem('marsad',JSON.stringify(done))}catch{}prog()};
  $('steps').append(el('label',{},c,el('span',{},el('b',{},a),b)))});prog();
-[['LLM','نموذج لغوي كبير يفهم النص ويولّده ويعالج الكود والمستندات.'],['وكيل (Agent)','نموذج يستخدم أدوات وينفذ خطوات متتالية لتحقيق هدف محدد.'],['RAG','البحث في وثائقك أولاً ثم صياغة الإجابة اعتماداً عليها لتقليل الهلوسة.'],['MCP','معيار مفتوح يربط النماذج بالأدوات وقواعد البيانات بأمان.'],['Prompt injection','نص خبيث مخفي في صفحة أو ملف يخدع النموذج لتنفيذ أوامر المهاجم.'],['Zero-day','ثغرة تُستغل فعلياً قبل صدور تحديث أمني لإغلاقها.'],['NGFW / SASE','جدران حماية حديثة تجمع الفحص العميق لحركة الشبكة ومبدأ الثقة الصفرية.'],['iDRAC / iLO / BMC','واجهة إدارة الخادم على مستوى العتاد عن بُعد، ويجب عزلها أمنياً في VLAN مستقل.'],['Pull Printing','نظام طباعة آمن لا يطبع المستند إلا بعد مصادقة الموظف عند الطابعة بالبطاقة أو الرمز.'],['CVE','معرّف عالمي موحد لكل ثغرة أمنية معلنة لتتبع إصلاحها.']]
-.forEach(([t,d])=>$('terms').append(el('details',{},el('summary',{},t),el('p',{},d))));
+TERMS.forEach(([t,d])=>$('terms').append(el('details',{},el('summary',{},t),el('p',{},d))));
 
 const updFull=fmt(D.updated,{dateStyle:'long',timeStyle:'short'});
 $('upd').textContent=(updFull?`آخر تحديث ناجح: ${updFull} بتوقيت بغداد (${health.sources_ok}/${health.sources_total} مصدراً نشطاً).`:'لم يُحدَّث بعد.')+(probs.length?` تعذّر الوصول إلى: ${probs.join('، ')}.`:'');

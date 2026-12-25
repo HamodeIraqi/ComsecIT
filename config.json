@@ -2,7 +2,7 @@
   "site_name": "مرصد ComsecIT",
   "site_url": "https://hamodeiraqi.github.io/ComsecIT/",
   "repo_url": "https://github.com/HamodeIraqi/ComsecIT",
-  "tagline": "بوابة عربية يومية لأخبار الذكاء الاصطناعي والاختراقات والشبكات والخوادم والطابعات ودليل الشركات العالمية",
+  "tagline": "بوابة عربية يومية لأخبار الذكاء الاصطناعي والأمن السيبراني والإنترنت والتطبيقات والشبكات والخوادم والطابعات ودليل الشركات العالمية",
   "keep_days": 30,
   "sources": [
     {
@@ -33,22 +33,74 @@
       "section": "ai"
     },
     {
-      "name": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/feed/",
-      "ai_only": true,
+      "name": "CISA Advisories",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
       "section": "security"
     },
     {
-      "name": "Dark Reading",
-      "url": "https://www.darkreading.com/rss.xml",
-      "ai_only": true,
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/",
       "section": "security"
     },
     {
       "name": "The Hacker News",
       "url": "https://feeds.feedburner.com/TheHackersNews",
-      "ai_only": true,
       "section": "security"
+    },
+    {
+      "name": "Dark Reading",
+      "url": "https://www.darkreading.com/rss.xml",
+      "section": "security"
+    },
+    {
+      "name": "SecurityWeek",
+      "url": "https://www.securityweek.com/feed/",
+      "section": "security"
+    },
+    {
+      "name": "Krebs on Security",
+      "url": "https://krebsonsecurity.com/feed/",
+      "section": "security"
+    },
+    {
+      "name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/rss/",
+      "section": "internet"
+    },
+    {
+      "name": "APNIC Blog",
+      "url": "https://blog.apnic.net/feed/",
+      "section": "internet"
+    },
+    {
+      "name": "Broadband Breakfast",
+      "url": "https://broadbandbreakfast.com/feed/",
+      "section": "internet"
+    },
+    {
+      "name": "RIPE Labs",
+      "url": "https://labs.ripe.net/rss/",
+      "section": "internet"
+    },
+    {
+      "name": "TechCrunch Apps",
+      "url": "https://techcrunch.com/category/apps/feed/",
+      "section": "apps"
+    },
+    {
+      "name": "9to5Google",
+      "url": "https://9to5google.com/feed/",
+      "section": "apps"
+    },
+    {
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/feed/",
+      "section": "apps"
+    },
+    {
+      "name": "gHacks Tech",
+      "url": "https://www.ghacks.net/feed/",
+      "section": "apps"
     },
     {
       "name": "Network World",

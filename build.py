@@ -58,6 +58,7 @@ def build(root: Path = ROOT) -> Path:
     ]
     data["companies"] = catalog.get("companies", [])
     data["guides"] = catalog.get("guides", {})
+    data["cyber_risks"] = catalog.get("cyber_risks", [])
     data["repo_url"] = config.get("repo_url", "https://github.com/HamodeIraqi/ComsecIT")
 
     template = (root / "template.html").read_text("utf-8")

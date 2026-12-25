@@ -26,11 +26,13 @@ REQUEST_TIMEOUT_SEC = 20
 MAX_REDIRECTS = 5
 MAX_ITEMS_PER_FEED = 100
 SECTION_LIMITS = {
-    "ai": 120,
-    "security": 80,
-    "networking": 80,
-    "servers": 80,
-    "printing": 60,
+    "ai": 100,
+    "security": 100,
+    "internet": 70,
+    "apps": 80,
+    "networking": 70,
+    "servers": 70,
+    "printing": 50,
 }
 
 AI_WORDS = re.compile(
