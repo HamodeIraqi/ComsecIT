@@ -1,30 +1,36 @@
 {
   "site_name": "مرصد ComsecIT",
   "site_url": "https://hamodeiraqi.github.io/ComsecIT/",
-  "tagline": "أخبار الذكاء الاصطناعي وأدواته واختراقاته وثغراته، محدثة كل يوم",
+  "repo_url": "https://github.com/HamodeIraqi/ComsecIT",
+  "tagline": "بوابة عربية يومية لأخبار الذكاء الاصطناعي والاختراقات والشبكات والخوادم والطابعات ودليل الشركات العالمية",
   "keep_days": 30,
   "sources": [
     {
       "name": "OpenAI",
-      "url": "https://openai.com/news/rss.xml"
+      "url": "https://openai.com/news/rss.xml",
+      "section": "ai"
     },
     {
       "name": "Google",
       "url": "https://blog.google/technology/ai/rss/",
-      "ai_only": true
+      "ai_only": true,
+      "section": "ai"
     },
     {
       "name": "Hugging Face",
-      "url": "https://huggingface.co/blog/feed.xml"
+      "url": "https://huggingface.co/blog/feed.xml",
+      "section": "ai"
     },
     {
       "name": "TechCrunch",
-      "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "section": "ai"
     },
     {
       "name": "MIT Tech Review",
       "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
-      "ai_only": true
+      "ai_only": true,
+      "section": "ai"
     },
     {
       "name": "BleepingComputer",
@@ -43,6 +49,56 @@
       "url": "https://feeds.feedburner.com/TheHackersNews",
       "ai_only": true,
       "section": "security"
+    },
+    {
+      "name": "Network World",
+      "url": "https://www.networkworld.com/feed/",
+      "section": "networking"
+    },
+    {
+      "name": "The Register Networks",
+      "url": "https://www.theregister.com/networks/headlines.atom",
+      "section": "networking"
+    },
+    {
+      "name": "Cisco Networking",
+      "url": "https://blogs.cisco.com/networking/feed",
+      "section": "networking"
+    },
+    {
+      "name": "Packet Pushers",
+      "url": "https://packetpushers.net/blog/feed/",
+      "section": "networking"
+    },
+    {
+      "name": "ServeTheHome",
+      "url": "https://www.servethehome.com/feed/",
+      "section": "servers"
+    },
+    {
+      "name": "DataCenterDynamics",
+      "url": "https://www.datacenterdynamics.com/rss/",
+      "section": "servers"
+    },
+    {
+      "name": "Phoronix",
+      "url": "https://www.phoronix.com/rss.php",
+      "section": "servers"
+    },
+    {
+      "name": "Industry Analysts",
+      "url": "https://www.industryanalysts.com/feed/",
+      "section": "printing"
+    },
+    {
+      "name": "Printing Impressions",
+      "url": "https://www.piworld.com/feed/",
+      "section": "printing"
+    },
+    {
+      "name": "RT Media",
+      "url": "https://www.rtmworld.com/feed/",
+      "section": "printing"
     }
   ],
   "github_topics": [

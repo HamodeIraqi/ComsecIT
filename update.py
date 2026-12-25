@@ -1,4 +1,4 @@
-"""يجمع الأخبار ومشاريع GitHub وثغرات المكتبات ويحفظها في data/news.json دون أي مكتبات خارجية."""
+"""يجمع الأخبار التقنية (الذكاء الاصطناعي، الأمن، الشبكات، الخوادم، الطابعات) ومشاريع GitHub وثغرات المكتبات ويحفظها في data/news.json دون أي مكتبات خارجية."""
 import argparse
 import html
 import ipaddress
@@ -25,6 +25,13 @@ MAX_RESPONSE_BYTES = 5_000_000
 REQUEST_TIMEOUT_SEC = 20
 MAX_REDIRECTS = 5
 MAX_ITEMS_PER_FEED = 100
+SECTION_LIMITS = {
+    "ai": 120,
+    "security": 80,
+    "networking": 80,
+    "servers": 80,
+    "printing": 60,
+}
 
 AI_WORDS = re.compile(
     r"\b("
@@ -124,7 +131,7 @@ def get(url: str, headers=None, body=None, *, allow_local_http: bool = False) ->
     req = urllib.request.Request(
         safe_url,
         data=body,
-        headers={"User-Agent": "ComsecIT-Marsad/1.1 (+https://github.com/HamodeIraqi/ComsecIT)", **(headers or {})},
+        headers={"User-Agent": "ComsecIT-Marsad/1.2 (+https://github.com/HamodeIraqi/ComsecIT)", **(headers or {})},
     )
     opener = urllib.request.build_opener(_SafeRedirectHandler(allow_local_http=allow_local_http))
     with opener.open(req, timeout=REQUEST_TIMEOUT_SEC) as r:
@@ -155,6 +162,7 @@ def read_feed(raw: bytes, source: dict) -> list[dict]:
     if XML_FORBIDDEN.search(raw[:4096]):
         raise ValueError("ملف XML يحتوي على تصريحات DOCTYPE/ENTITY غير مسموح بها")
     out = []
+    section = source.get("section") or "ai"
     for node in ET.fromstring(raw).iter():
         if node.tag.split("}")[-1] not in ("item", "entry"):
             continue
@@ -184,6 +192,7 @@ def read_feed(raw: bytes, source: dict) -> list[dict]:
             "title": title,
             "url": link,
             "source": source["name"],
+            "section": section,
             "date": date.astimezone(timezone.utc).isoformat(timespec="seconds"),
         })
     return out
@@ -349,6 +358,8 @@ def main():
 
     old = json.loads(DATA.read_text("utf-8")) if DATA.exists() else {}
     problems, ok = [], 0
+    source_section = {s["name"]: (s.get("section") or "ai") for s in CONFIG["sources"]}
+    sources_ok = 0
 
     def attempt(label, fn, fallback):
         nonlocal ok
@@ -361,12 +372,20 @@ def main():
             print(f"تعذّر: {label}: {e}", file=sys.stderr)
             return fallback
 
-    news = {i["url"]: i for i in old.get("news", []) if is_safe_article_url(i.get("url", ""))}
+    news = {}
+    for i in old.get("news", []):
+        if is_safe_article_url(i.get("url", "")) and i.get("source") in source_section:
+            i["section"] = source_section[i["source"]]
+            news[i["url"]] = i
+
     for s in CONFIG["sources"]:
+        before_ok = ok
         for item in attempt(s["name"], lambda s=s: read_feed(get(s["url"]), s), []):
             if item["url"] in news and news[item["url"]].get("ar"):
                 item["ar"] = news[item["url"]]["ar"]
             news[item["url"]] = item
+        if ok > before_ok:
+            sources_ok += 1
 
     repos = attempt("GitHub", fetch_repos, old.get("repos", []))
     known = {r["name"]: r["ar"] for r in old.get("repos", []) if r.get("ar")}
@@ -386,22 +405,28 @@ def main():
     if not ok:
         sys.exit("لم يستجب أي مصدر، لذلك بقيت البيانات السابقة كما هي.")
 
-    names = {s["name"] for s in CONFIG["sources"]}
     oldest_dt = NOW - timedelta(days=int(CONFIG.get("keep_days", 30)))
     newest_dt = NOW + timedelta(hours=2)
-    kept = []
+    by_section: dict[str, list[dict]] = {}
     for i in news.values():
-        if i.get("source") not in names:
+        src_name = i.get("source")
+        if src_name not in source_section:
             continue
         try:
             dt = parse_date(i.get("date"))
         except (TypeError, ValueError):
             continue
         if oldest_dt <= dt <= newest_dt:
+            sec = source_section[src_name]
+            i["section"] = sec
             i["date"] = dt.astimezone(timezone.utc).isoformat(timespec="seconds")
-            kept.append(i)
+            by_section.setdefault(sec, []).append(i)
+
+    kept = []
+    for sec, items in by_section.items():
+        items.sort(key=lambda x: x["date"], reverse=True)
+        kept.extend(items[:SECTION_LIMITS.get(sec, 80)])
     kept.sort(key=lambda i: i["date"], reverse=True)
-    kept = kept[:250]
 
     if not args.no_translate:
         attempt("الترجمة", lambda: translate(kept, "title"), None)
@@ -411,6 +436,10 @@ def main():
     result = {
         "updated": NOW.isoformat(timespec="seconds"),
         "problems": problems,
+        "health": {
+            "sources_ok": sources_ok,
+            "sources_total": len(CONFIG["sources"]),
+        },
         "news": kept,
         "repos": repos,
         "releases": [r for r in releases if r],
@@ -418,9 +447,11 @@ def main():
     }
 
     if args.dry_run:
+        sec_summary = {s: len(v[:SECTION_LIMITS.get(s, 80)]) for s, v in by_section.items()}
         print(
-            f"[تجربة] {len(kept)} خبراً، {len(repos)} مشروعاً، "
-            f"{len(result['releases'])} إصداراً، {len(advisories)} ثغرة، مشاكل: {problems}"
+            f"[تجربة] {len(kept)} خبراً {sec_summary}، {len(repos)} مشروعاً، "
+            f"{len(result['releases'])} إصداراً، {len(advisories)} ثغرة، "
+            f"المصادر السليمة: {sources_ok}/{len(CONFIG['sources'])}، مشاكل: {problems}"
         )
         return
 

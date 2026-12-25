@@ -1,0 +1,417 @@
+{
+  "companies": [
+    {
+      "name": "OpenAI",
+      "category": "ai",
+      "country": "الولايات المتحدة",
+      "focus": "نماذج GPT وChatGPT وواجهات البرمجة والوكلاء الذكيين",
+      "website": "https://openai.com/",
+      "contact": "https://openai.com/contact-sales/",
+      "support": "https://help.openai.com/"
+    },
+    {
+      "name": "Anthropic",
+      "category": "ai",
+      "country": "الولايات المتحدة",
+      "focus": "نماذج Claude وأبحاث أمان وموثوقية الذكاء الاصطناعي وبروتوكول MCP",
+      "website": "https://www.anthropic.com/",
+      "contact": "https://www.anthropic.com/contact-sales",
+      "support": "https://support.anthropic.com/"
+    },
+    {
+      "name": "Google DeepMind",
+      "category": "ai",
+      "country": "المملكة المتحدة / الولايات المتحدة",
+      "focus": "نماذج Gemini وأبحاث الذكاء الاصطناعي والنماذج العلمية (AlphaFold)",
+      "website": "https://deepmind.google/",
+      "contact": "https://ai.google.dev/",
+      "support": "https://cloud.google.com/contact"
+    },
+    {
+      "name": "xAI",
+      "category": "ai",
+      "country": "الولايات المتحدة",
+      "focus": "نماذج Grok ومراكز الحوسبة الفائقة للذكاء الاصطناعي",
+      "website": "https://x.ai/",
+      "contact": "https://x.ai/api",
+      "support": "https://docs.x.ai/"
+    },
+    {
+      "name": "Mistral AI",
+      "category": "ai",
+      "country": "فرنسا",
+      "focus": "نماذج أوروبية مفتوحة وتجارية عالية الكفاءة للمؤسسات",
+      "website": "https://mistral.ai/",
+      "contact": "https://mistral.ai/contact/",
+      "support": "https://docs.mistral.ai/"
+    },
+    {
+      "name": "DeepSeek",
+      "category": "ai",
+      "country": "الصين",
+      "focus": "نماذج التفكير المفتوحة المصدر (DeepSeek-R / V) بكلفة تشغيل منخفضة",
+      "website": "https://www.deepseek.com/",
+      "contact": "https://platform.deepseek.com/",
+      "support": "https://api-docs.deepseek.com/"
+    },
+    {
+      "name": "NVIDIA",
+      "category": "ai",
+      "country": "الولايات المتحدة",
+      "focus": "مسرّعات الذكاء الاصطناعي (Blackwell / Hopper) ومنصة CUDA وشبكات InfiniBand",
+      "website": "https://www.nvidia.com/",
+      "contact": "https://www.nvidia.com/en-us/contact/",
+      "support": "https://www.nvidia.com/en-us/support/"
+    },
+    {
+      "name": "Hugging Face",
+      "category": "ai",
+      "country": "الولايات المتحدة / فرنسا",
+      "focus": "أكبر منصة مفتوحة المصدر للنماذج ومجموعات البيانات ومكتبة Transformers",
+      "website": "https://huggingface.co/",
+      "contact": "https://huggingface.co/enterprise",
+      "support": "https://huggingface.co/docs"
+    },
+    {
+      "name": "Cohere",
+      "category": "ai",
+      "country": "كندا",
+      "focus": "نماذج ذكاء اصطناعي للمؤسسات والبحث الدلالي (RAG وEmbed وRerank)",
+      "website": "https://cohere.com/",
+      "contact": "https://cohere.com/contact-sales",
+      "support": "https://docs.cohere.com/"
+    },
+    {
+      "name": "Perplexity AI",
+      "category": "ai",
+      "country": "الولايات المتحدة",
+      "focus": "محرك إجابات وبحث مدعوم بالذكاء الاصطناعي مع توثيق المصادر",
+      "website": "https://www.perplexity.ai/",
+      "contact": "https://www.perplexity.ai/enterprise",
+      "support": "https://www.perplexity.ai/hub"
+    },
+    {
+      "name": "Groq",
+      "category": "ai",
+      "country": "الولايات المتحدة",
+      "focus": "معالجات LPU مخصصة للاستدلال الفائق السرعة لنماذج اللغة",
+      "website": "https://groq.com/",
+      "contact": "https://groq.com/contact/",
+      "support": "https://console.groq.com/docs"
+    },
+    {
+      "name": "Meta AI",
+      "category": "ai",
+      "country": "الولايات المتحدة",
+      "focus": "سلسلة نماذج Llama مفتوحة الأوزان وأبحاث الرؤية والصوت",
+      "website": "https://ai.meta.com/",
+      "contact": "https://www.llama.com/",
+      "support": "https://ai.meta.com/resources/"
+    },
+    {
+      "name": "Cisco Systems",
+      "category": "networking",
+      "country": "الولايات المتحدة",
+      "focus": "مبدلات Catalyst وNexus، موجهات المؤسسات، وجدران الحماية وأمن الشبكات",
+      "website": "https://www.cisco.com/",
+      "contact": "https://www.cisco.com/c/en/us/about/contact-cisco.html",
+      "support": "https://sec.cloudapps.cisco.com/security/center/publicationListing.x"
+    },
+    {
+      "name": "Fortinet",
+      "category": "networking",
+      "country": "الولايات المتحدة",
+      "focus": "جدران الحماية FortiGate وSD-WAN ونقاط الوصول والحلول الأمنية الموحدة",
+      "website": "https://www.fortinet.com/",
+      "contact": "https://www.fortinet.com/corporate/about-us/contact-us",
+      "support": "https://www.fortiguard.com/psirt"
+    },
+    {
+      "name": "Palo Alto Networks",
+      "category": "networking",
+      "country": "الولايات المتحدة",
+      "focus": "جدران الحماية من الجيل التالي (NGFW) ومنصات Zero Trust وSASE",
+      "website": "https://www.paloaltonetworks.com/",
+      "contact": "https://www.paloaltonetworks.com/company/contact-sales",
+      "support": "https://security.paloaltonetworks.com/"
+    },
+    {
+      "name": "Arista Networks",
+      "category": "networking",
+      "country": "الولايات المتحدة",
+      "focus": "مبدلات مراكز البيانات عالية السرعة (400G/800G) وشبكات الذكاء الاصطناعي",
+      "website": "https://www.arista.com/",
+      "contact": "https://www.arista.com/en/company/contact-us",
+      "support": "https://www.arista.com/en/support/advisories-notices"
+    },
+    {
+      "name": "Juniper Networks (HPE)",
+      "category": "networking",
+      "country": "الولايات المتحدة",
+      "focus": "موجهات ومبدلات Junos ومنصة Mist AI للشبكات اللاسلكية والسلكية",
+      "website": "https://www.juniper.net/",
+      "contact": "https://www.juniper.net/us/en/contact-us.html",
+      "support": "https://supportportal.juniper.net/"
+    },
+    {
+      "name": "MikroTik",
+      "category": "networking",
+      "country": "لاتفيا",
+      "focus": "موجهات ومبدلات RouterOS بأسعار اقتصادية وانتشار واسع لدى مزودي الخدمة والشركات",
+      "website": "https://mikrotik.com/",
+      "contact": "https://mikrotik.com/aboutus",
+      "support": "https://help.mikrotik.com/"
+    },
+    {
+      "name": "Ubiquiti (UniFi)",
+      "category": "networking",
+      "country": "الولايات المتحدة",
+      "focus": "نقاط وصول Wi-Fi 7 ومبدلات UniFi وبوابات شبكية بدون رسوم ترخيص سنوية",
+      "website": "https://www.ui.com/",
+      "contact": "https://www.ui.com/support/",
+      "support": "https://help.ui.com/"
+    },
+    {
+      "name": "Huawei Enterprise",
+      "category": "networking",
+      "country": "الصين",
+      "focus": "مبدلات CloudEngine ونقاط وصول AirEngine Wi-Fi 7 وحلول الألياف الضوئية",
+      "website": "https://e.huawei.com/",
+      "contact": "https://e.huawei.com/en/how-to-buy/contact-us",
+      "support": "https://support.huawei.com/enterprise/"
+    },
+    {
+      "name": "Dell Technologies",
+      "category": "servers",
+      "country": "الولايات المتحدة",
+      "focus": "خوادم PowerEdge وأنظمة التخزين PowerStore وحلول مراكز بيانات الذكاء الاصطناعي",
+      "website": "https://www.dell.com/",
+      "contact": "https://www.dell.com/en-us/lp/contact-us",
+      "support": "https://www.dell.com/support/"
+    },
+    {
+      "name": "HPE (Hewlett Packard Enterprise)",
+      "category": "servers",
+      "country": "الولايات المتحدة",
+      "focus": "خوادم ProLiant وCray الفائقة ومنصة GreenLake وشبكات Aruba",
+      "website": "https://www.hpe.com/",
+      "contact": "https://www.hpe.com/us/en/contact-hpe.html",
+      "support": "https://support.hpe.com/"
+    },
+    {
+      "name": "Supermicro",
+      "category": "servers",
+      "country": "الولايات المتحدة",
+      "focus": "خوادم GPU المبردة بالسائل ومعمارية Building Block لمراكز البيانات",
+      "website": "https://www.supermicro.com/",
+      "contact": "https://www.supermicro.com/en/about/contact",
+      "support": "https://www.supermicro.com/en/support"
+    },
+    {
+      "name": "Lenovo Infrastructure (ISG)",
+      "category": "servers",
+      "country": "هونغ كونغ / الولايات المتحدة",
+      "focus": "خوادم ThinkSystem والتبريد المائي المباشر Neptune وأنظمة التخزين المؤسسية",
+      "website": "https://www.lenovo.com/us/en/servers-storage/",
+      "contact": "https://www.lenovo.com/us/en/contact/",
+      "support": "https://datacentersupport.lenovo.com/"
+    },
+    {
+      "name": "IBM",
+      "category": "servers",
+      "country": "الولايات المتحدة",
+      "focus": "خوادم IBM Z وPower للمؤسسات الكبرى والبنوك ومنصة watsonx وRed Hat",
+      "website": "https://www.ibm.com/",
+      "contact": "https://www.ibm.com/contact",
+      "support": "https://www.ibm.com/support/"
+    },
+    {
+      "name": "Microsoft Azure",
+      "category": "servers",
+      "country": "الولايات المتحدة",
+      "focus": "البنية السحابية وخوادم Windows Server ومنصات الذكاء الاصطناعي المؤسسية",
+      "website": "https://azure.microsoft.com/",
+      "contact": "https://azure.microsoft.com/en-us/contact/",
+      "support": "https://azure.microsoft.com/en-us/support/"
+    },
+    {
+      "name": "Amazon Web Services (AWS)",
+      "category": "servers",
+      "country": "الولايات المتحدة",
+      "focus": "الحوسبة السحابية ومعالجات Graviton وTrainium ومراكز البيانات العالمية",
+      "website": "https://aws.amazon.com/",
+      "contact": "https://aws.amazon.com/contact-us/",
+      "support": "https://aws.amazon.com/premiumsupport/"
+    },
+    {
+      "name": "HP Inc.",
+      "category": "printing",
+      "country": "الولايات المتحدة",
+      "focus": "طابعات LaserJet المؤسسية وSmart Tank وسكنرات ScanJet وأمن الطباعة Wolf Security",
+      "website": "https://www.hp.com/",
+      "contact": "https://www.hp.com/us-en/contact-hp/contact.html",
+      "support": "https://support.hp.com/"
+    },
+    {
+      "name": "Canon",
+      "category": "printing",
+      "country": "اليابان",
+      "focus": "أجهزة imageRUNNER متعددة الوظائف وطابعات PIXMA/MAXIFY وسكنرات imageFORMULA",
+      "website": "https://global.canon/",
+      "contact": "https://www.usa.canon.com/support/contact-us",
+      "support": "https://www.usa.canon.com/support"
+    },
+    {
+      "name": "Epson",
+      "category": "printing",
+      "country": "اليابان",
+      "focus": "طابعات EcoTank وWorkForce Enterprise الخالية من الحرارة وسكنرات WorkForce السريعة",
+      "website": "https://epson.com/",
+      "contact": "https://epson.com/contact-us",
+      "support": "https://epson.com/Support/sl/s"
+    },
+    {
+      "name": "Brother",
+      "category": "printing",
+      "country": "اليابان",
+      "focus": "طابعات الليزر المكتبية عالية التحمل وسكنرات المستندات ADS وطابعات الملصقات P-touch",
+      "website": "https://www.brother.com/",
+      "contact": "https://www.brother-usa.com/contact-us",
+      "support": "https://support.brother.com/"
+    },
+    {
+      "name": "Ricoh",
+      "category": "printing",
+      "country": "اليابان",
+      "focus": "أجهزة الطباعة المؤسسية IM Series وأنظمة الأرشفة الرقمية وسكنرات fi Series (سابقاً Fujitsu)",
+      "website": "https://www.ricoh.com/",
+      "contact": "https://www.ricoh-usa.com/en/about-us/contact-us",
+      "support": "https://www.ricoh.com/support"
+    },
+    {
+      "name": "Xerox",
+      "category": "printing",
+      "country": "الولايات المتحدة",
+      "focus": "أجهزة VersaLink وAltaLink متعددة الوظائف وإدارة الطباعة المؤسسية (MPS)",
+      "website": "https://www.xerox.com/",
+      "contact": "https://www.xerox.com/en-us/about/contact-us",
+      "support": "https://www.support.xerox.com/"
+    },
+    {
+      "name": "Kyocera Document Solutions",
+      "category": "printing",
+      "country": "اليابان",
+      "focus": "طابعات ECOSYS وTASKalfa طويلة العمر منخفضة كلفة الصفحة للمؤسسات",
+      "website": "https://www.kyoceradocumentsolutions.com/",
+      "contact": "https://www.kyoceradocumentsolutions.com/en/about-us/contact-us.html",
+      "support": "https://www.kyoceradocumentsolutions.com/en/support-and-downloads.html"
+    },
+    {
+      "name": "Konica Minolta",
+      "category": "printing",
+      "country": "اليابان",
+      "focus": "أجهزة bizhub المكتبية والإنتاجية وحلول إدارة المستندات الآمنة",
+      "website": "https://www.konicaminolta.com/",
+      "contact": "https://www.konicaminolta.com/selector/index.html",
+      "support": "https://www.konicaminolta.com/about/contact/"
+    }
+  ],
+  "guides": {
+    "networking": [
+      {
+        "title": "الموجهات وبوابات الشبكة (Routers & Core Gateways)",
+        "tag": "طبقة التوجيه L3",
+        "summary": "تربط الشبكات الداخلية بالإنترنت وتدير بروتوكولات التوجيه مثل BGP وOSPF مع دعم تعدد خطوط الاتصال (Failover) وIPsec VPN."
+      },
+      {
+        "title": "المبدلات المُدارة (Managed Switches L2/L3 & PoE++)",
+        "tag": "التبديل والربط",
+        "summary": "توزع الاتصال الداخلي عبر VLANs وQoS، وتوفّر النسخ الحديثة منافذ Multi-Gigabit (2.5G/10G) مع طاقة PoE++ لتشغيل نقاط الوصول والكاميرات."
+      },
+      {
+        "title": "جدران الحماية الحديثة (NGFW & Zero-Trust SASE)",
+        "tag": "أمن المحيط",
+        "summary": "تفحص حركة البيانات بعمق (DPI) وتكشف التهديدات المشفرة (TLS Inspection) وتطبق سياسات الوصول الصفري بدل الاعتماد على الثقة بالشبكة الداخلية."
+      },
+      {
+        "title": "نقاط الوصول اللاسلكية Wi-Fi 7 (802.11be)",
+        "tag": "لاسلكي فائق",
+        "summary": "تعمل على نطاق 6GHz بعرض قناة 320MHz وتقنية MLO (الربط متعدد القنوات) لتقليل زمن الاستجابة ورفع السعة في المكاتب الكثيفة."
+      },
+      {
+        "title": "الربط الضوئي السريع (25G / 100G / 400G / 800G)",
+        "tag": "العمود الفقري",
+        "summary": "تعتمد مراكز البيانات وشبكات الذكاء الاصطناعي على وحدات SFP28 وQSFP-DD وOSFP لنقل البيانات بزمن تأخير متدنٍ للغاية (RoCEv2 / InfiniBand)."
+      },
+      {
+        "title": "الشبكات المعرّفة بالبرمجيات (SD-WAN & Automation)",
+        "tag": "الأتمتة والإدارة",
+        "summary": "توحّد إدارة الفروع عن بُعد وتوجّه حركة التطبيقات الحساسة تلقائياً عبر أفضل مسار متاح، مع أتمتة الإعدادات لتقليل الأخطاء البشرية."
+      }
+    ],
+    "servers": [
+      {
+        "title": "خوادم الذكاء الاصطناعي (GPU / AI Servers)",
+        "tag": "حوسبة AI",
+        "summary": "أنظمة عالية الكثافة (4U–8U) تضم 8 معالجات رسومية مترابطة بـ NVLink وتبريد سائل مباشر لتدريب وتشغيل النماذج اللغوية الكبيرة محلياً."
+      },
+      {
+        "title": "خوادم الرفوف المؤسسية (Rack Servers 1U / 2U)",
+        "tag": "الأكثر انتشاراً",
+        "summary": "مثل Dell PowerEdge وHPE ProLiant وLenovo ThinkSystem، بمعالجات Xeon وEPYC الحديثة وذاكرة DDR5 ECC لتطبيقات المؤسسات وقواعد البيانات."
+      },
+      {
+        "title": "أنظمة التخزين السريع (NVMe-oF & SAN / NAS)",
+        "tag": "التخزين",
+        "summary": "مصفوفات All-Flash المعتمدة على أقراص NVMe مع مستويات RAID ونسخ احتياطي غير قابل للتعديل (Immutable Backups) للحماية من برامج الفدية."
+      },
+      {
+        "title": "المحاكاة الافتراضية والحاويات (Hypervisors & K8s)",
+        "tag": "التشغيل السحابي",
+        "summary": "تشغيل عشرات الخوادم الافتراضية على عتاد واحد عبر Proxmox VE أو VMware ESXi أو Hyper-V أو KVM مع دعم التوفر العالي (HA) والترحيل الحي."
+      },
+      {
+        "title": "أمن إدارة الخوادم عن بُعد (iDRAC / iLO / IPMI)",
+        "tag": "حماية حرجة",
+        "summary": "يجب عزل منافذ الإدارة Out-of-Band في VLAN مستقل غير مكشوف للإنترنت وتحديث Firmware وBIOS دورياً وتفعيل المصادقة الثنائية."
+      },
+      {
+        "title": "الطاقة والتبريد ومراقبة الحالة (UPS & Telemetry)",
+        "tag": "الاستمرارية",
+        "summary": "مزودات طاقة مزدوجة (Redundant PSU) مع UPS وتبريد منضبط ومراقبة فورية لدرجة الحرارة واستهلاك الموارد عبر Prometheus/Grafana وSNMPv3."
+      }
+    ],
+    "printing": [
+      {
+        "title": "الطابعات الليزرية متعددة الوظائف (Enterprise MFP)",
+        "tag": "المؤسسات",
+        "summary": "تجمع الطباعة والنسخ والمسح الضوئي بسرعة عالية (35–80 صفحة/دقيقة) مع دعم الطباعة الآمنة بالبطاقة (Pull Printing) والتحكم بحصص المستخدمين."
+      },
+      {
+        "title": "طابعات خزانات الحبر (InkTank / Heat-Free)",
+        "tag": "اقتصادية",
+        "summary": "مثل Epson EcoTank وHP Smart Tank وCanon MegaTank، تتميز بكلفة منخفضة جداً للصفحة واستهلاك طاقة أقل للمكاتب الصغيرة والمتوسطة."
+      },
+      {
+        "title": "الماسحات الضوئية السريعة (Duplex ADF Scanners)",
+        "tag": "الأرشفة الرقمية",
+        "summary": "أجهزة مسح ضوئي متخصصة (مثل Ricoh fi / ScanSnap وCanon imageFORMULA وBrother ADS) بمسح مزدوج الوجه وتعرف ضوئي على النصوص (OCR) وحساسات التغذية المزدوجة."
+      },
+      {
+        "title": "الطابعات الحرارية والباركود (Thermal & Label)",
+        "tag": "المتاجر والمستودعات",
+        "summary": "طابعات الإيصالات وملصقات الشحن والباركود (Direct Thermal / Thermal Transfer) بدون حبر تقليدي وبسرعة استجابة فورية للمخازن ونقاط البيع."
+      },
+      {
+        "title": "طابعات المخططات العريضة (Wide-Format / CAD)",
+        "tag": "الهندسة والتصميم",
+        "summary": "مخصصة لطباعة الخرائط الهندسية ومخططات البناء واللوحات الإعلانية بدقة لونية عالية على ورق A1 وA0."
+      },
+      {
+        "title": "أمن الطابعات والسكنرات في الشبكة (Print Security)",
+        "tag": "أمن سيبراني",
+        "summary": "تُعد الطابعات الشبكية هدفاً شائعاً للاختراق؛ يجب تغيير كلمة سر الإدارة، تعطيل البروتوكولات القديمة (SMB1/Telnet/FTP)، عزلها في VLAN خاص وتحديث Firmware باستمرار."
+      }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-"""يدمج القالب والخطوط والبيانات في صفحة واحدة مؤمّنة بـ CSP: _site/index.html"""
+"""يدمج القالب والخطوط والبيانات ودليل الشركات في صفحة واحدة مؤمّنة بـ CSP: _site/index.html"""
 import base64
 import hashlib
 import html
@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 ARABIC = "U+0600-06FF,U+0750-077F,U+0870-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC"
 LATIN = "U+0000-00FF,U+0131,U+0152-0153,U+2000-200B,U+2010-206F,U+20AC,U+2122"
-PLACEHOLDER_RE = re.compile(r"\{\{(FONTS|NAME|TAGLINE|SITE_URL|DATA|CSP_SCRIPT_HASH)\}\}")
+PLACEHOLDER_RE = re.compile(r"\{\{(FONTS|NAME|TAGLINE|SITE_URL|REPO_URL|DATA|CSP_SCRIPT_HASH)\}\}")
 SCRIPT_RE = re.compile(r"<script>(.*?)</script>", re.S)
 
 
@@ -49,7 +49,16 @@ def compute_script_hash(template: str) -> str:
 def build(root: Path = ROOT) -> Path:
     config = json.loads((root / "config.json").read_text("utf-8"))
     data = json.loads((root / "data" / "news.json").read_text("utf-8"))
-    data["sources"] = [{"name": s["name"], "security": s.get("section") == "security"} for s in config["sources"]]
+    catalog_path = root / "data" / "catalog.json"
+    catalog = json.loads(catalog_path.read_text("utf-8")) if catalog_path.exists() else {"companies": [], "guides": {}}
+
+    data["sources"] = [
+        {"name": s["name"], "section": s.get("section") or "ai", "security": s.get("section") == "security"}
+        for s in config["sources"]
+    ]
+    data["companies"] = catalog.get("companies", [])
+    data["guides"] = catalog.get("guides", {})
+    data["repo_url"] = config.get("repo_url", "https://github.com/HamodeIraqi/ComsecIT")
 
     template = (root / "template.html").read_text("utf-8")
     replacements = {
@@ -57,6 +66,7 @@ def build(root: Path = ROOT) -> Path:
         "NAME": html.escape(config["site_name"], quote=True),
         "TAGLINE": html.escape(config["tagline"], quote=True),
         "SITE_URL": html.escape(config.get("site_url", "https://hamodeiraqi.github.io/ComsecIT/"), quote=True),
+        "REPO_URL": html.escape(data["repo_url"], quote=True),
         "DATA": safe_json_for_html(data),
         "CSP_SCRIPT_HASH": compute_script_hash(template),
     }

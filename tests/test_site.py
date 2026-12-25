@@ -1,4 +1,4 @@
-"""اختبارات شاملة للتحقق من الأمان وسلامة البيانات وبناء صفحة مرصد ComsecIT."""
+"""اختبارات شاملة للتحقق من الأمان وسلامة البيانات ودليل الشركات وبناء صفحة مرصد ComsecIT."""
 import base64
 import hashlib
 import json
@@ -17,10 +17,32 @@ class SecurityAndIntegrityTests(unittest.TestCase):
         cfg = json.loads((ROOT / "config.json").read_text("utf-8"))
         self.assertTrue(cfg.get("site_name"))
         self.assertTrue(cfg.get("site_url", "").startswith("https://"))
-        self.assertGreaterEqual(len(cfg.get("sources", [])), 1)
+        self.assertTrue(cfg.get("repo_url", "").startswith("https://"))
+        valid_sections = {"ai", "security", "networking", "servers", "printing"}
+        seen_sections = set()
         for src in cfg["sources"]:
             self.assertTrue(src["name"].strip())
             self.assertTrue(src["url"].startswith("https://"), f"مصدر غير مشفر: {src['url']}")
+            sec = src.get("section", "ai")
+            self.assertIn(sec, valid_sections)
+            seen_sections.add(sec)
+        self.assertEqual(seen_sections, valid_sections)
+
+    def test_catalog_companies_and_guides_valid(self):
+        cat = json.loads((ROOT / "data" / "catalog.json").read_text("utf-8"))
+        companies = cat.get("companies", [])
+        self.assertGreaterEqual(len(companies), 20)
+        valid_cats = {"ai", "networking", "servers", "printing"}
+        for c in companies:
+            self.assertTrue(c.get("name"))
+            self.assertIn(c.get("category"), valid_cats)
+            self.assertTrue(c.get("focus"))
+            for field in ("website", "contact", "support"):
+                if c.get(field):
+                    self.assertTrue(c[field].startswith("https://"), f"رابط شركة غير آمن: {c}")
+        guides = cat.get("guides", {})
+        for key in ("networking", "servers", "printing"):
+            self.assertGreaterEqual(len(guides.get(key, [])), 4)
 
     def test_news_data_schema_and_safe_urls(self):
         data = json.loads((ROOT / "data" / "news.json").read_text("utf-8"))
@@ -87,9 +109,10 @@ class SecurityAndIntegrityTests(unittest.TestCase):
                 <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
             </item>
         </channel></rss>"""
-        items = update.read_feed(sample, {"name": "Sec", "ai_only": True})
+        items = update.read_feed(sample, {"name": "Sec", "ai_only": True, "section": "security"})
         self.assertEqual(len(items), 1)
         self.assertEqual(items[0]["url"], "https://example.com/ai-bug")
+        self.assertEqual(items[0]["section"], "security")
 
     def test_blocked_words_use_word_boundaries(self):
         pat = update._blocked_pattern()

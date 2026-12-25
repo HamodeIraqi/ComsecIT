@@ -8,7 +8,8 @@ on:
       - "SECURITY.md"
       - "LICENSE"
   schedule:
-    - cron: "17 3 * * *" # كل يوم 6:17 صباحاً بتوقيت بغداد (UTC+3)
+    - cron: "17 3 * * *"  # كل يوم 6:17 صباحاً بتوقيت بغداد (UTC+3)
+    - cron: "17 15 * * *" # كل يوم 6:17 مساءً بتوقيت بغداد (UTC+3)
   workflow_dispatch:
     inputs:
       skip_update:
