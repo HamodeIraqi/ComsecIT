@@ -1,0 +1,78 @@
+{
+  "site_name": "مرصد ComsecIT",
+  "site_url": "https://hamodeiraqi.github.io/ComsecIT/",
+  "tagline": "أخبار الذكاء الاصطناعي وأدواته واختراقاته وثغراته، محدثة كل يوم",
+  "keep_days": 30,
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "name": "Google",
+      "url": "https://blog.google/technology/ai/rss/",
+      "ai_only": true
+    },
+    {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/blog/feed.xml"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "name": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "ai_only": true
+    },
+    {
+      "name": "BleepingComputer",
+      "url": "https://www.bleepingcomputer.com/feed/",
+      "ai_only": true,
+      "section": "security"
+    },
+    {
+      "name": "Dark Reading",
+      "url": "https://www.darkreading.com/rss.xml",
+      "ai_only": true,
+      "section": "security"
+    },
+    {
+      "name": "The Hacker News",
+      "url": "https://feeds.feedburner.com/TheHackersNews",
+      "ai_only": true,
+      "section": "security"
+    }
+  ],
+  "github_topics": [
+    "llm",
+    "ai-agents",
+    "rag"
+  ],
+  "github_blocked_words": [
+    "uncensored",
+    "jailbreak",
+    "unlock",
+    "crack",
+    "nsfw"
+  ],
+  "github_releases": [
+    "ollama/ollama",
+    "vllm-project/vllm",
+    "run-llama/llama_index",
+    "qdrant/qdrant"
+  ],
+  "watched_packages": [
+    "vllm",
+    "litellm",
+    "langchain",
+    "langchain-core",
+    "llama-index",
+    "transformers",
+    "torch",
+    "gradio",
+    "open-webui",
+    "mcp"
+  ]
+}

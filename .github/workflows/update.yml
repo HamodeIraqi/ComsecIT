@@ -1,0 +1,88 @@
+name: تحديث المرصد
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "README.md"
+      - "SECURITY.md"
+      - "LICENSE"
+  schedule:
+    - cron: "17 3 * * *" # كل يوم 6:17 صباحاً بتوقيت بغداد (UTC+3)
+  workflow_dispatch:
+    inputs:
+      skip_update:
+        description: "تخطي جلب الأخبار وإعادة البناء فقط"
+        required: false
+        default: false
+        type: boolean
+
+permissions: {}
+
+concurrency:
+  group: marsad
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: جمع الأخبار وبناء الموقع
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - name: سحب المستودع
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: تهيئة Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: جمع الأخبار والبيانات اليومية
+        if: ${{ inputs.skip_update != true }}
+        run: python update.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          AI_API_URL: ${{ vars.AI_API_URL }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+
+      - name: بناء الصفحة
+        run: python build.py
+
+      - name: تشغيل اختبارات الأمان والسلامة
+        run: python -m unittest discover -s tests -v
+
+      - name: حفظ البيانات المحدثة
+        if: ${{ inputs.skip_update != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          if ! git diff --cached --quiet; then
+            git commit -m "تحديث الأخبار اليومي"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          fi
+
+      - name: رفع حزمة GitHub Pages
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+
+  deploy:
+    name: نشر الموقع على GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: النشر على GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

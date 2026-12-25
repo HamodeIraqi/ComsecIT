@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; img-src 'self' data:; script-src '{{CSP_SCRIPT_HASH}}'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>{{NAME}}</title>
+<meta name="description" content="{{TAGLINE}}">
+<link rel="canonical" href="{{SITE_URL}}">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d2f7c'/%3E%3Cpath fill='%23e3b95b' d='M32 10l5.5 16.5L54 32l-16.5 5.5L32 54l-5.5-16.5L10 32l16.5-5.5Z'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_IQ">
+<meta property="og:title" content="{{NAME}}">
+<meta property="og:description" content="{{TAGLINE}}">
+<meta property="og:url" content="{{SITE_URL}}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{NAME}}">
+<meta name="twitter:description" content="{{TAGLINE}}">
+<style>
+{{FONTS}}
+:root{--lapis:#1d2f7c;--deep:#142159;--brass:#e3b95b;--tile:#0c7378;--ink:#18204a;--mute:#566089;--paper:#f2f5fa;--line:#cbd3e6;--red:#b3261e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.75 Plex,Tahoma,sans-serif}
+.skip{position:absolute;inset-inline-start:-9999px;top:0;background:var(--brass);color:var(--deep);font-weight:600;padding:.5rem 1rem;z-index:10;text-decoration:none}
+.skip:focus{inset-inline-start:.75rem;top:.75rem;border-radius:4px}
+h1,h2,h3{font-family:Kufi,Tahoma,sans-serif;font-weight:600;margin:0;text-wrap:balance}
+h2{font-size:2rem;line-height:1.4}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--tile);outline-offset:3px}
+.wrap{max-width:70rem;margin:auto;padding-inline:1.25rem}
+.top{background:var(--lapis);color:#fff}
+.top :focus-visible{outline-color:var(--brass)}
+nav{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;align-items:center;padding-block:1rem}
+nav b{font:600 1.5rem Kufi,Tahoma;margin-inline-end:auto}
+nav a{padding-block:.5rem;text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:.4em}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:2rem;align-items:end;padding-top:1.5rem}
+.hero h1{font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1.35}
+.hero p{margin:.75rem 0 0;color:#dbe2fb;max-width:34rem}
+.pick{margin-block:1.75rem 2.5rem;padding-top:1rem;border-top:2px solid var(--brass);min-height:9.5rem}
+.pick a{font-weight:600;font-size:1.2rem;line-height:1.6;text-underline-offset:.35em;text-decoration-thickness:1px}
+.pick span{display:block;color:#dbe2fb}
+#sky{display:block;width:100%;height:auto;overflow:visible}
+#sky text{font-family:Plex,Tahoma;fill:#dbe2fb;font-size:15px}
+#sky .ring{fill:none;stroke:#7f90d6;stroke-width:1}
+#sky .rim{fill:var(--deep);stroke:var(--brass);stroke-width:3}
+#sky .ray{stroke:#5266b8;stroke-width:1}
+#sky .star{cursor:pointer;outline:none}
+#sky .hit{fill:transparent}
+#sky .dot{fill:var(--brass)}
+#sky .sec .dot{fill:#ff8f80}
+#sky .halo{fill:none;stroke:none;stroke-width:2}
+#sky .star:hover .halo,#sky .star:focus-visible .halo{stroke:#fff}
+#sky .star[aria-pressed=true] .dot{fill:#fff}
+#sky .star[aria-pressed=true] .halo{stroke:var(--brass)}
+section{padding-block:3.5rem}
+.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-block:1.25rem 1rem}
+.tools input{flex:1 1 16rem;min-width:0;font:inherit;color:inherit;padding:.5rem .9rem;border:1px solid var(--mute);border-radius:4px;background:#fff}
+.tools button{font:inherit;color:inherit;padding:.5rem .9rem;border:1px solid var(--line);background:none;border-radius:4px;cursor:pointer}
+.tools button:hover{border-color:var(--ink)}
+.tools button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.day{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:0 2rem;border-top:2px solid var(--ink);padding-block:1rem}
+.day h3{font:600 1.0625rem/1.75 Plex,Tahoma,sans-serif;padding-top:.5rem;font-variant-numeric:tabular-nums}
+ul{list-style:none;margin:0;padding:0}
+.day li{padding-block:.6rem;border-bottom:1px solid var(--line)}
+.day li:last-child{border:0}
+.day a,.repo a,.rel a{font-weight:600;text-decoration:none}
+.day a:hover,.repo a:hover,.rel a:hover{color:var(--tile);text-decoration:underline;text-underline-offset:.3em}
+small{display:block;font-size:.9rem;color:var(--mute);line-height:1.6}
+.orig-title{text-align:right}
+[dir=ltr]{unicode-bidi:isolate}
+.more{font:600 1rem Plex,Tahoma;color:#fff;background:var(--tile);border:0;border-radius:4px;padding:.7rem 1.4rem;cursor:pointer;margin-top:.75rem}
+.git{background:#fff;border-block:1px solid var(--line)}
+.lead{color:var(--mute);max-width:42rem;margin:.4rem 0 1.5rem}
+.subhead{margin-top:2.5rem}
+.sublist{margin-top:1rem}
+.repo{display:grid;grid-template-columns:minmax(0,1fr) 7rem 6rem;gap:.25rem 1.5rem;align-items:baseline;padding-block:.8rem;border-top:1px solid var(--line)}
+.repo a{overflow-wrap:anywhere}
+.repo p{margin:0;text-align:right}
+.repo .bad{color:var(--red)}
+.repo strong,.repo span{font-variant-numeric:tabular-nums}
+.rel{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;margin-top:1rem}
+.learn{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem}
+.learn label{display:flex;gap:.9rem;padding-block:.9rem;border-top:1px solid var(--line);cursor:pointer}
+.learn input{width:1.35rem;height:1.35rem;margin:.25rem 0 0;accent-color:var(--tile);flex:none}
+.learn label b{display:block}
+.learn progress{width:100%;height:.6rem;accent-color:var(--tile)}
+details{border-top:1px solid var(--line);padding-block:.8rem}
+summary{font-weight:600;cursor:pointer}
+details p{margin:.3rem 0 0}
+footer{background:var(--deep);color:#dbe2fb;padding-block:2rem}
+footer p{margin:0 0 .4rem}
+@media(max-width:52rem){
+ .hero,.learn{grid-template-columns:minmax(0,1fr)}
+ .hero{gap:0}.pick{margin-block:1.25rem 1.5rem}
+ #sky text{font-size:21px}
+ nav b{flex-basis:100%}
+ .day{grid-template-columns:minmax(0,1fr)}
+ .repo{grid-template-columns:minmax(0,1fr) auto}.repo>div{grid-column:1/-1}
+ section{padding-block:2.5rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">تخطّ إلى المحتوى الرئيسي</a>
+<header class="top"><div class="wrap">
+ <nav aria-label="أقسام الموقع"><b>{{NAME}}</b><a href="#security">الاختراقات</a><a href="#news">الأخبار</a><a href="#github">مشاريع GitHub</a><a href="#learn">تعلّم</a></nav>
+ <div class="hero">
+  <div><h1>سماء الذكاء الاصطناعي هذا الأسبوع</h1><p>كل نجمة خبر. الأقرب إلى المركز هو الأحدث، والنجوم الحمراء أخبار اختراقات وهجمات. اختر نجمة لتقرأ عنوانها.</p>
+  <div class="pick" id="pick" aria-live="polite"></div></div>
+  <svg id="sky" viewBox="0 0 700 375" role="group" aria-label="خريطة الأخبار حسب المصدر والتاريخ"></svg>
+ </div></div></header>
+<main id="main">
+<section id="security" class="git"><div class="wrap"><h2>الاختراقات والهجمات</h2>
+ <p class="lead">هجمات تستهدف أنظمة الذكاء الاصطناعي أو تستخدمها، وثغرات المكتبات التي يعتمد عليها المبرمجون.</p>
+ <div id="slist"></div><button class="more" id="smore" type="button" hidden>عرض أخبار أمنية أقدم</button>
+ <div id="advs" hidden><h3 class="subhead">ثغرات في مكتبات الذكاء الاصطناعي</h3><div id="adv" class="sublist"></div></div></div></section>
+<section id="news"><div class="wrap"><h2>الأخبار</h2>
+ <div class="tools"><input id="q" type="search" placeholder="ابحث في أخبار الذكاء الاصطناعي" aria-label="ابحث في أخبار الذكاء الاصطناعي"><span id="src" style="display:contents"></span></div>
+ <div id="list"></div><button class="more" id="more" type="button" hidden>عرض أخبار أقدم</button></div></section>
+<section id="github" class="git"><div class="wrap"><h2>مشاريع جديدة على GitHub</h2>
+ <p class="lead">أُنشئت خلال آخر 30 يوماً، والترتيب بعدد النجوم. النجوم تقيس الانتشار لا الأمان، فراجع الكود قبل تشغيله على أجهزتك.</p>
+ <div id="repos"></div><div id="rels" hidden><h3 class="subhead">آخر إصدارات الأدوات</h3><ul class="rel" id="rel"></ul></div></div></section>
+<section id="learn"><div class="wrap learn">
+ <div><h2>مسار التعلّم في 12 أسبوعاً</h2><p class="lead" id="ptext"></p><progress id="prog" max="4" value="0" aria-label="تقدمك في المسار"></progress><div id="steps" class="sublist"></div></div>
+ <div><h2>قاموس المصطلحات</h2><p class="lead">كلمات تتكرر في أخبار الذكاء الاصطناعي وأمنه.</p><div id="terms"></div></div></div></section>
+</main>
+<footer><div class="wrap"><p id="upd"></p><p>العناوين ملك لناشريها، وكل رابط يفتح المقال في موقعه الأصلي.</p></div></footer>
+<script type="application/json" id="data">{{DATA}}</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
+const safe=u=>typeof u==='string'&&/^https?:\/\/[^/\s]+/i.test(u)?u:'#';
+function el(t,p={},...kids){const e=document.createElement(t);for(const k in p)k in e?e[k]=p[k]:e.setAttribute(k,p[k]);e.append(...kids);return e}
+const fmt=(d,o)=>{const ms=Date.parse(d);return Number.isNaN(ms)?'':new Intl.DateTimeFormat('ar-IQ-u-nu-latn',{timeZone:'Asia/Baghdad',...o}).format(new Date(ms))};
+const day=d=>{const ms=Date.parse(d);return Number.isNaN(ms)?'':new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Baghdad'}).format(new Date(ms))};
+const num=n=>Number(n||0).toLocaleString('en-US');
+const link=(o,text,ltr)=>el('a',{href:safe(o.url),target:'_blank',rel:'noopener noreferrer',dir:ltr?'ltr':o.ar?'rtl':'auto'},text);
+
+const sources=Array.isArray(D.sources)?D.sources:[],newsList=Array.isArray(D.news)?D.news:[];
+const secNames=new Set(sources.filter(x=>x.security).map(x=>x.name)),isSec=n=>secNames.has(n.source);
+/* خريطة السماء */
+(()=>{const NS='http://www.w3.org/2000/svg',sky=$('sky'),cx=350,cy=335,R=300,r0=84;
+const s=(t,a,p=sky)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p.append(e);return e};
+const arc=r=>`M${cx-r} ${cy}A${r} ${r} 0 0 1 ${cx+r} ${cy}`;
+if(!newsList.length){$('pick').textContent='لا توجد أخبار بعد. شغّل التحديث من صفحة Actions في GitHub.';return}
+const now=Date.parse(D.updated)||Date.now(),age=n=>{const ms=Date.parse(n.date);return Number.isNaN(ms)?999:Math.max(0,(now-ms)/864e5)};
+const MAX=8,rad=d=>r0+(R-r0-14)*Math.min(d,MAX)/MAX;
+s('path',{d:arc(R)+'Z',class:'rim'});
+for(const d of [2,4,6])s('path',{d:arc(rad(d)),class:'ring'});
+const SEC='أخبار أمنية',S=[...sources.filter(x=>!x.security).map(x=>x.name),SEC],kind=n=>isSec(n)?SEC:n.source,w=Math.PI/S.length;
+S.forEach((name,i)=>{if(i)s('line',{x1:cx+r0*Math.cos(i*w),y1:cy-r0*Math.sin(i*w),x2:cx+R*Math.cos(i*w),y2:cy-R*Math.sin(i*w),class:'ray'});
+ const a=(i+.5)*w,x=cx+(R+14)*Math.cos(a),y=cy-(R+14)*Math.sin(a);
+ const t=s('text',{x,y,'text-anchor':'middle',direction:name===SEC?'rtl':'ltr',transform:`rotate(${90-a*180/Math.PI} ${x} ${y})`});t.textContent=name});
+for(const [d,l] of [[0,'الآن'],[2,'يومان'],[4,'4 أيام'],[6,'6 أيام']]){const t=s('text',{x:cx+(d?rad(d):0),y:cy+24,'text-anchor':'middle'});t.textContent=l}
+let on;const show=(n,g)=>{on&&on.setAttribute('aria-pressed','false');(on=g).setAttribute('aria-pressed','true');
+ $('pick').replaceChildren(link(n,n.ar||n.title),el('span',{},el('bdi',{},n.source),'، '+fmt(n.date,{day:'numeric',month:'long'})))};
+const count={},put=[];let first;
+newsList.filter(n=>age(n)<=MAX).slice(0,60).forEach(n=>{const i=S.indexOf(kind(n));if(i<0)return;const k=count[i]=(count[i]||0)+1;const r=rad(age(n));let x,y;
+ for(let t=0;t<12;t++){const f=.14+.72*(((k+t)*.618)%1);x=cx+r*Math.cos((i+f)*w);y=cy-r*Math.sin((i+f)*w);if(put.every(p=>Math.hypot(p[0]-x,p[1]-y)>24))break}
+ put.push([x,y]);
+ const g=s('g',{class:isSec(n)?'star sec':'star',tabindex:0,role:'button','aria-pressed':'false','aria-label':n.ar||n.title});
+ s('circle',{cx:x,cy:y,r:16,class:'hit'},g);s('circle',{cx:x,cy:y,r:12,class:'halo'},g);
+ const q=2.6,z=8.5;s('path',{class:'dot',d:`M${x} ${y-z}L${x+q} ${y-q}L${x+z} ${y}L${x+q} ${y+q}L${x} ${y+z}L${x-q} ${y+q}L${x-z} ${y}L${x-q} ${y-q}Z`},g);
+ g.onclick=()=>show(n,g);g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(n,g)}};
+ first=first||[n,g]});
+if(first)show(...first);else $('pick').textContent='لا أخبار جديدة في آخر 8 أيام.'})();
+
+/* قائمة الأخبار */
+let src='',limit=20,slimit=6;
+const norm=t=>t.toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[\u064b-\u0652]/g,'');
+function days(box,items){const g=new Map;items.forEach(n=>{const k=day(n.date)||'unknown';g.has(k)||g.set(k,[]);g.get(k).push(n)});
+ box.replaceChildren(...[...g.values()].map(a=>el('div',{className:'day'},el('h3',{},fmt(a[0].date,{weekday:'long',day:'numeric',month:'long'})||'تاريخ غير محدد'),
+  el('ul',{},...a.map(n=>el('li',{},link(n,n.ar||n.title),el('small',{},n.source),...(n.ar&&n.ar!==n.title?[el('small',{dir:'ltr',lang:'en',className:'orig-title'},n.title)]:[])))))))}
+function draw(){const q=norm($('q').value.trim());
+ const all=newsList.filter(n=>!isSec(n)&&(!src||n.source===src)&&(!q||norm(n.title+' '+(n.ar||'')).includes(q)));
+ days($('list'),all.slice(0,limit));
+ if(!all.length)$('list').append(el('p',{},'لا عناوين مطابقة. جرّب كلمة أخرى أو اختر كل المصادر.'));
+ $('more').hidden=all.length<=limit}
+function drawSec(){const all=newsList.filter(isSec);days($('slist'),all.slice(0,slimit));$('smore').hidden=all.length<=slimit;
+ if(!all.length)$('slist').textContent='لا أخبار أمنية في آخر 30 يوماً.'}
+$('smore').onclick=()=>{slimit+=12;drawSec()};drawSec();
+const SV={critical:'حرجة',high:'عالية',medium:'متوسطة',low:'منخفضة'};
+if((D.advisories||[]).length){$('advs').hidden=false;$('adv').append(...D.advisories.map(a=>el('div',{className:'repo'},
+ el('div',{},link({url:a.url},a.package+' '+a.id,1),el('p',{dir:a.ar?'rtl':'auto'},a.ar||a.about),el('small',{},a.fixed?'الإصدار المُصلَح: ':'لا يوجد إصدار مُصلَح بعد',a.fixed?el('bdi',{},a.fixed):'')),
+ el('strong',{className:/critical|high/.test(a.severity||'')?'bad':''},SV[a.severity]||'غير مصنفة'),el('span',{},fmt(a.date,{day:'numeric',month:'long'})))))}
+['',...sources.filter(x=>!x.security).map(x=>x.name)].forEach(n=>{const b=el('button',{type:'button','aria-pressed':String(n===src)},n||'كل المصادر');
+ b.onclick=()=>{src=n;limit=20;for(const x of $('src').children)x.setAttribute('aria-pressed',String(x===b));draw()};$('src').append(b)});
+$('q').oninput=()=>{limit=20;draw()};$('more').onclick=()=>{limit+=20;draw()};draw();
+
+/* GitHub */
+const repos=Array.isArray(D.repos)?D.repos:[],releases=Array.isArray(D.releases)?D.releases:[];
+$('repos').append(...repos.map(r=>el('div',{className:'repo'},el('div',{},link(r,r.name,1),el('p',{dir:r.ar?'rtl':'auto'},r.ar||r.about||'')),el('strong',{},num(r.stars)+' نجمة'),el('span',{},r.language||''))));
+if(!repos.length)$('repos').textContent='تظهر المشاريع هنا بعد أول تحديث.';
+if(releases.length){$('rels').hidden=false;$('rel').append(...releases.map(r=>el('li',{},link(r,r.name.split('/')[1]+' '+r.version,1),el('small',{},fmt(r.date,{day:'numeric',month:'long',year:'numeric'})))))}
+
+/* التعلّم */
+const steps=[['الأسبوعان 1 و2','Python وGit وطريقة استدعاء واجهات API'],['الأسبوعان 3 و4','كتابة التعليمات للنماذج وتشغيل نموذج محلي عبر Ollama'],['الأسابيع 5 إلى 8','بناء مساعد RAG كامل يجيب من وثائق عامة ويذكر المصدر'],['الأسابيع 9 إلى 12','قياس جودة الإجابات والحماية والنشر للمستخدمين']];
+let done=[];try{const v=JSON.parse(localStorage.getItem('marsad'));if(Array.isArray(v))done=[...new Set(v.filter(x=>Number.isInteger(x)&&x>=0&&x<steps.length))]}catch{}
+const prog=()=>{$('prog').value=done.length;$('ptext').textContent=done.length?`أنجزت ${done.length} من 4 مراحل. يُحفظ تقدمك في هذا المتصفح.`:'علّم كل مرحلة عند إنهائها. يُحفظ تقدمك في هذا المتصفح.'};
+steps.forEach(([a,b],i)=>{const c=el('input',{type:'checkbox',checked:done.includes(i)});c.onchange=()=>{done=done.filter(x=>x!==i);if(c.checked)done.push(i);try{localStorage.setItem('marsad',JSON.stringify(done))}catch{}prog()};
+ $('steps').append(el('label',{},c,el('span',{},el('b',{},a),b)))});prog();
+[['LLM','نموذج لغوي كبير يفهم النص ويولّده.'],['وكيل (Agent)','نموذج يستخدم أدوات وينفذ خطوات متتالية للوصول إلى هدف.'],['RAG','البحث في وثائقك أولاً، ثم صياغة الإجابة منها.'],['Token','جزء من كلمة، وبه تُحسب الكلفة وطول النص.'],['Embedding','تحويل النص إلى أرقام للبحث بالمعنى.'],['LoRA','تدريب إضافي خفيف يخصص نموذجاً جاهزاً بكلفة قليلة.'],['MCP','معيار مفتوح يربط النماذج بالأدوات ومصادر البيانات.'],['Prompt injection','نص خبيث مخفي في صفحة أو ملف يخدع النموذج لينفذ أوامر المهاجم.'],['Zero-day','ثغرة تُستغل قبل صدور إصلاح لها.'],['CVE','رقم عالمي موحد لكل ثغرة معلنة.']]
+.forEach(([t,d])=>$('terms').append(el('details',{},el('summary',{},t),el('p',{},d))));
+const updText=fmt(D.updated,{dateStyle:'long',timeStyle:'short'});
+const probs=Array.isArray(D.problems)?D.problems:[];
+$('upd').textContent=(updText?'آخر تحديث: '+updText+' بتوقيت بغداد.':'لم يُحدَّث بعد.')+(probs.length?' تعذّر الوصول إلى: '+probs.join('، ')+'.':'');
+</script>
+</body></html>
