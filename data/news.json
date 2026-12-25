@@ -1,11 +1,32 @@
 {
- "updated": "2026-12-25T13:19:54+00:00",
- "problems": [],
+ "updated": "2026-12-25T13:33:26+00:00",
+ "problems": [
+  "GitHub",
+  "ollama/ollama",
+  "vllm-project/vllm",
+  "run-llama/llama_index",
+  "qdrant/qdrant",
+  "ثغرات GitHub"
+ ],
  "health": {
   "sources_ok": 29,
   "sources_total": 29
  },
  "news": [
+  {
+   "title": "You install or try these apps on your new Android smartphone",
+   "url": "https://9to5google.com/2026/12/25/android-apps-new-smartphone/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-25T13:29:57+00:00"
+  },
+  {
+   "title": "Linux 7.5 Adapts To Intel TDX Modules Growing Too Large",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Intel-TDX",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-25T13:29:00+00:00"
+  },
   {
    "title": "Linux 7.5 Finally Makes It Easy To Check RISC-V RVA23 Support",
    "url": "https://www.phoronix.com/news/Linux-7.5-RISC-V",
@@ -970,6 +991,13 @@
    "date": "2026-12-23T17:05:00+00:00"
   },
   {
+   "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
+   "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-23T17:00:00+00:00"
+  },
+  {
    "title": "See the data behind our investigation of deaths at the border",
    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
    "source": "MIT Tech Review",
@@ -981,13 +1009,6 @@
    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
    "source": "MIT Tech Review",
    "section": "ai",
-   "date": "2026-12-23T17:00:00+00:00"
-  },
-  {
-   "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
-   "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
-   "source": "9to5Google",
-   "section": "apps",
    "date": "2026-12-23T17:00:00+00:00"
   },
   {
@@ -1968,13 +1989,6 @@
    "date": "2026-12-22T16:36:21+00:00"
   },
   {
-   "title": "Here’s everything new Apple TV has coming in January",
-   "url": "https://9to5mac.com/2026/12/22/heres-everything-new-apple-tv-has-coming-in-january-2/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-22T16:36:18+00:00"
-  },
-  {
    "title": "Give Yourself a Shot at the Sale",
    "url": "https://www.piworld.com/give-yourself-a-shot-at-the-sale/",
    "source": "Printing Impressions",
@@ -2080,14 +2094,6 @@
    "date": "2026-12-22T12:01:04+00:00"
   },
   {
-   "title": "An update on OpenAI’s approach to safety cases",
-   "url": "https://openai.com/index/openai-safety-cases-update",
-   "source": "OpenAI",
-   "section": "ai",
-   "date": "2026-12-22T12:00:00+00:00",
-   "ar": "تحديث حول نهج OpenAI في إثبات السلامة"
-  },
-  {
    "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
    "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
    "source": "The Hacker News",
@@ -2100,6 +2106,14 @@
    "source": "CISA Advisories",
    "section": "security",
    "date": "2026-12-22T12:00:00+00:00"
+  },
+  {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI",
+   "section": "ai",
+   "date": "2026-12-22T12:00:00+00:00",
+   "ar": "تحديث حول نهج OpenAI في إثبات السلامة"
   },
   {
    "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
@@ -2431,19 +2445,19 @@
    "date": "2026-12-21T14:00:24+00:00"
   },
   {
+   "title": "Introducing global rate limiting",
+   "url": "https://blog.cloudflare.com/global-rate-limiting/",
+   "source": "Cloudflare Blog",
+   "section": "internet",
+   "date": "2026-12-21T14:00:00+00:00"
+  },
+  {
    "title": "Introducing OpenAI Voyager",
    "url": "https://openai.com/index/voyager",
    "source": "OpenAI",
    "section": "ai",
    "date": "2026-12-21T14:00:00+00:00",
    "ar": "تقديم OpenAI Voyager"
-  },
-  {
-   "title": "Introducing global rate limiting",
-   "url": "https://blog.cloudflare.com/global-rate-limiting/",
-   "source": "Cloudflare Blog",
-   "section": "internet",
-   "date": "2026-12-21T14:00:00+00:00"
   },
   {
    "title": "ESA BepiColombo suffers sunshield attachment issues",
@@ -2914,13 +2928,6 @@
    "date": "2026-12-16T14:01:07+00:00"
   },
   {
-   "title": "Bots have taken over the internet. The data confirms it",
-   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "source": "MIT Tech Review",
-   "section": "ai",
-   "date": "2026-12-16T14:00:00+00:00"
-  },
-  {
    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
    "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
    "source": "Cloudflare Blog",
@@ -2932,6 +2939,13 @@
    "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
    "source": "Cloudflare Blog",
    "section": "internet",
+   "date": "2026-12-16T14:00:00+00:00"
+  },
+  {
+   "title": "Bots have taken over the internet. The data confirms it",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source": "MIT Tech Review",
+   "section": "ai",
    "date": "2026-12-16T14:00:00+00:00"
   },
   {
@@ -3306,17 +3320,17 @@
    "date": "2026-12-10T14:02:57+00:00"
   },
   {
-   "title": "Honoring human rights defenders",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "source": "OpenAI",
-   "section": "ai",
-   "date": "2026-12-10T14:00:00+00:00"
-  },
-  {
    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
    "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
    "source": "Cloudflare Blog",
    "section": "internet",
+   "date": "2026-12-10T14:00:00+00:00"
+  },
+  {
+   "title": "Honoring human rights defenders",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "source": "OpenAI",
+   "section": "ai",
    "date": "2026-12-10T14:00:00+00:00"
   },
   {
