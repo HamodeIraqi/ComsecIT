@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:33:26+00:00",
+ "updated": "2026-12-25T20:38:03+00:00",
  "problems": [
   "GitHub",
   "ollama/ollama",
@@ -13,6 +13,97 @@
   "sources_total": 29
  },
  "news": [
+  {
+   "title": "AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5",
+   "url": "https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-25T18:35:51+00:00"
+  },
+  {
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-25T18:28:52+00:00"
+  },
+  {
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-25T17:19:21+00:00"
+  },
+  {
+   "title": "Android Auto workaround brings the YouTube app to more cars [Gallery]",
+   "url": "https://9to5google.com/2026/12/25/android-auto-youtube-app-workaround/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-25T16:30:00+00:00"
+  },
+  {
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-25T15:53:47+00:00"
+  },
+  {
+   "title": "Google shares wallpapers showing off the insides of every Pixel to date [Gallery]",
+   "url": "https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-25T15:40:00+00:00"
+  },
+  {
+   "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks",
+   "url": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-25T15:28:00+00:00"
+  },
+  {
+   "title": "Snapdragon X2 Adreno Driver 32.0.187.1 Fixes a Local AI Slowdown and Improves Seven Games",
+   "url": "https://www.ghacks.net/2026/12/25/snapdragon-x2-adreno-driver-local-ai-fix/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-25T15:26:30+00:00"
+  },
+  {
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-25T15:21:32+00:00"
+  },
+  {
+   "title": "Windows 11 Photos Gallery Was Written Mostly by AI Agents, Microsoft's Photos Team Says",
+   "url": "https://www.ghacks.net/2026/12/25/windows-11-photos-gallery-ai-agents-microsoft/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-25T14:41:16+00:00"
+  },
+  {
+   "title": "What’s new with the Carv digital ski coach and how it’s making me better",
+   "url": "https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-25T14:29:45+00:00"
+  },
+  {
+   "title": "Ruby 4.1 Released With Faster ZJIT, Lower RAM Use & PQC",
+   "url": "https://www.phoronix.com/news/Ruby-4.1-Released",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-25T14:00:00+00:00"
+  },
+  {
+   "title": "Meta Glasses Banned From Sale in the Netherlands as Amsterdam Court Rules They Break Privacy Law",
+   "url": "https://www.ghacks.net/2026/12/25/meta-glasses-banned-netherlands-amsterdam-court/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-25T13:37:21+00:00"
+  },
   {
    "title": "You install or try these apps on your new Android smartphone",
    "url": "https://9to5google.com/2026/12/25/android-apps-new-smartphone/",
@@ -1905,13 +1996,6 @@
    "date": "2026-12-22T18:21:15+00:00"
   },
   {
-   "title": "Grok Bot comes to iMessage with support for group chats",
-   "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-22T18:19:54+00:00"
-  },
-  {
    "title": "Second Semester Starts Soon. Why Are Teachers Still Waiting at the Copier?",
    "url": "https://industryanalysts.com/teachers-copier-scan-to-print-center-qdirect-scan-rsa/",
    "source": "Industry Analysts",
@@ -1947,46 +2031,11 @@
    "date": "2026-12-22T17:31:20+00:00"
   },
   {
-   "title": "Security Bite Podcast: A peak into today’s infostealers and DADBOD with Stuart Ashenbrenner (Part 1)",
-   "url": "https://9to5mac.com/2026/12/22/security-bite-podcast-a-peak-into-todays-infostealers-and-how-dadbod-catches-them-with-stuart-ashenbrenner-part-1/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-22T17:13:18+00:00"
-  },
-  {
    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
    "source": "Cloudflare Blog",
    "section": "internet",
    "date": "2026-12-22T17:10:18+00:00"
-  },
-  {
-   "title": "Leaked Motorola Moto AI Pin uses a physical cover to block the camera",
-   "url": "https://9to5google.com/2026/12/22/leaked-motorola-moto-ai-pin-uses-a-physical-cover-to-block-the-camera/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-22T16:58:32+00:00"
-  },
-  {
-   "title": "Deals: Fitbit Air, Google Pixel phone $499, Googlebook $400 off, S26 Ultra up to $490 off, more",
-   "url": "https://9to5google.com/2026/12/22/deals-fitbit-air-google-pixel-phone-googlebook-s26-ultra/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-22T16:46:47+00:00"
-  },
-  {
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "source": "TechCrunch Apps",
-   "section": "apps",
-   "date": "2026-12-22T16:41:50+00:00"
-  },
-  {
-   "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-   "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-   "source": "TechCrunch Apps",
-   "section": "apps",
-   "date": "2026-12-22T16:36:21+00:00"
   },
   {
    "title": "Give Yourself a Shot at the Sale",
@@ -2663,20 +2712,6 @@
    "date": "2026-12-18T18:38:26+00:00"
   },
   {
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-18T17:45:31+00:00"
-  },
-  {
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-18T17:44:35+00:00"
-  },
-  {
    "title": "Observing BGP during an RPKI outage",
    "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
    "source": "Cloudflare Blog",
@@ -2690,20 +2725,6 @@
    "section": "ai",
    "date": "2026-12-18T16:00:00+00:00",
    "ar": "حصاد Google في 2026: إنجازات بحثية لعصر الوكلاء"
-  },
-  {
-   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-   "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-18T15:00:00+00:00"
-  },
-  {
-   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-   "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-18T14:00:00+00:00"
   },
   {
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
