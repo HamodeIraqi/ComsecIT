@@ -1,18 +1,95 @@
 {
- "updated": "2026-12-25T20:38:03+00:00",
- "problems": [
-  "GitHub",
-  "ollama/ollama",
-  "vllm-project/vllm",
-  "run-llama/llama_index",
-  "qdrant/qdrant",
-  "ثغرات GitHub"
- ],
+ "updated": "2026-12-26T09:51:26+00:00",
+ "problems": [],
  "health": {
   "sources_ok": 29,
   "sources_total": 29
  },
  "news": [
+  {
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-26T08:47:44+00:00"
+  },
+  {
+   "title": "If you must vibe code, here are some projects we'd like to see",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/26/an-amiga-workbench-like-desktop-for-linux-would-be-great-fun-and-other-cool-llm-ideas/5308528",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-26T08:32:00+00:00"
+  },
+  {
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-26T06:46:11+00:00"
+  },
+  {
+   "title": "STH Weekly Newsletters You Want to Subscribe in Q4 2026",
+   "url": "https://www.servethehome.com/sth-weekly-newsletters-you-want-to-subscribe-in-q4-2026/",
+   "source": "ServeTheHome",
+   "section": "servers",
+   "date": "2026-12-26T04:17:51+00:00"
+  },
+  {
+   "title": "What the App Store reveals about how people spent Christmas Day",
+   "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-26T03:14:29+00:00"
+  },
+  {
+   "title": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Sound",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-26T01:38:36+00:00"
+  },
+  {
+   "title": "Trump Says He Will Sign a Bill Curbing China's Access to Advanced U.S. Computing Chips",
+   "url": "https://broadbandbreakfast.com/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-u-s-computing-chips/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-26T01:00:00+00:00"
+  },
+  {
+   "title": "OpenAI's Altman Warns AI Has Reached a Turning Point, Urges Stronger Federal Oversight",
+   "url": "https://broadbandbreakfast.com/openais-altman-warns-ai-has-reached-a-turning-point-urges-stronger-federal-oversight/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-26T00:03:28+00:00"
+  },
+  {
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source": "TechCrunch",
+   "section": "ai",
+   "date": "2026-12-25T23:25:29+00:00"
+  },
+  {
+   "title": "Walmart’s Apple Pay rollout is back on track for online shoppers",
+   "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-25T22:28:40+00:00"
+  },
+  {
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-25T22:10:54+00:00"
+  },
+  {
+   "title": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
+   "url": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-25T20:45:15+00:00"
+  },
   {
    "title": "AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5",
    "url": "https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5",
@@ -96,6 +173,13 @@
    "source": "Phoronix",
    "section": "servers",
    "date": "2026-12-25T14:00:00+00:00"
+  },
+  {
+   "title": "Happy Holidays 2026",
+   "url": "https://www.phoronix.com/news/Happy-Holidays-2026",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-25T13:45:01+00:00"
   },
   {
    "title": "Meta Glasses Banned From Sale in the Netherlands as Amsterdam Court Rules They Break Privacy Law",
@@ -194,13 +278,6 @@
    "source": "The Hacker News",
    "section": "security",
    "date": "2026-12-25T05:46:28+00:00"
-  },
-  {
-   "title": "Happy Holidays 2026",
-   "url": "https://www.phoronix.com/news/Happy-Holidays-2026",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-25T05:00:01+00:00"
   },
   {
    "title": "Distrobox 2.0 Released Following Rewrite In Go",
@@ -1947,25 +2024,11 @@
    "date": "2026-12-22T18:56:54+00:00"
   },
   {
-   "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
-   "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-22T18:44:17+00:00"
-  },
-  {
    "title": "Should Print Sales Reps Build Their Own Personal Brand?",
    "url": "https://www.piworld.com/should-print-sales-reps-build-their-own-personal-brand/",
    "source": "Printing Impressions",
    "section": "printing",
    "date": "2026-12-22T18:39:50+00:00"
-  },
-  {
-   "title": "iPhone Air 2 is coming, here’s everything we know so far",
-   "url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-22T18:29:00+00:00"
   },
   {
    "title": "How we built UDP flood protection for Cloudflare Realtime",
@@ -2691,27 +2754,6 @@
    "date": "2026-12-19T06:49:06+00:00"
   },
   {
-   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-18T21:36:22+00:00"
-  },
-  {
-   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-   "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-18T20:11:56+00:00"
-  },
-  {
-   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-   "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-18T18:38:26+00:00"
-  },
-  {
    "title": "Observing BGP during an RPKI outage",
    "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
    "source": "Cloudflare Blog",
@@ -3215,13 +3257,6 @@
    "date": "2026-12-14T12:00:00+00:00"
   },
   {
-   "title": "Azure outage hits MongoDB, Snowflake, and others as cloud redundancy falls short",
-   "url": "https://www.networkworld.com/article/4260337/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short.html",
-   "source": "Network World",
-   "section": "networking",
-   "date": "2026-12-14T11:23:10+00:00"
-  },
-  {
    "title": "Big, dumb networking",
    "url": "https://blog.apnic.net/2026/12/14/big-dumb-networking/",
    "source": "APNIC Blog",
@@ -3418,13 +3453,6 @@
    "date": "2026-12-10T00:00:00+00:00"
   },
   {
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "source": "Google",
-   "section": "ai",
-   "date": "2026-12-09T22:30:00+00:00"
-  },
-  {
    "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
    "url": "https://blog.cloudflare.com/new-security-audit-skill/",
    "source": "Cloudflare Blog",
@@ -3556,27 +3584,13 @@
    "source": "APNIC Blog",
    "section": "internet",
    "date": "2026-12-01T04:20:23+00:00"
-  },
-  {
-   "title": "Five things I learned in five years of attending APNIC conferences",
-   "url": "https://blog.apnic.net/2026/11/27/five-things-i-learned-in-five-years-of-attending-apnic-conferences/",
-   "source": "APNIC Blog",
-   "section": "internet",
-   "date": "2026-11-26T23:16:52+00:00"
-  },
-  {
-   "title": "DNS topics at IETF 127",
-   "url": "https://blog.apnic.net/2026/11/26/dns-topics-at-ietf-127/",
-   "source": "APNIC Blog",
-   "section": "internet",
-   "date": "2026-11-26T07:03:21+00:00"
   }
  ],
  "repos": [
   {
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 43316,
+   "stars": 43962,
    "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "language": "Python",
    "created": "2026-12-15T00:03:35Z",
@@ -3585,7 +3599,7 @@
   {
    "name": "wrong-nebula/sculta",
    "url": "https://github.com/wrong-nebula/sculta",
-   "stars": 37993,
+   "stars": 38907,
    "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "language": "Rust",
    "created": "2026-12-02T18:09:07Z"
@@ -3593,7 +3607,7 @@
   {
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
-   "stars": 9369,
+   "stars": 9483,
    "about": "Game-Anything: Play Games. Learn Anything",
    "language": "JavaScript",
    "created": "2026-12-06T05:12:35Z",
@@ -3602,7 +3616,7 @@
   {
    "name": "future-agi/omega",
    "url": "https://github.com/future-agi/omega",
-   "stars": 5294,
+   "stars": 6086,
    "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
    "language": "TypeScript",
    "created": "2026-12-10T07:24:56Z"
@@ -3610,7 +3624,7 @@
   {
    "name": "codeWithNitish01/OpenUltron",
    "url": "https://github.com/codeWithNitish01/OpenUltron",
-   "stars": 4127,
+   "stars": 4573,
    "about": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Sta",
    "language": "Python",
    "created": "2026-11-28T06:10:41Z",
@@ -3619,15 +3633,15 @@
   {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "stars": 3996,
-   "about": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+   "stars": 4194,
+   "about": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
    "language": "Python",
    "created": "2026-12-18T20:56:48Z"
   },
   {
    "name": "stencil-hq/tern",
    "url": "https://github.com/stencil-hq/tern",
-   "stars": 3253,
+   "stars": 3325,
    "about": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
    "language": "Rust",
    "created": "2026-12-08T23:15:03Z"
@@ -3635,8 +3649,8 @@
   {
    "name": "NVlabs/nanolize",
    "url": "https://github.com/NVlabs/nanolize",
-   "stars": 2857,
-   "about": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+   "stars": 3212,
+   "about": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
    "language": "Python",
    "created": "2026-12-04T16:03:58Z",
    "ar": "ابدأ صغيراً وابقَ صغيراً: أداة خفيفة الوزن من مختبرات NVIDIA"
@@ -3644,7 +3658,7 @@
   {
    "name": "erkamyaman/sleepytoken",
    "url": "https://github.com/erkamyaman/sleepytoken",
-   "stars": 2725,
+   "stars": 2781,
    "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
    "language": "Rust",
    "created": "2026-12-08T11:07:44Z",
@@ -3653,7 +3667,7 @@
   {
    "name": "nexu-io/opentv",
    "url": "https://github.com/nexu-io/opentv",
-   "stars": 2515,
+   "stars": 2597,
    "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
    "language": "TypeScript",
    "created": "2026-12-14T16:35:31Z"
@@ -3661,7 +3675,7 @@
   {
    "name": "gogoymh/ontology-anything",
    "url": "https://github.com/gogoymh/ontology-anything",
-   "stars": 1889,
+   "stars": 1904,
    "about": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
    "language": "Rust",
    "created": "2026-12-06T03:33:08Z",
@@ -3670,7 +3684,7 @@
   {
    "name": "warpdotdev/open-factory-spec",
    "url": "https://github.com/warpdotdev/open-factory-spec",
-   "stars": 1862,
+   "stars": 1876,
    "about": "Open Factory Spec is an open, declarative specification for building software factories.",
    "language": "",
    "created": "2026-12-09T22:12:08Z"
