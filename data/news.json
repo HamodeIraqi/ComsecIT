@@ -1,11 +1,179 @@
 {
- "updated": "2026-12-27T19:51:53+00:00",
+ "updated": "2026-12-28T11:20:13+00:00",
  "problems": [],
  "health": {
   "sources_ok": 29,
   "sources_total": 29
  },
  "news": [
+  {
+   "title": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
+   "url": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-28T11:09:00+00:00"
+  },
+  {
+   "title": "F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5",
+   "url": "https://www.phoronix.com/news/Linux-7.5-F2FS",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-28T10:56:30+00:00"
+  },
+  {
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "source": "SecurityWeek",
+   "section": "security",
+   "date": "2026-12-28T09:57:23+00:00"
+  },
+  {
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "source": "SecurityWeek",
+   "section": "security",
+   "date": "2026-12-28T09:04:53+00:00"
+  },
+  {
+   "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+   "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-28T08:24:00+00:00"
+  },
+  {
+   "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+   "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/",
+   "source": "DataCenterDynamics",
+   "section": "servers",
+   "date": "2026-12-28T08:01:07+00:00"
+  },
+  {
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "source": "SecurityWeek",
+   "section": "security",
+   "date": "2026-12-28T07:50:08+00:00"
+  },
+  {
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "source": "SecurityWeek",
+   "section": "security",
+   "date": "2026-12-28T07:27:09+00:00"
+  },
+  {
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-28T05:46:55+00:00"
+  },
+  {
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "source": "SecurityWeek",
+   "section": "security",
+   "date": "2026-12-28T05:41:08+00:00"
+  },
+  {
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-28T04:34:56+00:00"
+  },
+  {
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-28T04:16:20+00:00"
+  },
+  {
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-28T03:49:24+00:00"
+  },
+  {
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-28T03:04:29+00:00"
+  },
+  {
+   "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
+   "url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T02:39:52+00:00"
+  },
+  {
+   "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
+   "url": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T02:25:44+00:00"
+  },
+  {
+   "title": "Dynatron J25 4U AMD SP7 Cooler Quick Look",
+   "url": "https://www.servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look/",
+   "source": "ServeTheHome",
+   "section": "servers",
+   "date": "2026-12-27T22:55:06+00:00"
+  },
+  {
+   "title": "Three of the best: RPKI",
+   "url": "https://blog.apnic.net/2026/12/28/three-of-the-best-rpki-7/",
+   "source": "APNIC Blog",
+   "section": "internet",
+   "date": "2026-12-27T22:45:00+00:00"
+  },
+  {
+   "title": "Trump Says He Won’t Sign Chips Export Control Bill but It Can Become Law Without Him",
+   "url": "https://broadbandbreakfast.com/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-27T22:34:26+00:00"
+  },
+  {
+   "title": "These are the first things I do when setting up a new Mac",
+   "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-27T22:31:57+00:00"
+  },
+  {
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source": "TechCrunch",
+   "section": "ai",
+   "date": "2026-12-27T22:15:00+00:00"
+  },
+  {
+   "title": "Tired of doomscrolling? Try these apps instead",
+   "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+   "source": "TechCrunch Apps",
+   "section": "apps",
+   "date": "2026-12-27T22:00:00+00:00"
+  },
+  {
+   "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
+   "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-27T21:11:54+00:00"
+  },
+  {
+   "title": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
+   "url": "https://www.phoronix.com/review/intel-jay-linux",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-27T20:09:00+00:00"
+  },
   {
    "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
@@ -1509,13 +1677,6 @@
    "date": "2026-12-23T17:05:00+00:00"
   },
   {
-   "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
-   "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-23T17:00:00+00:00"
-  },
-  {
    "title": "See the data behind our investigation of deaths at the border",
    "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
    "source": "MIT Tech Review",
@@ -1527,6 +1688,13 @@
    "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
    "source": "MIT Tech Review",
    "section": "ai",
+   "date": "2026-12-23T17:00:00+00:00"
+  },
+  {
+   "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
+   "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
+   "source": "9to5Google",
+   "section": "apps",
    "date": "2026-12-23T17:00:00+00:00"
   },
   {
@@ -1734,13 +1902,6 @@
    "date": "2026-12-23T13:49:52+00:00"
   },
   {
-   "title": "The last-minute gift guide for a tech nerd who already has everything",
-   "url": "https://9to5google.com/2026/12/23/some-gifts-that-might-be-perfect-for-the-tech-nerd-who-already-has-everything/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-23T13:41:30+00:00"
-  },
-  {
    "title": "AI Assistant Helps Uncover New GCC Compiler Optimizations For Old AMD Bulldozer CPUs",
    "url": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
    "source": "Phoronix",
@@ -1797,13 +1958,6 @@
    "date": "2026-12-23T13:18:46+00:00"
   },
   {
-   "title": "Are you wasting money on subscriptions? Make these three checks",
-   "url": "https://9to5mac.com/2026/12/23/are-you-wasting-money-on-subscriptions-make-these-three-checks/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T13:16:40+00:00"
-  },
-  {
    "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
    "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
    "source": "DataCenterDynamics",
@@ -1846,34 +2000,6 @@
    "date": "2026-12-23T12:56:04+00:00"
   },
   {
-   "title": "Linux 7.5 IOMMU Fixes A Big NVMe Throughput Regression Since Linux 7.3",
-   "url": "https://www.phoronix.com/news/Linux-7.5-IOMMU",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-23T12:42:22+00:00"
-  },
-  {
-   "title": "FTC sues Roblox for ‘devastating consequences’ of failing to protect children",
-   "url": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T12:23:16+00:00"
-  },
-  {
-   "title": "Sovereign Green plots potential 1.2GW data center in Western Australia",
-   "url": "https://www.datacenterdynamics.com/en/news/sovereign-green-plots-potential-12gw-data-center-in-western-australia/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-23T12:22:49+00:00"
-  },
-  {
-   "title": "eBay plans 24.9MW data center in Carson City, Nevada",
-   "url": "https://www.datacenterdynamics.com/en/news/ebay-plans-249mw-data-center-in-carson-city-nevada/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-23T12:17:29+00:00"
-  },
-  {
    "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
    "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
    "source": "The Hacker News",
@@ -1881,25 +2007,11 @@
    "date": "2026-12-23T12:16:48+00:00"
   },
   {
-   "title": "Japan targets 30GW of power infrastructure by 2035 as data center demand surges",
-   "url": "https://www.datacenterdynamics.com/en/news/japan-targets-30gw-of-power-infrastructure-by-2035-as-data-center-demand-surges/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-23T12:14:55+00:00"
-  },
-  {
    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
    "source": "The Hacker News",
    "section": "security",
    "date": "2026-12-23T12:09:21+00:00"
-  },
-  {
-   "title": "Nvidia mulls development of data center in Albania, country’s prime minister says",
-   "url": "https://www.datacenterdynamics.com/en/news/nvidia-mulls-development-of-data-center-in-albania-countrys-prime-minister-says/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-23T12:07:43+00:00"
   },
   {
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -1971,20 +2083,6 @@
    "source": "SecurityWeek",
    "section": "security",
    "date": "2026-12-23T09:22:29+00:00"
-  },
-  {
-   "title": "Photoshop 28.1 and Lightroom Let Users Turn Off Generative AI Features With One Setting",
-   "url": "https://www.ghacks.net/2026/12/23/photoshop-lightroom-turn-off-generative-ai/",
-   "source": "gHacks Tech",
-   "section": "apps",
-   "date": "2026-12-23T09:20:14+00:00"
-  },
-  {
-   "title": "Microsoft Edge Passwords and History Can Sync to Copilot From January After an Opt-In Prompt",
-   "url": "https://www.ghacks.net/2026/12/23/microsoft-edge-passwords-sync-copilot-january/",
-   "source": "gHacks Tech",
-   "section": "apps",
-   "date": "2026-12-23T09:15:44+00:00"
   },
   {
    "title": "Voya Financial Discloses Data Breach Impacting Thousands",
@@ -2597,13 +2695,6 @@
    "date": "2026-12-21T18:05:35+00:00"
   },
   {
-   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-21T17:56:57+00:00"
-  },
-  {
    "title": "Proton takes on Google Translate with a privacy-focused translation service",
    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
    "source": "TechCrunch",
@@ -2655,20 +2746,6 @@
    "date": "2026-12-21T15:39:00+00:00"
   },
   {
-   "title": "How SelectQuote Turned Compliance Into Better Access Control",
-   "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-21T15:27:39+00:00"
-  },
-  {
-   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-21T15:10:41+00:00"
-  },
-  {
    "title": "Conflicting network data threatens NetSecOps success",
    "url": "https://www.networkworld.com/article/4261983/conflicting-network-data-threatens-netsecops-success.html",
    "source": "Network World",
@@ -2681,13 +2758,6 @@
    "source": "The Register Networks",
    "section": "networking",
    "date": "2026-12-21T14:28:00+00:00"
-  },
-  {
-   "title": "America's Cybersecurity Wake-Up Call",
-   "url": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-21T14:00:24+00:00"
   },
   {
    "title": "Introducing OpenAI Voyager",
@@ -2719,13 +2789,6 @@
    "date": "2026-12-21T12:32:00+00:00"
   },
   {
-   "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-21T12:29:54+00:00"
-  },
-  {
    "title": "Security testing tripped Azure during mid-December Microsoft outages",
    "url": "https://www.networkworld.com/article/4263820/security-testing-tripped-azure-during-mid-december-microsoft-outages-2.html",
    "source": "Network World",
@@ -2733,46 +2796,11 @@
    "date": "2026-12-21T12:26:51+00:00"
   },
   {
-   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-21T12:21:36+00:00"
-  },
-  {
    "title": "It's not the end of the world as we know it, and we don't feel fine",
    "url": "https://www.theregister.com/ai-and-ml/2026/12/21/its-not-the-end-of-the-world-as-we-know-it-and-we-dont-feel-fine/5317810",
    "source": "The Register Networks",
    "section": "networking",
    "date": "2026-12-21T11:31:00+00:00"
-  },
-  {
-   "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-   "url": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-21T11:30:35+00:00"
-  },
-  {
-   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-21T11:30:25+00:00"
-  },
-  {
-   "title": "Your Post-Quantum Migration Needs Five Deadlines",
-   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-21T11:30:00+00:00"
-  },
-  {
-   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-   "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-21T11:14:11+00:00"
   },
   {
    "title": "Santa has a database... But how does it work?",
@@ -3215,13 +3243,6 @@
    "date": "2026-12-15T15:13:08+00:00"
   },
   {
-   "title": "Semiconductor and tech infrastructure jobs boost US tech employment in November",
-   "url": "https://www.networkworld.com/article/4261058/semiconductor-and-tech-infrastructure-jobs-boost-us-tech-employment-in-november-2.html",
-   "source": "Network World",
-   "section": "networking",
-   "date": "2026-12-15T15:03:33+00:00"
-  },
-  {
    "title": "How scientists really use AI, according to new data",
    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
    "source": "Google",
@@ -3481,13 +3502,6 @@
    "date": "2026-12-10T09:18:08+00:00"
   },
   {
-   "title": "Reconstructing molecular structures with AI",
-   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "source": "OpenAI",
-   "section": "ai",
-   "date": "2026-12-10T08:00:00+00:00"
-  },
-  {
    "title": "[Podcast] Rolling the root key: What happened",
    "url": "https://blog.apnic.net/2026/12/10/podcast-rolling-the-root-key-what-happened/",
    "source": "APNIC Blog",
@@ -3598,27 +3612,13 @@
    "source": "RIPE Labs",
    "section": "internet",
    "date": "2026-12-02T12:36:55+00:00"
-  },
-  {
-   "title": "A Meshtastic–MeshCore Bridge at RIPE 93: What I Built, What It Measured, and What It Didn’t",
-   "url": "https://labs.ripe.net/author/fernandodpr/a-meshtasticmeshcore-bridge-at-ripe-93-what-i-built-what-it-measured-and-what-it-didnt/",
-   "source": "RIPE Labs",
-   "section": "internet",
-   "date": "2026-12-02T10:54:41+00:00"
-  },
-  {
-   "title": "Changing responsibility for IoT and device security",
-   "url": "https://blog.apnic.net/2026/12/02/changing-responsibility-for-iot-and-device-security/",
-   "source": "APNIC Blog",
-   "section": "internet",
-   "date": "2026-12-02T05:44:38+00:00"
   }
  ],
  "repos": [
   {
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 45282,
+   "stars": 45857,
    "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "language": "Python",
    "created": "2026-12-15T00:03:35Z",
@@ -3627,7 +3627,7 @@
   {
    "name": "wrong-nebula/sculta",
    "url": "https://github.com/wrong-nebula/sculta",
-   "stars": 40265,
+   "stars": 40868,
    "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "language": "Rust",
    "created": "2026-12-02T18:09:07Z"
@@ -3635,7 +3635,7 @@
   {
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
-   "stars": 9695,
+   "stars": 9826,
    "about": "Game-Anything: Play Games. Learn Anything",
    "language": "JavaScript",
    "created": "2026-12-06T05:12:35Z",
@@ -3644,24 +3644,15 @@
   {
    "name": "future-agi/omega",
    "url": "https://github.com/future-agi/omega",
-   "stars": 6754,
+   "stars": 6968,
    "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
    "language": "TypeScript",
    "created": "2026-12-10T07:24:56Z"
   },
   {
-   "name": "codeWithNitish01/OpenUltron",
-   "url": "https://github.com/codeWithNitish01/OpenUltron",
-   "stars": 5354,
-   "about": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Sta",
-   "language": "Python",
-   "created": "2026-11-28T06:10:41Z",
-   "ar": "مساعد صوتي مجاني على Windows وAndroid"
-  },
-  {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "stars": 4376,
+   "stars": 4492,
    "about": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
    "language": "Python",
    "created": "2026-12-18T20:56:48Z"
@@ -3669,7 +3660,7 @@
   {
    "name": "NVlabs/nanolize",
    "url": "https://github.com/NVlabs/nanolize",
-   "stars": 4026,
+   "stars": 4249,
    "about": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
    "language": "Python",
    "created": "2026-12-04T16:03:58Z",
@@ -3678,7 +3669,7 @@
   {
    "name": "stencil-hq/tern",
    "url": "https://github.com/stencil-hq/tern",
-   "stars": 3406,
+   "stars": 3442,
    "about": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
    "language": "Rust",
    "created": "2026-12-08T23:15:03Z"
@@ -3686,7 +3677,7 @@
   {
    "name": "erkamyaman/sleepytoken",
    "url": "https://github.com/erkamyaman/sleepytoken",
-   "stars": 2863,
+   "stars": 2896,
    "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
    "language": "Rust",
    "created": "2026-12-08T11:07:44Z",
@@ -3695,7 +3686,7 @@
   {
    "name": "nexu-io/opentv",
    "url": "https://github.com/nexu-io/opentv",
-   "stars": 2695,
+   "stars": 2750,
    "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
    "language": "TypeScript",
    "created": "2026-12-14T16:35:31Z"
@@ -3703,7 +3694,7 @@
   {
    "name": "superdesk-one/superdesk",
    "url": "https://github.com/superdesk-one/superdesk",
-   "stars": 1950,
+   "stars": 2051,
    "about": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
    "language": "",
    "created": "2026-12-20T10:29:22Z"
@@ -3711,11 +3702,19 @@
   {
    "name": "gogoymh/ontology-anything",
    "url": "https://github.com/gogoymh/ontology-anything",
-   "stars": 1933,
+   "stars": 1947,
    "about": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
    "language": "Rust",
    "created": "2026-12-06T03:33:08Z",
    "ar": "يحوّل النصوص وملفات PDF والصور والصوت إلى بنية معرفية منظمة"
+  },
+  {
+   "name": "warpdotdev/open-factory-spec",
+   "url": "https://github.com/warpdotdev/open-factory-spec",
+   "stars": 1919,
+   "about": "Open Factory Spec is an open, declarative specification for building software factories.",
+   "language": "",
+   "created": "2026-12-09T22:12:08Z"
   }
  ],
  "releases": [
