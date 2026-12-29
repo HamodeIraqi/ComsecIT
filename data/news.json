@@ -1,11 +1,497 @@
 {
- "updated": "2026-12-28T11:20:13+00:00",
- "problems": [],
+ "updated": "2026-12-29T00:14:09+00:00",
+ "problems": [
+  "Packet Pushers",
+  "Industry Analysts"
+ ],
  "health": {
-  "sources_ok": 29,
+  "sources_ok": 27,
   "sources_total": 29
  },
  "news": [
+  {
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-28T22:51:08+00:00"
+  },
+  {
+   "title": "Three of the best: Post-quantum cryptography",
+   "url": "https://blog.apnic.net/2026/12/29/three-of-the-best-post-quantum-cryptography/",
+   "source": "APNIC Blog",
+   "section": "internet",
+   "date": "2026-12-28T22:45:00+00:00"
+  },
+  {
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "source": "TechCrunch",
+   "section": "ai",
+   "date": "2026-12-28T22:30:28+00:00"
+  },
+  {
+   "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+   "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T22:15:19+00:00"
+  },
+  {
+   "title": "Anthropic under fire for hoovering up metadata on Claude users",
+   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-28T22:03:09+00:00"
+  },
+  {
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-28T21:37:41+00:00"
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "source": "TechCrunch",
+   "section": "ai",
+   "date": "2026-12-28T21:27:00+00:00"
+  },
+  {
+   "title": "My MX Master 4 is even better now with this TextSniper shortcut",
+   "url": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T20:50:38+00:00"
+  },
+  {
+   "title": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+   "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-28T20:40:38+00:00"
+  },
+  {
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "source": "TechCrunch",
+   "section": "ai",
+   "date": "2026-12-28T20:33:01+00:00"
+  },
+  {
+   "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Staging",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-28T20:15:06+00:00"
+  },
+  {
+   "title": "With 3 States Yet to Report, Nearly 555,000 Locations Eligible for BEAD Cleanup Round",
+   "url": "https://broadbandbreakfast.com/with-3-states-yet-to-report-nearly-555-000-locations-eligible-for-bead-cleanup-round/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-28T20:13:59+00:00"
+  },
+  {
+   "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
+   "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-28T20:11:42+00:00"
+  },
+  {
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-28T19:59:35+00:00"
+  },
+  {
+   "title": "Lesson 19: Netscape and the Rise of Silicon Valley",
+   "url": "https://broadbandbreakfast.com/lesson-19-netscape-and-the-rise-of-silicon-valley-post/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-28T19:31:10+00:00"
+  },
+  {
+   "title": "Apple wins document order against OpenAI, but must narrow its searches",
+   "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T19:29:00+00:00"
+  },
+  {
+   "title": "MagSafe Monday: The HiWe wallet is my new everyday carry thanks to room for cash, 9 cards, and Find My",
+   "url": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T19:13:00+00:00"
+  },
+  {
+   "title": "How Hinge is courting an AI-wary Gen Z",
+   "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+   "source": "TechCrunch Apps",
+   "section": "apps",
+   "date": "2026-12-28T19:08:14+00:00"
+  },
+  {
+   "title": "Using my Mac to research family history",
+   "url": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T18:55:51+00:00"
+  },
+  {
+   "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+   "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T18:52:22+00:00"
+  },
+  {
+   "title": "Galaxy Z Fold 9 seems likely to revive S Pen support, Samsung app hints",
+   "url": "https://9to5google.com/2026/12/28/galaxy-z-fold-9-seems-likely-to-revive-s-pen-support-samsung-app-hints/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-28T18:30:00+00:00"
+  },
+  {
+   "title": "WhatsApp is bringing post-quantum protection to iPhone users",
+   "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T18:29:12+00:00"
+  },
+  {
+   "title": "Samsung’s leaked Galaxy Studio headphones look a lot like Sony’s bestseller",
+   "url": "https://9to5google.com/2026/12/28/samsung-galaxy-studio-headphones-leaked-images/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-28T18:24:02+00:00"
+  },
+  {
+   "title": "Motorola pokes fun at ‘big’ iPhone Duo while teasing its tiny Razr Flex foldable",
+   "url": "https://9to5google.com/2026/12/28/motorola-razr-flex-iphone-duo-size-teaser/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-28T18:05:00+00:00"
+  },
+  {
+   "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
+   "url": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T18:02:00+00:00"
+  },
+  {
+   "title": "What to Know About How New U.S. Chip Export Curbs Would Impact China and the World",
+   "url": "https://broadbandbreakfast.com/what-to-know-about-how-new-u-s-chip-export-curbs-would-impact-china-and-the-world/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-28T17:59:00+00:00"
+  },
+  {
+   "title": "Samsung takes notes from Google Pixel with AI photo history in One UI 9.5",
+   "url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-28T17:45:00+00:00"
+  },
+  {
+   "title": "Got a new Mac? Here are five apps I can’t live without",
+   "url": "https://9to5mac.com/2026/12/28/here-are-five-mac-apps-i-cant-live-without/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T17:30:10+00:00"
+  },
+  {
+   "title": "Galaxy Buds Active leak with a more traditional over-ear design",
+   "url": "https://9to5google.com/2026/12/28/galaxy-buds-active-leaks-over-ear-design/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-28T17:25:53+00:00"
+  },
+  {
+   "title": "Ayaneo is resurrecting the Xperia Play with dual touchpads, triggers, and a sliding mechanism",
+   "url": "https://9to5google.com/2026/12/28/ayaneo-is-resurrecting-the-xperia-play-with-dual-touchpads-triggers-and-a-sliding-mechanism/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-28T17:25:42+00:00"
+  },
+  {
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-28T17:00:39+00:00"
+  },
+  {
+   "title": "HomeView is still hard to find, but you might not have to wait until February",
+   "url": "https://9to5mac.com/2026/12/28/apple-homeview-availability-after-christmas/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T16:55:14+00:00"
+  },
+  {
+   "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+   "url": "https://www.phoronix.com/review/apple-m6-macos-linux",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-28T16:51:43+00:00"
+  },
+  {
+   "title": "CoBank Still Pursuing Case Against Cable One’s MBI Purchase",
+   "url": "https://broadbandbreakfast.com/cobank-still-pursuing-case-against-cable-ones-mbi-purchase/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-28T16:45:06+00:00"
+  },
+  {
+   "title": "Honor’s upcoming wide foldable reportedly has a 50% larger battery than the iPhone Duo",
+   "url": "https://9to5google.com/2026/12/28/honors-upcoming-wide-foldable-reportedly-has-a-50-larger-battery-than-the-iphone-duo/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-28T16:41:17+00:00"
+  },
+  {
+   "title": "Judge orders closer look at 50 disputed Apple documents in Epic Games case",
+   "url": "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T16:39:26+00:00"
+  },
+  {
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-28T16:27:40+00:00"
+  },
+  {
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-28T16:09:24+00:00"
+  },
+  {
+   "title": "Singapore Charges Megaspeed Over Alleged Illegal Transfers of Nvidia AI Chips",
+   "url": "https://broadbandbreakfast.com/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-28T16:06:04+00:00"
+  },
+  {
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-28T16:04:50+00:00"
+  },
+  {
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "source": "Google",
+   "section": "ai",
+   "date": "2026-12-28T16:00:00+00:00"
+  },
+  {
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-28T15:47:05+00:00"
+  },
+  {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-28T15:45:22+00:00"
+  },
+  {
+   "title": "Nothing Phone (4c) goes official with just 4GB of RAM, headphone jack for $250",
+   "url": "https://9to5google.com/2026/12/28/nothing-phone-4c-specs-price/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-28T15:40:00+00:00"
+  },
+  {
+   "title": "macOS 27 Runs on a Raspberry Pi 5 Without a Virtual Machine in Two Hobby Projects",
+   "url": "https://www.ghacks.net/2026/12/28/macos-27-raspberry-pi-5-malum-pectin/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-28T15:39:16+00:00"
+  },
+  {
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-28T15:23:54+00:00"
+  },
+  {
+   "title": "My favorite tips and tricks for new AirPods users",
+   "url": "https://9to5mac.com/2026/12/28/tips-and-tricks-airpods-pro-3-airpods-5/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T15:08:03+00:00"
+  },
+  {
+   "title": "Gmail will keep ‘send as’ feature as Gmailify shutdown approaches",
+   "url": "https://9to5google.com/2026/12/28/gmail-will-keep-send-as-feature-as-gmailify-shutdown-approaches/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-28T14:55:00+00:00"
+  },
+  {
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-28T14:39:18+00:00"
+  },
+  {
+   "title": "A Tour of Hacktivism in the United States",
+   "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+   "source": "Dark Reading",
+   "section": "security",
+   "date": "2026-12-28T14:30:00+00:00"
+  },
+  {
+   "title": "OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports",
+   "url": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-28T14:01:48+00:00"
+  },
+  {
+   "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+   "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-28T14:01:00+00:00"
+  },
+  {
+   "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+   "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+   "source": "Dark Reading",
+   "section": "security",
+   "date": "2026-12-28T14:00:00+00:00"
+  },
+  {
+   "title": "Wyze ‘Muscle Scale’ helps GLP-1 users track muscle vs fat loss for $120",
+   "url": "https://9to5google.com/2026/12/28/wyze-muscle-scale-glp-1-users/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-28T14:00:00+00:00"
+  },
+  {
+   "title": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
+   "url": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-28T13:58:41+00:00"
+  },
+  {
+   "title": "Is Cable One Done? NYSE Halts Trading as the ISP Faces Delisting from the Big Board",
+   "url": "https://broadbandbreakfast.com/is-cable-one-done-nyse-halts-trading-as-the-isp-faces-delisting-from-the-big-board/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-28T13:57:47+00:00"
+  },
+  {
+   "title": "Gemini Cryptanalysis Safeguards Block Using Google's AI to Break Widely Used Encryption",
+   "url": "https://www.ghacks.net/2026/12/28/gemini-cryptanalysis-safeguards-carbon-neon-encryption/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-28T13:46:57+00:00"
+  },
+  {
+   "title": "Vim Flaw Lets a Crafted Text File Run Commands the Moment It Opens in Terminal Vim",
+   "url": "https://www.ghacks.net/2026/12/28/vim-flaw-modeline-text-file-commands/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-28T13:39:16+00:00"
+  },
+  {
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-28T13:28:56+00:00"
+  },
+  {
+   "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
+   "url": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-28T13:24:40+00:00"
+  },
+  {
+   "title": "Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code",
+   "url": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-28T13:05:59+00:00"
+  },
+  {
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-28T12:23:41+00:00"
+  },
+  {
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "source": "SecurityWeek",
+   "section": "security",
+   "date": "2026-12-28T12:15:22+00:00"
+  },
+  {
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "section": "security",
+   "date": "2026-12-28T12:00:00+00:00"
+  },
+  {
+   "title": "How a Texas Oil Field Invention Challenged AT&T’s Control of the Telephone Network",
+   "url": "https://broadbandbreakfast.com/how-a-texas-oil-field-invention-challenged-at-ts-control-of-the-telephone-network/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-28T12:00:00+00:00"
+  },
+  {
+   "title": "PlayStation Privacy Policy Lets Sony Train AI on Player Data, and There Is No Opt-Out Setting",
+   "url": "https://www.ghacks.net/2026/12/28/playstation-privacy-policy-sony-ai-training/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-28T11:44:14+00:00"
+  },
+  {
+   "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
+   "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-28T11:42:00+00:00"
+  },
+  {
+   "title": "Gas turbines as prime power: what changes when the on-site plant is the utility",
+   "url": "https://www.datacenterdynamics.com/en/opinions/gas-turbines-as-prime-power-what-changes-when-the-on-site-plant-is-the-utility/",
+   "source": "DataCenterDynamics",
+   "section": "servers",
+   "date": "2026-12-28T11:40:31+00:00"
+  },
+  {
+   "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+   "url": "https://www.phoronix.com/news/AV2-Vulkan",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-28T11:22:35+00:00"
+  },
   {
    "title": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
    "url": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
@@ -1096,32 +1582,11 @@
    "date": "2026-12-24T13:23:36+00:00"
   },
   {
-   "title": "Smart glasses backlash continues, with ban ahead of Apple Glasses launch",
-   "url": "https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-24T13:22:14+00:00"
-  },
-  {
    "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
    "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
    "source": "The Register Networks",
    "section": "networking",
    "date": "2026-12-24T13:18:16+00:00"
-  },
-  {
-   "title": "GPUScope Lets a Web Page Identify the Site or YouTube Video Open in Another Browser Tab",
-   "url": "https://www.ghacks.net/2026/12/24/gpuscope-gpu-side-channel-browser-tabs/",
-   "source": "gHacks Tech",
-   "section": "apps",
-   "date": "2026-12-24T13:16:21+00:00"
-  },
-  {
-   "title": "Hollow Knight: Silksong Gets Steelslayer, a Second Free Expansion, in 2027 After Sea of Sorrow",
-   "url": "https://www.ghacks.net/2026/12/24/silksong-steelslayer-second-free-expansion/",
-   "source": "gHacks Tech",
-   "section": "apps",
-   "date": "2026-12-24T13:08:01+00:00"
   },
   {
    "title": "Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel",
@@ -1146,13 +1611,6 @@
    "date": "2026-12-24T12:56:14+00:00"
   },
   {
-   "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
-   "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-24T12:53:40+00:00"
-  },
-  {
    "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
    "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
    "source": "The Register Networks",
@@ -1165,13 +1623,6 @@
    "source": "SecurityWeek",
    "section": "security",
    "date": "2026-12-24T12:34:14+00:00"
-  },
-  {
-   "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
-   "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-24T12:32:38+00:00"
   },
   {
    "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
@@ -1400,13 +1851,6 @@
    "date": "2026-12-23T22:45:00+00:00"
   },
   {
-   "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
-   "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T22:26:32+00:00"
-  },
-  {
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
    "source": "TechCrunch",
@@ -1429,20 +1873,6 @@
    "date": "2026-12-23T22:02:48+00:00"
   },
   {
-   "title": "Here’s every Emmy, Grammy, Oscar, and Tony Apple TV won in 2026",
-   "url": "https://9to5mac.com/2026/12/23/heres-every-emmy-grammy-oscar-and-tony-apple-tv-won-in-2026/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T21:18:04+00:00"
-  },
-  {
-   "title": "Apple details age assurance requirements for California, Alabama rollout paused",
-   "url": "https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T21:11:01+00:00"
-  },
-  {
    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
    "source": "BleepingComputer",
@@ -1455,13 +1885,6 @@
    "source": "Industry Analysts",
    "section": "printing",
    "date": "2026-12-23T20:38:21+00:00"
-  },
-  {
-   "title": "Apple says Epic’s document review fails to prove it withheld key records",
-   "url": "https://9to5mac.com/2026/12/23/apple-says-epics-document-review-fails-to-prove-it-withheld-key-records/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T20:19:41+00:00"
   },
   {
    "title": "Australian agencies pause online services over holidays to thwart hackers",
@@ -1500,20 +1923,6 @@
    "ar": "جامعتا Carnegie Mellon وDuke تواجهان هجمات بمساعدة الذكاء الاصطناعي"
   },
   {
-   "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
-   "url": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T19:45:07+00:00"
-  },
-  {
-   "title": "Motorola’s recently released MA2 wireless Android Auto adapter is already discounted",
-   "url": "https://9to5google.com/2026/12/23/motorola-ma2-wireless-android-auto-discount/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-23T19:40:09+00:00"
-  },
-  {
    "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
    "source": "The Hacker News",
@@ -1521,32 +1930,11 @@
    "date": "2026-12-23T19:36:16+00:00"
   },
   {
-   "title": "Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more",
-   "url": "https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-23T19:15:00+00:00"
-  },
-  {
    "title": "Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful",
    "url": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
    "source": "Phoronix",
    "section": "servers",
    "date": "2026-12-23T19:12:07+00:00"
-  },
-  {
-   "title": "Why macOS 27.3 has a scary new warning for Logitech mouse and keyboard users",
-   "url": "https://9to5mac.com/2026/12/23/why-macos-27-3-has-a-scary-new-warning-for-logitech-mouse-and-keyboard-users/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T19:05:42+00:00"
-  },
-  {
-   "title": "iOS 27 gave AirPods Pro a convenient new setting, here’s how to use it",
-   "url": "https://9to5mac.com/2026/12/23/ios-27-gave-airpods-pro-convenient-new-setting-heres-how-to-use-it/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T18:58:42+00:00"
   },
   {
    "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -1621,20 +2009,6 @@
    "date": "2026-12-23T18:12:10+00:00"
   },
   {
-   "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
-   "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T18:09:26+00:00"
-  },
-  {
-   "title": "Apple Home has two new products launching next year, here’s what’s coming",
-   "url": "https://9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T18:02:27+00:00"
-  },
-  {
    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
    "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
    "source": "BleepingComputer",
@@ -1656,25 +2030,11 @@
    "date": "2026-12-23T17:20:09+00:00"
   },
   {
-   "title": "Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape",
-   "url": "https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-23T17:15:00+00:00"
-  },
-  {
    "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
    "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
    "source": "Dark Reading",
    "section": "security",
    "date": "2026-12-23T17:05:31+00:00"
-  },
-  {
-   "title": "Chromebooks are being cleared out at up to 50% off",
-   "url": "https://9to5google.com/2026/12/23/chromebook-best-buy-clear-out-sale/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-23T17:05:00+00:00"
   },
   {
    "title": "See the data behind our investigation of deaths at the border",
@@ -1691,25 +2051,11 @@
    "date": "2026-12-23T17:00:00+00:00"
   },
   {
-   "title": "Pixel 11 Pro extended look: Patience somewhat pays off if you want a samey Pixel [Video]",
-   "url": "https://9to5google.com/2026/12/23/pixel-11-pro-extended-look/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-23T17:00:00+00:00"
-  },
-  {
    "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
    "source": "The Hacker News",
    "section": "security",
    "date": "2026-12-23T16:50:51+00:00"
-  },
-  {
-   "title": "Pluribus season 2 gets new update as higher episode count revealed",
-   "url": "https://9to5mac.com/2026/12/23/pluribus-season-2-gets-new-update-as-higher-episode-count-revealed/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T16:48:31+00:00"
   },
   {
    "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
@@ -1726,20 +2072,6 @@
    "date": "2026-12-23T16:42:00+00:00"
   },
   {
-   "title": "Deals: Best Buy Last-Minute flash sale w/ same day pickup, Galaxy Watch 9 up to $132 off, more",
-   "url": "https://9to5google.com/2026/12/23/deals-best-buy-last-minute-flash-sale-galaxy-watch-9/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-23T16:35:55+00:00"
-  },
-  {
-   "title": "Deals: AirPods Max 2 $150 off, AirPods Pro 3, MacBook Air $300 off, ‘ready in 1 hour’ Doorbusters, and more",
-   "url": "https://9to5mac.com/2026/12/23/deals-airpods-max-2-airpods-pro-3-macbook-air/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T16:16:09+00:00"
-  },
-  {
    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
    "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
    "source": "The Hacker News",
@@ -1754,32 +2086,11 @@
    "date": "2026-12-23T16:00:00+00:00"
   },
   {
-   "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
-   "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T15:59:03+00:00"
-  },
-  {
    "title": "MGLRU-FG Makes It Into Linux 7.5 For Some Very Nice Performance Gains",
    "url": "https://www.phoronix.com/news/Linux-7.5-MGLRU-FG",
    "source": "Phoronix",
    "section": "servers",
    "date": "2026-12-23T15:55:15+00:00"
-  },
-  {
-   "title": "Fitbit Air discount cuts the price to $89 with free second band included",
-   "url": "https://9to5google.com/2026/12/23/fitbit-air-discount-cuts-the-price-to-89-with-free-second-band-included/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-23T15:55:00+00:00"
-  },
-  {
-   "title": "This $249 smart ring does everything I need, complete with Google Health Connect and no subscription",
-   "url": "https://9to5google.com/2026/12/23/this-249-smart-ring-does-everything-i-need-complete-with-google-health-connect-and-no-subscription/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-23T15:51:00+00:00"
   },
   {
    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -1789,25 +2100,11 @@
    "date": "2026-12-23T15:43:25+00:00"
   },
   {
-   "title": "iPhone Diary: Setting the Duo aside to see how much I miss it",
-   "url": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T15:38:28+00:00"
-  },
-  {
    "title": "Data center contractors aren’t short on work, they’re short on visibility",
    "url": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility/",
    "source": "DataCenterDynamics",
    "section": "servers",
    "date": "2026-12-23T15:30:47+00:00"
-  },
-  {
-   "title": "Nothing Phone (4c) ditches transparent design and sounds cheap in first leak",
-   "url": "https://9to5google.com/2026/12/23/nothing-phone-4c-ditches-transparent-design-and-sounds-cheap-in-first-leak/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-23T15:30:00+00:00"
   },
   {
    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
@@ -1817,32 +2114,11 @@
    "date": "2026-12-23T15:29:06+00:00"
   },
   {
-   "title": "Security Bite Podcast: Breaking into macOS security in 2027, with Stuart Ashenbrenner (Part 2)",
-   "url": "https://9to5mac.com/2026/12/23/security-bite-podcast-breaking-into-macos-security-in-2027-with-stuart-ashenbrenner-part-2/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T15:19:47+00:00"
-  },
-  {
-   "title": "iPhone 20 Pro: Three new features coming next year",
-   "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-23T15:19:29+00:00"
-  },
-  {
    "title": "New sovereign cloud launched by Thales in Germany",
    "url": "https://www.datacenterdynamics.com/en/news/new-sovereign-cloud-launched-by-thales-in-germany/",
    "source": "DataCenterDynamics",
    "section": "servers",
    "date": "2026-12-23T15:16:40+00:00"
-  },
-  {
-   "title": "Humain signs deals for AI data center power infrastructure",
-   "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-23T15:06:54+00:00"
   },
   {
    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -1851,27 +2127,6 @@
    "section": "security",
    "date": "2026-12-23T15:00:10+00:00",
    "ar": "InfraTrust تحذر من استغلال ثغرات أجهزة الشبكات وهجمات مدعومة بالذكاء الاصطناعي"
-  },
-  {
-   "title": "FCC needs more time to review Verizon's copper retirement plans",
-   "url": "https://www.datacenterdynamics.com/en/news/fcc-needs-more-time-to-review-verizons-copper-retirement-plans/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-23T14:53:51+00:00"
-  },
-  {
-   "title": "Vodafone leverages physical AI for 4G and 5G antenna trials in Athens, Greece",
-   "url": "https://www.datacenterdynamics.com/en/news/vodafone-leverages-physical-ai-for-4g-and-5g-antenna-trials-in-athens-greece/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-23T14:49:44+00:00"
-  },
-  {
-   "title": "Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme",
-   "url": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-23T14:25:10+00:00"
   },
   {
    "title": "SpaceX ticks full recovery off its Starship list",
@@ -1902,13 +2157,6 @@
    "date": "2026-12-23T13:49:52+00:00"
   },
   {
-   "title": "AI Assistant Helps Uncover New GCC Compiler Optimizations For Old AMD Bulldozer CPUs",
-   "url": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-23T13:40:29+00:00"
-  },
-  {
    "title": "Lesson 18: The Clinton/Gore Administration",
    "url": "https://broadbandbreakfast.com/lesson-18-the-clinton-gore-administration-post/",
    "source": "Broadband Breakfast",
@@ -1921,13 +2169,6 @@
    "source": "Broadband Breakfast",
    "section": "internet",
    "date": "2026-12-23T13:31:58+00:00"
-  },
-  {
-   "title": "HDMI 2.1 FRL Open-Source Patches Posted For Rockchip RK3576 and RK3588 SoCs",
-   "url": "https://www.phoronix.com/news/HDMI-2.1-FRL-Rockchip",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-23T13:30:28+00:00"
   },
   {
    "title": "Lesson 16: The World Wide Web (WWW)",
@@ -1956,13 +2197,6 @@
    "source": "Broadband Breakfast",
    "section": "internet",
    "date": "2026-12-23T13:18:46+00:00"
-  },
-  {
-   "title": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
-   "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-23T13:14:29+00:00"
   },
   {
    "title": "Epson Named to IAM’s 2026 Asia IP Elite for 12th Time",
@@ -2325,13 +2559,6 @@
    "date": "2026-12-22T17:42:41+00:00"
   },
   {
-   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-22T17:31:20+00:00"
-  },
-  {
    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
    "source": "Cloudflare Blog",
@@ -2367,13 +2594,6 @@
    "date": "2026-12-22T15:45:15+00:00"
   },
   {
-   "title": "Are we in the middle of the next crypto war?",
-   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "source": "TechCrunch",
-   "section": "ai",
-   "date": "2026-12-22T15:00:00+00:00"
-  },
-  {
    "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
    "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
    "source": "The Register Networks",
@@ -2381,11 +2601,11 @@
    "date": "2026-12-22T15:00:00+00:00"
   },
   {
-   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-22T14:53:38+00:00"
+   "title": "Are we in the middle of the next crypto war?",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "source": "TechCrunch",
+   "section": "ai",
+   "date": "2026-12-22T15:00:00+00:00"
   },
   {
    "title": "Italy probes Google and Microsoft over moving subscription goalposts",
@@ -2437,33 +2657,12 @@
    "date": "2026-12-22T12:02:00+00:00"
   },
   {
-   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-22T12:01:04+00:00"
-  },
-  {
    "title": "An update on OpenAI’s approach to safety cases",
    "url": "https://openai.com/index/openai-safety-cases-update",
    "source": "OpenAI",
    "section": "ai",
    "date": "2026-12-22T12:00:00+00:00",
    "ar": "تحديث حول نهج OpenAI في إثبات السلامة"
-  },
-  {
-   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-22T12:00:00+00:00"
-  },
-  {
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "source": "CISA Advisories",
-   "section": "security",
-   "date": "2026-12-22T12:00:00+00:00"
   },
   {
    "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
@@ -2502,46 +2701,11 @@
    "date": "2026-12-22T09:00:00+00:00"
   },
   {
-   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-22T08:51:20+00:00"
-  },
-  {
    "title": "ITU PP-26: Outcomes for the Internet technical community",
    "url": "https://blog.apnic.net/2026/12/22/itu-pp-26-outcomes-for-the-internet-technical-community/",
    "source": "APNIC Blog",
    "section": "internet",
    "date": "2026-12-22T07:35:16+00:00"
-  },
-  {
-   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-22T07:33:08+00:00"
-  },
-  {
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-22T02:39:40+00:00"
-  },
-  {
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-22T02:28:11+00:00"
-  },
-  {
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-22T02:26:28+00:00"
   },
   {
    "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
@@ -2559,21 +2723,6 @@
    "ar": "OpenAI تفتتح مكتباً في كندا"
   },
   {
-   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-   "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-21T23:18:38+00:00",
-   "ar": "مدققو الذكاء الاصطناعي يتدربون على إثبات تطبيق الحوكمة"
-  },
-  {
-   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-   "source": "Krebs on Security",
-   "section": "security",
-   "date": "2026-12-21T23:05:56+00:00"
-  },
-  {
    "title": "Anthropic's AI-first language rattles suspicious programmers",
    "url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
    "source": "The Register Networks",
@@ -2586,13 +2735,6 @@
    "source": "TechCrunch",
    "section": "ai",
    "date": "2026-12-21T21:55:48+00:00"
-  },
-  {
-   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-21T21:48:37+00:00"
   },
   {
    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
@@ -2614,13 +2756,6 @@
    "source": "TechCrunch",
    "section": "ai",
    "date": "2026-12-21T20:14:47+00:00"
-  },
-  {
-   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-   "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-21T19:31:58+00:00"
   },
   {
    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
@@ -2652,20 +2787,6 @@
    "date": "2026-12-21T19:22:25+00:00"
   },
   {
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-21T18:53:31+00:00"
-  },
-  {
-   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-21T18:33:29+00:00"
-  },
-  {
    "title": "Another AI employee leaves Google over frontier pacing concerns",
    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
    "source": "TechCrunch",
@@ -2679,13 +2800,6 @@
    "section": "ai",
    "date": "2026-12-21T18:12:39+00:00",
    "ar": "تسريع LFM3 حتى 4.5 أضعاف على الحواسيب المحمولة والهواتف عبر DFlash2"
-  },
-  {
-   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-21T18:09:44+00:00"
   },
   {
    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
@@ -2724,19 +2838,19 @@
    "date": "2026-12-21T16:31:00+00:00"
   },
   {
+   "title": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
+   "url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-21T16:00:00+00:00"
+  },
+  {
    "title": "70 of our most helpful tips and prompts of 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "source": "Google",
    "section": "ai",
    "date": "2026-12-21T16:00:00+00:00",
    "ar": "70 نصيحة من أكثر نصائح Google فائدة في 2026"
-  },
-  {
-   "title": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
-   "url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-21T16:00:00+00:00"
   },
   {
    "title": "Failed December update install? Microsoft suggests the nuclear option: reinstall Windows",
@@ -2760,19 +2874,19 @@
    "date": "2026-12-21T14:28:00+00:00"
   },
   {
+   "title": "Introducing global rate limiting",
+   "url": "https://blog.cloudflare.com/global-rate-limiting/",
+   "source": "Cloudflare Blog",
+   "section": "internet",
+   "date": "2026-12-21T14:00:00+00:00"
+  },
+  {
    "title": "Introducing OpenAI Voyager",
    "url": "https://openai.com/index/voyager",
    "source": "OpenAI",
    "section": "ai",
    "date": "2026-12-21T14:00:00+00:00",
    "ar": "تقديم OpenAI Voyager"
-  },
-  {
-   "title": "Introducing global rate limiting",
-   "url": "https://blog.cloudflare.com/global-rate-limiting/",
-   "source": "Cloudflare Blog",
-   "section": "internet",
-   "date": "2026-12-21T14:00:00+00:00"
   },
   {
    "title": "ESA BepiColombo suffers sunshield attachment issues",
@@ -3075,13 +3189,6 @@
    "date": "2026-12-16T20:49:06+00:00"
   },
   {
-   "title": "Boston-based Towardex takes internet connectivity to the streets",
-   "url": "https://www.networkworld.com/article/4250997/boston-based-towardex-takes-internet-connectivity-to-the-streets.html",
-   "source": "Network World",
-   "section": "networking",
-   "date": "2026-12-16T16:34:43+00:00"
-  },
-  {
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "source": "Google",
@@ -3103,13 +3210,6 @@
    "date": "2026-12-16T14:01:07+00:00"
   },
   {
-   "title": "Bots have taken over the internet. The data confirms it",
-   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "source": "MIT Tech Review",
-   "section": "ai",
-   "date": "2026-12-16T14:00:00+00:00"
-  },
-  {
    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
    "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
    "source": "Cloudflare Blog",
@@ -3121,6 +3221,13 @@
    "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
    "source": "Cloudflare Blog",
    "section": "internet",
+   "date": "2026-12-16T14:00:00+00:00"
+  },
+  {
+   "title": "Bots have taken over the internet. The data confirms it",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source": "MIT Tech Review",
+   "section": "ai",
    "date": "2026-12-16T14:00:00+00:00"
   },
   {
@@ -3180,20 +3287,6 @@
    "date": "2026-12-15T22:41:11+00:00"
   },
   {
-   "title": "Cloudflare lets enterprises run Workers on their own servers",
-   "url": "https://www.networkworld.com/article/4261250/cloudflare-lets-enterprises-run-workers-on-their-own-servers.html",
-   "source": "Network World",
-   "section": "networking",
-   "date": "2026-12-15T20:04:27+00:00"
-  },
-  {
-   "title": "A security platform doesn’t have to come from one vendor",
-   "url": "https://www.networkworld.com/article/4261146/a-security-platform-doesnt-have-to-come-from-one-vendor.html",
-   "source": "Network World",
-   "section": "networking",
-   "date": "2026-12-15T20:01:18+00:00"
-  },
-  {
    "title": "The judgement bubble",
    "url": "https://openai.com/index/the-judgement-bubble",
    "source": "OpenAI",
@@ -3220,13 +3313,6 @@
    "source": "Google",
    "section": "ai",
    "date": "2026-12-15T17:30:00+00:00"
-  },
-  {
-   "title": "Post-Quantum VPNs: The Case for Cryptographic Agility (Sponsored)",
-   "url": "https://packetpushers.net/blog/post-quantum-vpns-the-case-for-cryptographic-agility-sponsored/",
-   "source": "Packet Pushers",
-   "section": "networking",
-   "date": "2026-12-15T17:11:13+00:00"
   },
   {
    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
@@ -3453,25 +3539,11 @@
    "date": "2026-12-10T16:00:00+00:00"
   },
   {
-   "title": "Investing in San Francisco",
-   "url": "https://openai.com/index/investing-in-san-francisco-housing",
-   "source": "OpenAI",
-   "section": "ai",
-   "date": "2026-12-10T15:00:00+00:00"
-  },
-  {
    "title": "What we learned from scaling Git to 40 million repos in 3 months",
    "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
    "source": "Cloudflare Blog",
    "section": "internet",
    "date": "2026-12-10T14:02:57+00:00"
-  },
-  {
-   "title": "Honoring human rights defenders",
-   "url": "https://openai.com/index/honoring-human-rights-defenders",
-   "source": "OpenAI",
-   "section": "ai",
-   "date": "2026-12-10T14:00:00+00:00"
   },
   {
    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
@@ -3481,25 +3553,11 @@
    "date": "2026-12-10T14:00:00+00:00"
   },
   {
-   "title": "Additional privacy information for Australian users",
-   "url": "https://openai.com/policies/au-privacy-information",
-   "source": "OpenAI",
-   "section": "ai",
-   "date": "2026-12-10T12:00:00+00:00"
-  },
-  {
    "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
    "source": "Cloudflare Blog",
    "section": "internet",
    "date": "2026-12-10T10:00:00+00:00"
-  },
-  {
-   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "source": "Hugging Face",
-   "section": "ai",
-   "date": "2026-12-10T09:18:08+00:00"
   },
   {
    "title": "[Podcast] Rolling the root key: What happened",
@@ -3556,69 +3614,13 @@
    "source": "RIPE Labs",
    "section": "internet",
    "date": "2026-12-08T11:11:02+00:00"
-  },
-  {
-   "title": "Network Time at IETF 127",
-   "url": "https://blog.apnic.net/2026/12/08/network-time-at-ietf-127/",
-   "source": "APNIC Blog",
-   "section": "internet",
-   "date": "2026-12-07T23:56:14+00:00"
-  },
-  {
-   "title": "Introducing Registry Check: A Simpler Way to Keep Registry Information Accurate",
-   "url": "https://labs.ripe.net/author/smahena-amakran/introducing-registry-check-a-simpler-way-to-keep-registry-information-accurate/",
-   "source": "RIPE Labs",
-   "section": "internet",
-   "date": "2026-12-07T13:49:10+00:00"
-  },
-  {
-   "title": "What would it really mean if RSA and ECC were ‘broken’",
-   "url": "https://blog.apnic.net/2026/12/07/what-would-it-really-mean-if-rsa-and-ecc-were-broken/",
-   "source": "APNIC Blog",
-   "section": "internet",
-   "date": "2026-12-07T05:00:00+00:00"
-  },
-  {
-   "title": "APNIC EC appoints Bertrand Cherrier to NRO NC and Seluvaia Kauvaka to IANA RC",
-   "url": "https://blog.apnic.net/2026/12/07/apnic-ec-appoints-bertrand-cherrier-to-nro-nc-and-seluvaia-kauvaka-to-iana-rc/",
-   "source": "APNIC Blog",
-   "section": "internet",
-   "date": "2026-12-07T01:44:17+00:00"
-  },
-  {
-   "title": "Why SPF or DKIM can pass while DMARC fails",
-   "url": "https://blog.apnic.net/2026/12/04/why-spf-or-dkim-can-pass-while-dmarc-fails/",
-   "source": "APNIC Blog",
-   "section": "internet",
-   "date": "2026-12-03T23:41:22+00:00"
-  },
-  {
-   "title": "What the RETN Order Exposes",
-   "url": "https://labs.ripe.net/author/remco-van-mook/what-the-retn-order-exposes/",
-   "source": "RIPE Labs",
-   "section": "internet",
-   "date": "2026-12-03T09:38:12+00:00"
-  },
-  {
-   "title": "APNIC and NNIX launch RPKI repository mirror and local training environment in China",
-   "url": "https://blog.apnic.net/2026/12/03/apnic-and-nnix-launch-rpki-repository-mirror-and-local-training-environment-in-china/",
-   "source": "APNIC Blog",
-   "section": "internet",
-   "date": "2026-12-03T01:46:40+00:00"
-  },
-  {
-   "title": "Changing Responsibility for IoT and Device Security",
-   "url": "https://labs.ripe.net/author/kathleen_moriarty/changing-responsibility-for-iot-and-device-security/",
-   "source": "RIPE Labs",
-   "section": "internet",
-   "date": "2026-12-02T12:36:55+00:00"
   }
  ],
  "repos": [
   {
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 45857,
+   "stars": 46276,
    "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "language": "Python",
    "created": "2026-12-15T00:03:35Z",
@@ -3627,7 +3629,7 @@
   {
    "name": "wrong-nebula/sculta",
    "url": "https://github.com/wrong-nebula/sculta",
-   "stars": 40868,
+   "stars": 41202,
    "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "language": "Rust",
    "created": "2026-12-02T18:09:07Z"
@@ -3635,7 +3637,7 @@
   {
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
-   "stars": 9826,
+   "stars": 9879,
    "about": "Game-Anything: Play Games. Learn Anything",
    "language": "JavaScript",
    "created": "2026-12-06T05:12:35Z",
@@ -3644,7 +3646,7 @@
   {
    "name": "future-agi/omega",
    "url": "https://github.com/future-agi/omega",
-   "stars": 6968,
+   "stars": 7258,
    "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
    "language": "TypeScript",
    "created": "2026-12-10T07:24:56Z"
@@ -3652,7 +3654,7 @@
   {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "stars": 4492,
+   "stars": 4604,
    "about": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
    "language": "Python",
    "created": "2026-12-18T20:56:48Z"
@@ -3660,7 +3662,7 @@
   {
    "name": "NVlabs/nanolize",
    "url": "https://github.com/NVlabs/nanolize",
-   "stars": 4249,
+   "stars": 4345,
    "about": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
    "language": "Python",
    "created": "2026-12-04T16:03:58Z",
@@ -3669,7 +3671,7 @@
   {
    "name": "stencil-hq/tern",
    "url": "https://github.com/stencil-hq/tern",
-   "stars": 3442,
+   "stars": 3471,
    "about": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
    "language": "Rust",
    "created": "2026-12-08T23:15:03Z"
@@ -3677,7 +3679,7 @@
   {
    "name": "erkamyaman/sleepytoken",
    "url": "https://github.com/erkamyaman/sleepytoken",
-   "stars": 2896,
+   "stars": 2918,
    "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
    "language": "Rust",
    "created": "2026-12-08T11:07:44Z",
@@ -3686,7 +3688,7 @@
   {
    "name": "nexu-io/opentv",
    "url": "https://github.com/nexu-io/opentv",
-   "stars": 2750,
+   "stars": 2781,
    "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
    "language": "TypeScript",
    "created": "2026-12-14T16:35:31Z"
@@ -3694,27 +3696,27 @@
   {
    "name": "superdesk-one/superdesk",
    "url": "https://github.com/superdesk-one/superdesk",
-   "stars": 2051,
+   "stars": 2049,
    "about": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
    "language": "",
    "created": "2026-12-20T10:29:22Z"
   },
   {
+   "name": "mirabase/mirabase",
+   "url": "https://github.com/mirabase/mirabase",
+   "stars": 1967,
+   "about": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. O",
+   "language": "TypeScript",
+   "created": "2026-12-07T09:34:39Z"
+  },
+  {
    "name": "gogoymh/ontology-anything",
    "url": "https://github.com/gogoymh/ontology-anything",
-   "stars": 1947,
+   "stars": 1953,
    "about": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
    "language": "Rust",
    "created": "2026-12-06T03:33:08Z",
    "ar": "يحوّل النصوص وملفات PDF والصور والصوت إلى بنية معرفية منظمة"
-  },
-  {
-   "name": "warpdotdev/open-factory-spec",
-   "url": "https://github.com/warpdotdev/open-factory-spec",
-   "stars": 1919,
-   "about": "Open Factory Spec is an open, declarative specification for building software factories.",
-   "language": "",
-   "created": "2026-12-09T22:12:08Z"
   }
  ],
  "releases": [
