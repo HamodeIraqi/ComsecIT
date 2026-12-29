@@ -1,14 +1,151 @@
 {
- "updated": "2026-12-29T00:14:09+00:00",
- "problems": [
-  "Packet Pushers",
-  "Industry Analysts"
- ],
+ "updated": "2026-12-29T10:53:28+00:00",
+ "problems": [],
  "health": {
-  "sources_ok": 27,
+  "sources_ok": 29,
   "sources_total": 29
  },
  "news": [
+  {
+   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "source": "SecurityWeek",
+   "section": "security",
+   "date": "2026-12-29T10:50:00+00:00"
+  },
+  {
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "source": "SecurityWeek",
+   "section": "security",
+   "date": "2026-12-29T10:25:43+00:00"
+  },
+  {
+   "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+   "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-29T09:28:00+00:00"
+  },
+  {
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-29T09:16:32+00:00"
+  },
+  {
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "source": "SecurityWeek",
+   "section": "security",
+   "date": "2026-12-29T08:42:00+00:00"
+  },
+  {
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "source": "SecurityWeek",
+   "section": "security",
+   "date": "2026-12-29T08:22:46+00:00"
+  },
+  {
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-29T08:14:58+00:00"
+  },
+  {
+   "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+   "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/",
+   "source": "DataCenterDynamics",
+   "section": "servers",
+   "date": "2026-12-29T08:01:00+00:00"
+  },
+  {
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-29T07:50:25+00:00"
+  },
+  {
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-29T04:18:04+00:00"
+  },
+  {
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-29T04:07:44+00:00"
+  },
+  {
+   "title": "SK hynix Starts Mass Production of 8-High HBM4E",
+   "url": "https://www.servethehome.com/sk-hynix-starts-mass-production-of-8-high-hbm4e/",
+   "source": "ServeTheHome",
+   "section": "servers",
+   "date": "2026-12-29T03:48:57+00:00"
+  },
+  {
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-29T03:48:40+00:00"
+  },
+  {
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-29T03:36:54+00:00"
+  },
+  {
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-29T03:18:00+00:00"
+  },
+  {
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-29T03:17:05+00:00"
+  },
+  {
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-29T03:01:25+00:00"
+  },
+  {
+   "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+   "url": "https://www.phoronix.com/news/Linux-7.5-USB",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-29T01:47:58+00:00"
+  },
+  {
+   "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+   "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-29T01:28:51+00:00"
+  },
+  {
+   "title": "What’s new in Android’s December 2026 Google System Updates",
+   "url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-29T01:21:00+00:00"
+  },
   {
    "title": "Japan suspends some online services after My Number Portal breach",
    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
@@ -150,6 +287,13 @@
    "date": "2026-12-28T18:52:22+00:00"
   },
   {
+   "title": "Save the Date: IBPI Connect Heads to San Diego in August 2027",
+   "url": "https://industryanalysts.com/save-the-date-connect-2027-san-diego-ibpi/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-28T18:33:10+00:00"
+  },
+  {
    "title": "Galaxy Z Fold 9 seems likely to revive S Pen support, Samsung app hints",
    "url": "https://9to5google.com/2026/12/28/galaxy-z-fold-9-seems-likely-to-revive-s-pen-support-samsung-app-hints/",
    "source": "9to5Google",
@@ -157,11 +301,25 @@
    "date": "2026-12-28T18:30:00+00:00"
   },
   {
+   "title": "Repair, Swap, Bank or Buy? Four Ways to Handle a Bad Circuit Board",
+   "url": "https://industryanalysts.com/four-ways-handle-bad-circuit-board-hytec/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-28T18:29:58+00:00"
+  },
+  {
    "title": "WhatsApp is bringing post-quantum protection to iPhone users",
    "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
    "source": "9to5Mac",
    "section": "apps",
    "date": "2026-12-28T18:29:12+00:00"
+  },
+  {
+   "title": "What Work Should Your Customers Stop Doing by Hand?",
+   "url": "https://industryanalysts.com/intelligent-automation-manual-work-blueirisiq/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-28T18:27:02+00:00"
   },
   {
    "title": "Samsung’s leaked Galaxy Studio headphones look a lot like Sony’s bestseller",
@@ -199,6 +357,13 @@
    "date": "2026-12-28T17:45:00+00:00"
   },
   {
+   "title": "Clover Extends 10% Off Remanufactured Inkjet Through January",
+   "url": "https://industryanalysts.com/remanufactured-inkjet-cartridges-10-percent-off-clover/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-28T17:36:27+00:00"
+  },
+  {
    "title": "Got a new Mac? Here are five apps I can’t live without",
    "url": "https://9to5mac.com/2026/12/28/here-are-five-mac-apps-i-cant-live-without/",
    "source": "9to5Mac",
@@ -220,7 +385,7 @@
    "date": "2026-12-28T17:25:42+00:00"
   },
   {
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
    "source": "The Hacker News",
    "section": "security",
@@ -437,11 +602,53 @@
    "date": "2026-12-28T13:05:59+00:00"
   },
   {
+   "title": "The Biggest Office Technology Leasing Stories of 2026: GreatAmerica, DLL, U.S. Bank and PEAC Solutions",
+   "url": "https://industryanalysts.com/biggest-office-technology-leasing-stories-2026-greatamerica-dll-us-bank-peac-xerox/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-28T12:47:55+00:00"
+  },
+  {
+   "title": "Top Office Technology Trends of 2026 and What to Watch in 2027",
+   "url": "https://industryanalysts.com/top-office-technology-trends-2026-2027-xerox-lexmark-konica-canon-hp-ricoh-toshiba-fujifilm-brother-epson-eci-connectwise-distribution-management-greatamerica-keypoint-dex-poa-veit-arcoa-mars/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-28T12:40:56+00:00"
+  },
+  {
+   "title": "Is Your Stock Count on the Nice List This Year?",
+   "url": "https://industryanalysts.com/is-your-stock-count-on-the-nice-list-ceo-juice/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-28T12:31:18+00:00"
+  },
+  {
+   "title": "DLL’s Marco Wagner: Talk Financing Before You Pick the Technology",
+   "url": "https://industryanalysts.com/talk-financing-before-technology-dll/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-28T12:26:50+00:00"
+  },
+  {
    "title": "Academic publishing giant Springer Nature hit by cyberattack",
    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
    "source": "BleepingComputer",
    "section": "security",
    "date": "2026-12-28T12:23:41+00:00"
+  },
+  {
+   "title": "Future-Ready Credentials: Designing for Today’s Needs While Preparing for Tomorrow’s Identity Strategy",
+   "url": "https://industryanalysts.com/future-ready-credentials-identity-strategy-hid/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-28T12:21:46+00:00"
+  },
+  {
+   "title": "Top Office Technology Stories from Pacific Office Automation, Canon, Ricoh, Konica Minolta and GreatAmerica – Week of Dec. 21, 2026",
+   "url": "https://industryanalysts.com/top-office-technology-stories-poa-canon-ricoh-konica-minolta-greatamerica-week-of-dec-21-mars/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-28T12:17:20+00:00"
   },
   {
    "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
@@ -1575,13 +1782,6 @@
    "date": "2026-12-24T13:27:41+00:00"
   },
   {
-   "title": "Proton Translate Is a Free, Private Translator for Text, Images and Documents in 75 Languages",
-   "url": "https://www.ghacks.net/2026/12/24/proton-translate-private-translator-75-languages/",
-   "source": "gHacks Tech",
-   "section": "apps",
-   "date": "2026-12-24T13:23:36+00:00"
-  },
-  {
    "title": "Microsoft gives admins some festive cheer with a long-awaited Office sign-in fix",
    "url": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379",
    "source": "The Register Networks",
@@ -2086,13 +2286,6 @@
    "date": "2026-12-23T16:00:00+00:00"
   },
   {
-   "title": "MGLRU-FG Makes It Into Linux 7.5 For Some Very Nice Performance Gains",
-   "url": "https://www.phoronix.com/news/Linux-7.5-MGLRU-FG",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-23T15:55:15+00:00"
-  },
-  {
    "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
    "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
    "source": "The Hacker News",
@@ -2100,25 +2293,11 @@
    "date": "2026-12-23T15:43:25+00:00"
   },
   {
-   "title": "Data center contractors aren’t short on work, they’re short on visibility",
-   "url": "https://www.datacenterdynamics.com/en/opinions/data-center-contractors-arent-short-on-work-theyre-short-on-visibility/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-23T15:30:47+00:00"
-  },
-  {
    "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
    "source": "The Hacker News",
    "section": "security",
    "date": "2026-12-23T15:29:06+00:00"
-  },
-  {
-   "title": "New sovereign cloud launched by Thales in Germany",
-   "url": "https://www.datacenterdynamics.com/en/news/new-sovereign-cloud-launched-by-thales-in-germany/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-23T15:16:40+00:00"
   },
   {
    "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
@@ -2269,20 +2448,6 @@
    "date": "2026-12-23T11:43:04+00:00"
   },
   {
-   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-23T11:41:17+00:00"
-  },
-  {
-   "title": "Financial services giant Voya discloses data breach affecting advisors",
-   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "source": "BleepingComputer",
-   "section": "security",
-   "date": "2026-12-23T10:40:05+00:00"
-  },
-  {
    "title": "Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice",
    "url": "https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666",
    "source": "The Register Networks",
@@ -2290,61 +2455,11 @@
    "date": "2026-12-23T10:35:00+00:00"
   },
   {
-   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-23T10:00:46+00:00"
-  },
-  {
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-   "source": "BleepingComputer",
-   "section": "security",
-   "date": "2026-12-23T09:34:17+00:00",
-   "ar": "ServiceNow تحذر من ثغرة يوم صفر مستغلة في منصتها AI Platform"
-  },
-  {
    "title": "A visit to the hidden London lab that built the world's first accurate cesium clock and weighed the Concorde",
    "url": "https://www.theregister.com/offbeat/2026/12/23/a-visit-to-the-hidden-london-lab-that-built-the-worlds-first-accurate-cesium-clock-and-weighed-the-concorde/5317382",
    "source": "The Register Networks",
    "section": "networking",
    "date": "2026-12-23T09:30:00+00:00"
-  },
-  {
-   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-   "source": "SecurityWeek",
-   "section": "security",
-   "date": "2026-12-23T09:22:29+00:00"
-  },
-  {
-   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-   "source": "SecurityWeek",
-   "section": "security",
-   "date": "2026-12-23T09:15:10+00:00"
-  },
-  {
-   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-   "source": "BleepingComputer",
-   "section": "security",
-   "date": "2026-12-23T08:30:49+00:00"
-  },
-  {
-   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-23T08:21:46+00:00"
-  },
-  {
-   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-23T08:06:55+00:00"
   },
   {
    "title": "A Different Kind of ‘12 Days of Broadband’",
@@ -2395,27 +2510,6 @@
    "source": "APNIC Blog",
    "section": "internet",
    "date": "2026-12-22T22:45:00+00:00"
-  },
-  {
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "source": "BleepingComputer",
-   "section": "security",
-   "date": "2026-12-22T22:32:06+00:00"
-  },
-  {
-   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-22T22:27:55+00:00"
-  },
-  {
-   "title": "Identity Security 2027: Four Predictions and Recommendations",
-   "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-22T21:30:16+00:00"
   },
   {
    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -2472,13 +2566,6 @@
    "source": "Printing Impressions",
    "section": "printing",
    "date": "2026-12-22T19:37:09+00:00"
-  },
-  {
-   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-   "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-22T19:22:06+00:00"
   },
   {
    "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
@@ -2552,13 +2639,6 @@
    "date": "2026-12-22T17:47:23+00:00"
   },
   {
-   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-22T17:42:41+00:00"
-  },
-  {
    "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
    "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
    "source": "Cloudflare Blog",
@@ -2594,17 +2674,17 @@
    "date": "2026-12-22T15:45:15+00:00"
   },
   {
-   "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
-   "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-22T15:00:00+00:00"
-  },
-  {
    "title": "Are we in the middle of the next crypto war?",
    "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
    "source": "TechCrunch",
    "section": "ai",
+   "date": "2026-12-22T15:00:00+00:00"
+  },
+  {
+   "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
+   "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
+   "source": "The Register Networks",
+   "section": "networking",
    "date": "2026-12-22T15:00:00+00:00"
   },
   {
@@ -2838,19 +2918,19 @@
    "date": "2026-12-21T16:31:00+00:00"
   },
   {
-   "title": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
-   "url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-21T16:00:00+00:00"
-  },
-  {
    "title": "70 of our most helpful tips and prompts of 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "source": "Google",
    "section": "ai",
    "date": "2026-12-21T16:00:00+00:00",
    "ar": "70 نصيحة من أكثر نصائح Google فائدة في 2026"
+  },
+  {
+   "title": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
+   "url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-21T16:00:00+00:00"
   },
   {
    "title": "Failed December update install? Microsoft suggests the nuclear option: reinstall Windows",
@@ -3173,20 +3253,6 @@
    "source": "Hugging Face",
    "section": "ai",
    "date": "2026-12-17T00:00:00+00:00"
-  },
-  {
-   "title": "Briefing Notes: UTMStack Is an Open-Source SIEM for SMBs",
-   "url": "https://packetpushers.net/blog/briefing-notes-utmstack-is-an-open-source-siem-for-smbs/",
-   "source": "Packet Pushers",
-   "section": "networking",
-   "date": "2026-12-16T21:25:12+00:00"
-  },
-  {
-   "title": "Oracle patches a 9.8 severity authentication hole in Oracle Database Server",
-   "url": "https://www.networkworld.com/article/4262051/oracle-patches-a-9-8-severity-authentication-hole-in-oracle-database-server-2.html",
-   "source": "Network World",
-   "section": "networking",
-   "date": "2026-12-16T20:49:06+00:00"
   },
   {
    "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -3620,7 +3686,7 @@
   {
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 46276,
+   "stars": 46644,
    "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "language": "Python",
    "created": "2026-12-15T00:03:35Z",
@@ -3629,7 +3695,7 @@
   {
    "name": "wrong-nebula/sculta",
    "url": "https://github.com/wrong-nebula/sculta",
-   "stars": 41202,
+   "stars": 41562,
    "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "language": "Rust",
    "created": "2026-12-02T18:09:07Z"
@@ -3637,7 +3703,7 @@
   {
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
-   "stars": 9879,
+   "stars": 9942,
    "about": "Game-Anything: Play Games. Learn Anything",
    "language": "JavaScript",
    "created": "2026-12-06T05:12:35Z",
@@ -3646,7 +3712,7 @@
   {
    "name": "future-agi/omega",
    "url": "https://github.com/future-agi/omega",
-   "stars": 7258,
+   "stars": 7441,
    "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
    "language": "TypeScript",
    "created": "2026-12-10T07:24:56Z"
@@ -3654,7 +3720,7 @@
   {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "stars": 4604,
+   "stars": 4698,
    "about": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
    "language": "Python",
    "created": "2026-12-18T20:56:48Z"
@@ -3662,7 +3728,7 @@
   {
    "name": "NVlabs/nanolize",
    "url": "https://github.com/NVlabs/nanolize",
-   "stars": 4345,
+   "stars": 4437,
    "about": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
    "language": "Python",
    "created": "2026-12-04T16:03:58Z",
@@ -3671,7 +3737,7 @@
   {
    "name": "stencil-hq/tern",
    "url": "https://github.com/stencil-hq/tern",
-   "stars": 3471,
+   "stars": 3500,
    "about": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
    "language": "Rust",
    "created": "2026-12-08T23:15:03Z"
@@ -3679,7 +3745,7 @@
   {
    "name": "erkamyaman/sleepytoken",
    "url": "https://github.com/erkamyaman/sleepytoken",
-   "stars": 2918,
+   "stars": 2938,
    "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
    "language": "Rust",
    "created": "2026-12-08T11:07:44Z",
@@ -3688,7 +3754,7 @@
   {
    "name": "nexu-io/opentv",
    "url": "https://github.com/nexu-io/opentv",
-   "stars": 2781,
+   "stars": 2822,
    "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
    "language": "TypeScript",
    "created": "2026-12-14T16:35:31Z"
@@ -3696,7 +3762,7 @@
   {
    "name": "superdesk-one/superdesk",
    "url": "https://github.com/superdesk-one/superdesk",
-   "stars": 2049,
+   "stars": 2050,
    "about": "AI analytic desk + Hybrid terminal for tokenized stocks, RWA, IPOs and crypto. MCP server for AI agents + Telegram alerts",
    "language": "",
    "created": "2026-12-20T10:29:22Z"
@@ -3704,7 +3770,7 @@
   {
    "name": "mirabase/mirabase",
    "url": "https://github.com/mirabase/mirabase",
-   "stars": 1967,
+   "stars": 2006,
    "about": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. O",
    "language": "TypeScript",
    "created": "2026-12-07T09:34:39Z"
@@ -3712,7 +3778,7 @@
   {
    "name": "gogoymh/ontology-anything",
    "url": "https://github.com/gogoymh/ontology-anything",
-   "stars": 1953,
+   "stars": 1963,
    "about": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
    "language": "Rust",
    "created": "2026-12-06T03:33:08Z",
