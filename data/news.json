@@ -1,11 +1,487 @@
 {
- "updated": "2026-12-30T10:39:43+00:00",
+ "updated": "2026-12-30T21:27:56+00:00",
  "problems": [],
  "health": {
   "sources_ok": 29,
   "sources_total": 29
  },
  "news": [
+  {
+   "title": "New Year, New AI Rules: States Target Lab Safety, Chatbots and Automated Health Decisions",
+   "url": "https://broadbandbreakfast.com/new-year-new-ai-rules-states-target-lab-safety-chatbots-and-automated-health-decisions/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-30T21:23:30+00:00"
+  },
+  {
+   "title": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
+   "url": "https://www.phoronix.com/news/EndeavourOS-Triton",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-30T21:08:16+00:00"
+  },
+  {
+   "title": "Democrats’ Promises to Get Tough on Data Centers Face a Big Test in Booming Texas",
+   "url": "https://broadbandbreakfast.com/democrats-promises-to-get-tough-on-data-centers-face-a-big-test-in-booming-texas/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-30T20:45:05+00:00"
+  },
+  {
+   "title": "Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways",
+   "url": "https://www.networkworld.com/article/4265768/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways-2.html",
+   "source": "Network World",
+   "section": "networking",
+   "date": "2026-12-30T20:34:15+00:00"
+  },
+  {
+   "title": "Apple TV to face new Brazilian content requirements starting in 2027",
+   "url": "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-30T20:32:01+00:00"
+  },
+  {
+   "title": "Bringing old OSes back to life on modern hardware",
+   "url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-30T20:01:59+00:00"
+  },
+  {
+   "title": "iOS 28: Three new iPhone features rumored for next year",
+   "url": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-30T19:45:59+00:00"
+  },
+  {
+   "title": "Google Antigravity for Android hits 1 million downloads on Play Store",
+   "url": "https://9to5google.com/2026/12/30/google-antigravity-million-downloads/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-30T19:29:33+00:00"
+  },
+  {
+   "title": "The Print Conversation is Back. Here’s Where Reps Could Start.",
+   "url": "https://industryanalysts.com/print-conversation-is-back-where-to-start/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-30T19:03:32+00:00"
+  },
+  {
+   "title": "Top Office Technology Stories of 2026: Xerox, Sharp, FUJIFILM, Toshiba, Canon, Konica Minolta, Ricoh, HP and More",
+   "url": "https://industryanalysts.com/top-office-technology-stories-of-2026-xerox-sharp-fujifilm-toshiba-canon-konica-minolta-ricoh-hp-and-more/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-30T18:46:04+00:00"
+  },
+  {
+   "title": "Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026",
+   "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-30T18:45:55+00:00"
+  },
+  {
+   "title": "Wireless Screen Sharing With EShare Pro on the AQUOS BOARD",
+   "url": "https://industryanalysts.com/wireless-screen-sharing-eshare-pro-aquos-board-sharp-av/",
+   "source": "Industry Analysts",
+   "section": "printing",
+   "date": "2026-12-30T18:26:56+00:00"
+  },
+  {
+   "title": "Apple Wallet’s Digital ID feature now more useful in these US states",
+   "url": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-30T18:26:34+00:00"
+  },
+  {
+   "title": "Galaxy Watch reading incorrect HRV for some because of a confirmed bug, fix coming",
+   "url": "https://9to5google.com/2026/12/30/galaxy-watch-reading-incorrect-hrv-for-some-because-of-a-confirmed-bug-fix-coming/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-30T18:12:12+00:00"
+  },
+  {
+   "title": "Motorola Razr Flex’s odd Qi2 charging placement shows up in accessories leak",
+   "url": "https://9to5google.com/2026/12/30/motorola-razr-flex-cases-qi2-leak/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-30T17:48:00+00:00"
+  },
+  {
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "source": "SecurityWeek",
+   "section": "security",
+   "date": "2026-12-30T17:34:33+00:00"
+  },
+  {
+   "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
+   "url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-30T16:51:19+00:00"
+  },
+  {
+   "title": "2026 Apple year in review",
+   "url": "https://9to5mac.com/2026/12/30/happy-hour-623/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-30T16:46:44+00:00"
+  },
+  {
+   "title": "GNU Hurd Begins Seeing AI Contributions, Hurd Now Runs On Three Different Init Systems",
+   "url": "https://www.phoronix.com/news/GNU-Hurd-Q3-2026",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-30T16:39:00+00:00"
+  },
+  {
+   "title": "Samsung Galaxy S28 Ultra gets a ‘major’ telephoto camera upgrade, report",
+   "url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-30T16:35:00+00:00"
+  },
+  {
+   "title": "Quantum-safe encryption deadlines move to 2027—some as early as March",
+   "url": "https://www.networkworld.com/article/4265725/quantum-safe-encryption-deadlines-move-to-2027-some-as-early-as-march.html",
+   "source": "Network World",
+   "section": "networking",
+   "date": "2026-12-30T16:34:09+00:00"
+  },
+  {
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-30T16:31:42+00:00"
+  },
+  {
+   "title": "AmcaStealer Malware Breaks Chrome's App-Bound Encryption to Steal Passwords and Cookies on Windows",
+   "url": "https://www.ghacks.net/2026/12/30/amcastealer-chrome-app-bound-encryption-bypass/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-30T16:24:21+00:00"
+  },
+  {
+   "title": "The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide",
+   "url": "https://9to5google.com/2026/12/30/the-honor-800-and-honor-magic-v7-leak-and-both-are-looking-nice-and-wide/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-30T16:23:57+00:00"
+  },
+  {
+   "title": "Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets",
+   "url": "https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-30T16:19:11+00:00"
+  },
+  {
+   "title": "Three of Garmin’s best budget watches are still $50 off this week",
+   "url": "https://9to5google.com/2026/12/30/three-of-garmins-best-budget-watches-are-still-50-off-this-week/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-30T15:57:29+00:00"
+  },
+  {
+   "title": "Old Input Keypads & Mid-2000s Skype/VoIP Headset Drivers Retired In Linux 7.5",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Input",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-30T15:53:04+00:00"
+  },
+  {
+   "title": "iOS 27 adds new Messages app setting I instantly started using",
+   "url": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-30T15:45:10+00:00"
+  },
+  {
+   "title": "The AI boom is creating a new opportunity in urban mining",
+   "url": "https://www.datacenterdynamics.com/en/opinions/the-ai-boom-is-creating-a-new-opportunity-in-urban-mining/",
+   "source": "DataCenterDynamics",
+   "section": "servers",
+   "date": "2026-12-30T15:30:45+00:00"
+  },
+  {
+   "title": "Universal Service Faced Another Legal Challenge in 2026",
+   "url": "https://broadbandbreakfast.com/universal-service-faced-another-legal-challenge-in-2026/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-30T15:30:42+00:00"
+  },
+  {
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch",
+   "section": "ai",
+   "date": "2026-12-30T15:27:00+00:00"
+  },
+  {
+   "title": "SpaceX unveils plans to sling satellites at the the Moon",
+   "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-30T15:26:56+00:00"
+  },
+  {
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-30T15:26:18+00:00"
+  },
+  {
+   "title": "Samsung’s Galaxy S27 launch could be set for mid-February, leak suggests",
+   "url": "https://9to5google.com/2026/12/30/samsungs-galaxy-s27-launch-could-be-set-for-mid-february-leak-suggests/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-30T15:24:39+00:00"
+  },
+  {
+   "title": "iOS 27.4 hints at button change on future iPhone models",
+   "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-30T15:20:41+00:00"
+  },
+  {
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-30T15:18:58+00:00"
+  },
+  {
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-30T15:07:26+00:00"
+  },
+  {
+   "title": "Apple Will Require Parents to Confirm Ages on Under-18 New Apple Accounts in California",
+   "url": "https://www.ghacks.net/2026/12/30/apple-account-age-confirmation-california/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-30T15:05:39+00:00"
+  },
+  {
+   "title": "Google is updating devices as far back as Android 12 to improve security",
+   "url": "https://9to5google.com/2026/12/30/android-quantum-era-security-updates/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-30T15:05:00+00:00"
+  },
+  {
+   "title": "New iPhone 20 Pro leak signals an unexpected size change",
+   "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-30T14:58:50+00:00"
+  },
+  {
+   "title": "Motorola ‘Razr 27’ is a series reboot launching next week, leak reveals [Gallery]",
+   "url": "https://9to5google.com/2026/12/30/motorola-razr-27-series-reboot-leak/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-30T14:45:00+00:00"
+  },
+  {
+   "title": "How Merkle Tree Certificates could reduce the network cost of quantum-safe TLS",
+   "url": "https://www.networkworld.com/article/4262750/how-merkle-tree-certificates-could-reduce-the-network-cost-of-quantum-safe-tls.html",
+   "source": "Network World",
+   "section": "networking",
+   "date": "2026-12-30T14:43:59+00:00"
+  },
+  {
+   "title": "Airport departure board has lost the GPS plot",
+   "url": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-30T14:40:59+00:00"
+  },
+  {
+   "title": "International Space Station chills out during the holidays",
+   "url": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-30T14:36:40+00:00"
+  },
+  {
+   "title": "SpaceX Wants to Build 605-Satellite Communications Network Around the Moon",
+   "url": "https://broadbandbreakfast.com/spacex-wants-to-build-605-satellite-communications-network-around-the-moon/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-30T14:06:13+00:00"
+  },
+  {
+   "title": "6 IT jobs earning more in 2027",
+   "url": "https://www.networkworld.com/article/4265716/6-it-jobs-earning-more-in-2027.html",
+   "source": "Network World",
+   "section": "networking",
+   "date": "2026-12-30T14:00:49+00:00"
+  },
+  {
+   "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+   "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+   "source": "Dark Reading",
+   "section": "security",
+   "date": "2026-12-30T14:00:00+00:00"
+  },
+  {
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-30T13:58:29+00:00"
+  },
+  {
+   "title": "Policyband Analysis: Cable One's Collapse – Key Execs Walk Away with Millions While Shareholders Are Left Holding the Bag",
+   "url": "https://broadbandbreakfast.com/policyband-analysis-cable-ones-collapse-key-execs-walk-away-with-millions-while-shareholders-are-left-holding-the-bag/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-30T13:57:00+00:00"
+  },
+  {
+   "title": "Hacker Stole Gemini 4 AI Code in Christmas Intrusion, Google Says",
+   "url": "https://broadbandbreakfast.com/hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-30T13:47:29+00:00"
+  },
+  {
+   "title": "Galaxy Buds Hearing Aid Feature Arrives in the US for the Buds4 Pro and Buds3 Pro",
+   "url": "https://www.ghacks.net/2026/12/30/galaxy-buds-hearing-aid-us-buds4-pro/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-30T13:41:31+00:00"
+  },
+  {
+   "title": "Google Says an Attacker Copied Gemini 4 Hydrogen and Carbon Code From a Cloud Test Environment",
+   "url": "https://www.ghacks.net/2026/12/30/gemini-4-hydrogen-carbon-code-stolen/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-30T13:30:59+00:00"
+  },
+  {
+   "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+   "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-30T13:11:00+00:00"
+  },
+  {
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-30T13:10:18+00:00"
+  },
+  {
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "source": "BleepingComputer",
+   "section": "security",
+   "date": "2026-12-30T12:51:52+00:00"
+  },
+  {
+   "title": "ASUS Touchpad Driver Flaw Has No Fix, and ASUS Now Says to Stop Using the Driver on 239 Laptops",
+   "url": "https://www.ghacks.net/2026/12/30/asus-touchpad-driver-flaw-239-laptops/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-30T12:35:15+00:00"
+  },
+  {
+   "title": "Steamletter Sends Alerts When Steam, Epic Games Store or GOG Games Become Free to Keep",
+   "url": "https://www.ghacks.net/2026/12/30/steamletter-free-game-alerts-android/",
+   "source": "gHacks Tech",
+   "section": "apps",
+   "date": "2026-12-30T12:24:20+00:00"
+  },
+  {
+   "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
+   "url": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-30T12:15:00+00:00"
+  },
+  {
+   "title": "Why AT&T Gave Up Control of the Local Lines",
+   "url": "https://broadbandbreakfast.com/why-at-t-gave-up-control-of-the-local-lines/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2026-12-30T12:05:00+00:00"
+  },
+  {
+   "title": "From coal and Bitcoins to sandwiches and AI",
+   "url": "https://www.datacenterdynamics.com/en/analysis/from-coal-and-bitcoins-to-sandwiches-and-ai/",
+   "source": "DataCenterDynamics",
+   "section": "servers",
+   "date": "2026-12-30T12:00:44+00:00"
+  },
+  {
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "section": "security",
+   "date": "2026-12-30T12:00:00+00:00"
+  },
+  {
+   "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+   "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-30T11:59:00+00:00"
+  },
+  {
+   "title": "Linux 7.5 Shows Up To 4.2x Improvement From Scalability Enhancements For Dentry Refcounts",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-30T11:56:18+00:00"
+  },
+  {
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2026-12-30T11:42:48+00:00"
+  },
+  {
+   "title": "Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features",
+   "url": "https://www.phoronix.com/news/Niri-26.12-Released",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-30T11:37:08+00:00"
+  },
+  {
+   "title": "NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video",
+   "url": "https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-30T11:11:44+00:00"
+  },
+  {
+   "title": "Ceph Seeing As Much As 5x Read Bandwidth Improvement In Linux 7.5",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Ceph",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2026-12-30T10:57:32+00:00"
+  },
+  {
+   "title": "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
+   "url": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2026-12-30T10:41:00+00:00"
+  },
   {
    "title": "Many are queued, few are chosen in the scrap for public supercomputer time",
    "url": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
@@ -166,6 +642,13 @@
    "source": "Broadband Breakfast",
    "section": "internet",
    "date": "2026-12-29T22:20:20+00:00"
+  },
+  {
+   "title": "Google removing ‘Camera Coach’ from the Pixel 10 and 11 Camera",
+   "url": "https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2026-12-29T22:00:00+00:00"
   },
   {
    "title": "WhatsApp testing easier way to find recent photos, videos and links on iPhone",
@@ -1183,13 +1666,6 @@
    "date": "2026-12-28T14:01:00+00:00"
   },
   {
-   "title": "Wyze ‘Muscle Scale’ helps GLP-1 users track muscle vs fat loss for $120",
-   "url": "https://9to5google.com/2026/12/28/wyze-muscle-scale-glp-1-users/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-28T14:00:00+00:00"
-  },
-  {
    "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
    "url": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
    "source": "Dark Reading",
@@ -1197,11 +1673,11 @@
    "date": "2026-12-28T14:00:00+00:00"
   },
   {
-   "title": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
-   "url": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/",
-   "source": "9to5Mac",
+   "title": "Wyze ‘Muscle Scale’ helps GLP-1 users track muscle vs fat loss for $120",
+   "url": "https://9to5google.com/2026/12/28/wyze-muscle-scale-glp-1-users/",
+   "source": "9to5Google",
    "section": "apps",
-   "date": "2026-12-28T13:58:41+00:00"
+   "date": "2026-12-28T14:00:00+00:00"
   },
   {
    "title": "Is Cable One Done? NYSE Halts Trading as the ISP Faces Delisting from the Big Board",
@@ -1209,20 +1685,6 @@
    "source": "Broadband Breakfast",
    "section": "internet",
    "date": "2026-12-28T13:57:47+00:00"
-  },
-  {
-   "title": "Gemini Cryptanalysis Safeguards Block Using Google's AI to Break Widely Used Encryption",
-   "url": "https://www.ghacks.net/2026/12/28/gemini-cryptanalysis-safeguards-carbon-neon-encryption/",
-   "source": "gHacks Tech",
-   "section": "apps",
-   "date": "2026-12-28T13:46:57+00:00"
-  },
-  {
-   "title": "Vim Flaw Lets a Crafted Text File Run Commands the Moment It Opens in Terminal Vim",
-   "url": "https://www.ghacks.net/2026/12/28/vim-flaw-modeline-text-file-commands/",
-   "source": "gHacks Tech",
-   "section": "apps",
-   "date": "2026-12-28T13:39:16+00:00"
   },
   {
    "title": "Microsoft Teams now lets admins block custom file extensions",
@@ -1314,13 +1776,6 @@
    "source": "Broadband Breakfast",
    "section": "internet",
    "date": "2026-12-28T12:00:00+00:00"
-  },
-  {
-   "title": "PlayStation Privacy Policy Lets Sony Train AI on Player Data, and There Is No Opt-Out Setting",
-   "url": "https://www.ghacks.net/2026/12/28/playstation-privacy-policy-sony-ai-training/",
-   "source": "gHacks Tech",
-   "section": "apps",
-   "date": "2026-12-28T11:44:14+00:00"
   },
   {
    "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
@@ -1442,20 +1897,6 @@
    "date": "2026-12-28T03:04:29+00:00"
   },
   {
-   "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
-   "url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-28T02:39:52+00:00"
-  },
-  {
-   "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
-   "url": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-28T02:25:44+00:00"
-  },
-  {
    "title": "Dynatron J25 4U AMD SP7 Cooler Quick Look",
    "url": "https://www.servethehome.com/dynatron-j25-4u-amd-sp7-cooler-quick-look/",
    "source": "ServeTheHome",
@@ -1477,32 +1918,11 @@
    "date": "2026-12-27T22:34:26+00:00"
   },
   {
-   "title": "These are the first things I do when setting up a new Mac",
-   "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-27T22:31:57+00:00"
-  },
-  {
    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
    "source": "TechCrunch",
    "section": "ai",
    "date": "2026-12-27T22:15:00+00:00"
-  },
-  {
-   "title": "Tired of doomscrolling? Try these apps instead",
-   "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-   "source": "TechCrunch Apps",
-   "section": "apps",
-   "date": "2026-12-27T22:00:00+00:00"
-  },
-  {
-   "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
-   "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-27T21:11:54+00:00"
   },
   {
    "title": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
@@ -1517,13 +1937,6 @@
    "source": "TechCrunch",
    "section": "ai",
    "date": "2026-12-27T19:32:22+00:00"
-  },
-  {
-   "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
-   "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-27T18:35:44+00:00"
   },
   {
    "title": "Asia-Pacific ends 2026 on high cyber alert",
@@ -1547,32 +1960,11 @@
    "date": "2026-12-27T15:37:46+00:00"
   },
   {
-   "title": "Freenet 1.0 Launches as a Server-Free Web for Apps, but It Does Not Promise Anonymity",
-   "url": "https://www.ghacks.net/2026/12/27/freenet-1-0-decentralized-web-apps-anonymity/",
-   "source": "gHacks Tech",
-   "section": "apps",
-   "date": "2026-12-27T15:31:12+00:00"
-  },
-  {
-   "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-   "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-27T15:30:32+00:00"
-  },
-  {
    "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
    "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
    "source": "The Register Networks",
    "section": "networking",
    "date": "2026-12-27T14:28:00+00:00"
-  },
-  {
-   "title": "Android’s 2026 wasn’t all bad, as easy as it is to feel that way",
-   "url": "https://9to5google.com/2026/12/27/android-2026-year-in-review/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-27T14:00:00+00:00"
   },
   {
    "title": "APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls",
@@ -1589,39 +1981,11 @@
    "date": "2026-12-27T13:17:55+00:00"
   },
   {
-   "title": "WhatsApp Post-Quantum Encryption Reaches One-to-One Chats as Meta Targets the End of 2027",
-   "url": "https://www.ghacks.net/2026/12/27/whatsapp-post-quantum-encryption-meta-2027/",
-   "source": "gHacks Tech",
-   "section": "apps",
-   "date": "2026-12-27T13:06:34+00:00"
-  },
-  {
    "title": "How a Soviet Satellite Led the Pentagon to Fund the Internet’s Predecessor",
    "url": "https://broadbandbreakfast.com/how-a-soviet-satellite-led-the-pentagon-to-fund-the-internets-predecessor/",
    "source": "Broadband Breakfast",
    "section": "internet",
    "date": "2026-12-27T13:00:00+00:00"
-  },
-  {
-   "title": "Windows SMB Flaw ADV260003 Lets Attackers Forge Signed File Traffic, and Microsoft Has No Patch Yet",
-   "url": "https://www.ghacks.net/2026/12/27/windows-smb-signing-flaw-adv260003/",
-   "source": "gHacks Tech",
-   "section": "apps",
-   "date": "2026-12-27T12:31:12+00:00"
-  },
-  {
-   "title": "Walmart adds Google Pay in apps following tap-to-pay rollout in stores",
-   "url": "https://9to5google.com/2026/12/27/walmart-adds-google-pay-in-apps-following-tap-to-pay-rollout-in-stores/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-27T12:00:00+00:00"
-  },
-  {
-   "title": "OpenGOAL Jak X Beta Puts the PS2 Combat Racer on PC With Offline Modes and Split-Screen",
-   "url": "https://www.ghacks.net/2026/12/27/opengoal-jak-x-beta-pc-port-split-screen/",
-   "source": "gHacks Tech",
-   "section": "apps",
-   "date": "2026-12-27T11:52:34+00:00"
   },
   {
    "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
@@ -1659,27 +2023,6 @@
    "date": "2026-12-27T11:00:46+00:00"
   },
   {
-   "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
-   "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-27T04:47:59+00:00"
-  },
-  {
-   "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
-   "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-27T02:12:34+00:00"
-  },
-  {
-   "title": "Galaxy S27 Ultra leak hints at iPhone 18 Pro-like colors, February launch [Gallery]",
-   "url": "https://9to5google.com/2026/12/26/samsung-galaxy-s27-ultra-colors-leak/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-27T02:05:00+00:00"
-  },
-  {
    "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
    "url": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
    "source": "Phoronix",
@@ -1694,32 +2037,11 @@
    "date": "2026-12-26T23:11:06+00:00"
   },
   {
-   "title": "Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday]",
-   "url": "https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-26T22:52:00+00:00"
-  },
-  {
-   "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
-   "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-26T21:45:50+00:00"
-  },
-  {
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
    "source": "TechCrunch",
    "section": "ai",
    "date": "2026-12-26T21:30:32+00:00"
-  },
-  {
-   "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
-   "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-26T20:30:00+00:00"
   },
   {
    "title": "NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5",
@@ -1729,25 +2051,11 @@
    "date": "2026-12-26T19:55:00+00:00"
   },
   {
-   "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
-   "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-26T18:53:27+00:00"
-  },
-  {
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
    "source": "TechCrunch",
    "section": "ai",
    "date": "2026-12-26T18:25:12+00:00"
-  },
-  {
-   "title": "You should 100% change these Android settings right now [Video]",
-   "url": "https://9to5google.com/2026/12/26/you-should-100-change-these-android-settings-right-now-video/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-26T17:00:00+00:00"
   },
   {
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -2016,13 +2324,6 @@
    "date": "2026-12-25T06:09:38+00:00"
   },
   {
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-25T05:46:28+00:00"
-  },
-  {
    "title": "Distrobox 2.0 Released Following Rewrite In Go",
    "url": "https://www.phoronix.com/news/Distrobox-2.0-Released",
    "source": "Phoronix",
@@ -2057,13 +2358,6 @@
    "source": "Phoronix",
    "section": "servers",
    "date": "2026-12-24T20:50:00+00:00"
-  },
-  {
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "source": "BleepingComputer",
-   "section": "security",
-   "date": "2026-12-24T20:35:45+00:00"
   },
   {
    "title": "Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards",
@@ -2115,13 +2409,6 @@
    "date": "2026-12-24T16:48:25+00:00"
   },
   {
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-24T16:02:30+00:00"
-  },
-  {
    "title": "Why tech made us feel insane this year",
    "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
    "source": "TechCrunch",
@@ -2158,61 +2445,11 @@
    "date": "2026-12-24T14:39:00+00:00"
   },
   {
-   "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
-   "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-24T14:30:00+00:00"
-  },
-  {
    "title": "Rust 1.101 Released With Per-Function Configurable Optimizations",
    "url": "https://www.phoronix.com/news/Rust-1.101",
    "source": "Phoronix",
    "section": "servers",
    "date": "2026-12-24T14:25:48+00:00"
-  },
-  {
-   "title": "AMD Explores Upstreaming HIPIFY Into LLVM",
-   "url": "https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-24T14:11:22+00:00"
-  },
-  {
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-24T14:09:37+00:00"
-  },
-  {
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-24T14:06:20+00:00"
-  },
-  {
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-   "source": "BleepingComputer",
-   "section": "security",
-   "date": "2026-12-24T14:00:43+00:00"
-  },
-  {
-   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-   "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
-   "source": "Dark Reading",
-   "section": "security",
-   "date": "2026-12-24T14:00:33+00:00",
-   "ar": "الذكاء الاصطناعي يكشف ثغرات أكثر، وشركات التأمين تناقش مخاطر الاختراق"
-  },
-  {
-   "title": "Linux 7.5 Lands Improvement For File Deduplication Tools",
-   "url": "https://www.phoronix.com/news/Linux-7.5-File-Dedupe",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-24T13:50:36+00:00"
   },
   {
    "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
@@ -2229,21 +2466,6 @@
    "date": "2026-12-24T13:18:16+00:00"
   },
   {
-   "title": "Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel",
-   "url": "https://www.phoronix.com/news/Mediated-vGPU-Driver-No",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-24T13:03:59+00:00"
-  },
-  {
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "source": "BleepingComputer",
-   "section": "security",
-   "date": "2026-12-24T13:02:50+00:00",
-   "ar": "هجمات يوم صفر بمساعدة الذكاء الاصطناعي تستهدف خوادم PaperCut NG وMF"
-  },
-  {
    "title": "Bell Patents the Telephone Days Before His First Call",
    "url": "https://broadbandbreakfast.com/bell-patents-the-telephone-days-before-his-first-call/",
    "source": "Broadband Breakfast",
@@ -2258,20 +2480,6 @@
    "date": "2026-12-24T12:39:00+00:00"
   },
   {
-   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-   "source": "SecurityWeek",
-   "section": "security",
-   "date": "2026-12-24T12:34:14+00:00"
-  },
-  {
-   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-   "source": "SecurityWeek",
-   "section": "security",
-   "date": "2026-12-24T12:25:47+00:00"
-  },
-  {
    "title": "The rules of the internet are made by people who show up. You should show up",
    "url": "https://www.theregister.com/networks/2026/12/24/the-rules-of-the-internet-are-made-by-people-who-show-up-you-should-show-up/5317200",
    "source": "The Register Networks",
@@ -2279,60 +2487,11 @@
    "date": "2026-12-24T11:18:00+00:00"
   },
   {
-   "title": "Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic",
-   "url": "https://www.phoronix.com/news/Linux-7.5-SPI",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-24T11:12:57+00:00"
-  },
-  {
-   "title": "Mold 3.1 High Speed Linker Now Supports macOS & Windows With Very Fast Results",
-   "url": "https://www.phoronix.com/news/Mold-3.1-Linker",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-24T10:59:11+00:00"
-  },
-  {
-   "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
-   "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-24T10:57:00+00:00"
-  },
-  {
    "title": "Palo Alto Networks to buy Terra Security to add AI-driven attack testing to Cortex",
    "url": "https://www.networkworld.com/article/4265166/palo-alto-networks-to-buy-terra-security-to-add-ai-driven-attack-testing-to-cortex-2.html",
    "source": "Network World",
    "section": "networking",
    "date": "2026-12-24T10:52:26+00:00"
-  },
-  {
-   "title": "Linux 7.5 Power Supply Code Introduces Liquid Detection",
-   "url": "https://www.phoronix.com/news/Linux-Power-Liquid-Detection",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-24T10:51:01+00:00"
-  },
-  {
-   "title": "Megaspeed to face criminal charges in Singapore - report",
-   "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-24T10:51:00+00:00"
-  },
-  {
-   "title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
-   "url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-24T10:47:00+00:00"
-  },
-  {
-   "title": "Out now: The End of Year Supplement 2026",
-   "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-24T10:41:00+00:00"
   },
   {
    "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
@@ -2362,13 +2521,6 @@
    "source": "The Register Networks",
    "section": "networking",
    "date": "2026-12-24T09:30:00+00:00"
-  },
-  {
-   "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
-   "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand/",
-   "source": "DataCenterDynamics",
-   "section": "servers",
-   "date": "2026-12-24T09:23:00+00:00"
   },
   {
    "title": "Starlink, Modems and Governance: Esther Dyson and Christopher Yoo on ‘The 12 Days of Broadband History’",
@@ -2830,17 +2982,17 @@
    "date": "2026-12-22T15:45:15+00:00"
   },
   {
-   "title": "Are we in the middle of the next crypto war?",
-   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "source": "TechCrunch",
-   "section": "ai",
-   "date": "2026-12-22T15:00:00+00:00"
-  },
-  {
    "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
    "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
    "source": "The Register Networks",
    "section": "networking",
+   "date": "2026-12-22T15:00:00+00:00"
+  },
+  {
+   "title": "Are we in the middle of the next crypto war?",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "source": "TechCrunch",
+   "section": "ai",
    "date": "2026-12-22T15:00:00+00:00"
   },
   {
@@ -3009,20 +3161,6 @@
    "ar": "لماذا يستشعر علماء الأحياء لحظة حساب قادمة مع الذكاء الاصطناعي"
   },
   {
-   "title": "Linux 7.4 boosts TCP performance and advances network hardware offload",
-   "url": "https://www.networkworld.com/article/4262743/linux-7-4-boosts-tcp-performance-and-advances-network-hardware-offload.html",
-   "source": "Network World",
-   "section": "networking",
-   "date": "2026-12-21T19:23:48+00:00"
-  },
-  {
-   "title": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-21T19:22:25+00:00"
-  },
-  {
    "title": "Another AI employee leaves Google over frontier pacing concerns",
    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
    "source": "TechCrunch",
@@ -3052,13 +3190,6 @@
    "date": "2026-12-21T17:42:29+00:00"
   },
   {
-   "title": "In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search",
-   "url": "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-21T17:33:00+00:00"
-  },
-  {
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
    "source": "Hugging Face",
@@ -3067,47 +3198,12 @@
    "ar": "من التعليمات إلى الفعل: تحكم الوكلاء بالروبوت Microduck في Isaac Sim وJetson Orin Nano"
   },
   {
-   "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
-   "url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-21T16:31:00+00:00"
-  },
-  {
    "title": "70 of our most helpful tips and prompts of 2026",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
    "source": "Google",
    "section": "ai",
    "date": "2026-12-21T16:00:00+00:00",
    "ar": "70 نصيحة من أكثر نصائح Google فائدة في 2026"
-  },
-  {
-   "title": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
-   "url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-21T16:00:00+00:00"
-  },
-  {
-   "title": "Failed December update install? Microsoft suggests the nuclear option: reinstall Windows",
-   "url": "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-21T15:39:00+00:00"
-  },
-  {
-   "title": "Conflicting network data threatens NetSecOps success",
-   "url": "https://www.networkworld.com/article/4261983/conflicting-network-data-threatens-netsecops-success.html",
-   "source": "Network World",
-   "section": "networking",
-   "date": "2026-12-21T14:51:46+00:00"
-  },
-  {
-   "title": "Royal College of Surgeons scrubs IT systems after cyberattack",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/21/royal-college-of-surgeons-scrubs-it-systems-after-cyberattack/5317923",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-21T14:28:00+00:00"
   },
   {
    "title": "Introducing OpenAI Voyager",
@@ -3123,27 +3219,6 @@
    "source": "Cloudflare Blog",
    "section": "internet",
    "date": "2026-12-21T14:00:00+00:00"
-  },
-  {
-   "title": "ESA BepiColombo suffers sunshield attachment issues",
-   "url": "https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-21T13:35:00+00:00"
-  },
-  {
-   "title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-21T12:32:00+00:00"
-  },
-  {
-   "title": "Security testing tripped Azure during mid-December Microsoft outages",
-   "url": "https://www.networkworld.com/article/4263820/security-testing-tripped-azure-during-mid-december-microsoft-outages-2.html",
-   "source": "Network World",
-   "section": "networking",
-   "date": "2026-12-21T12:26:51+00:00"
   },
   {
    "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -3642,74 +3717,18 @@
    "date": "2026-12-14T00:00:00+00:00"
   },
   {
-   "title": "Introducing GPT‑6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "source": "OpenAI",
-   "section": "ai",
-   "date": "2026-12-11T19:00:00+00:00"
-  },
-  {
    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
    "url": "https://blog.cloudflare.com/pq-your-domain/",
    "source": "Cloudflare Blog",
    "section": "internet",
    "date": "2026-12-11T15:59:41+00:00"
-  },
-  {
-   "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-   "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-   "source": "Cloudflare Blog",
-   "section": "internet",
-   "date": "2026-12-11T14:00:00+00:00"
-  },
-  {
-   "title": "Almost 30 years since Tonga’s first ping",
-   "url": "https://blog.apnic.net/2026/12/11/almost-30-years-since-tongas-first-ping/",
-   "source": "APNIC Blog",
-   "section": "internet",
-   "date": "2026-12-11T03:15:13+00:00"
-  },
-  {
-   "title": "What we learned from scaling Git to 40 million repos in 3 months",
-   "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-   "source": "Cloudflare Blog",
-   "section": "internet",
-   "date": "2026-12-10T14:02:57+00:00"
-  },
-  {
-   "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-   "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-   "source": "Cloudflare Blog",
-   "section": "internet",
-   "date": "2026-12-10T14:00:00+00:00"
-  },
-  {
-   "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
-   "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-   "source": "Cloudflare Blog",
-   "section": "internet",
-   "date": "2026-12-10T10:00:00+00:00"
-  },
-  {
-   "title": "[Podcast] Rolling the root key: What happened",
-   "url": "https://blog.apnic.net/2026/12/10/podcast-rolling-the-root-key-what-happened/",
-   "source": "APNIC Blog",
-   "section": "internet",
-   "date": "2026-12-10T05:36:24+00:00"
-  },
-  {
-   "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-   "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-   "source": "Cloudflare Blog",
-   "section": "internet",
-   "date": "2026-12-09T20:27:24+00:00"
   }
  ],
  "repos": [
   {
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 47356,
+   "stars": 47688,
    "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "language": "Python",
    "created": "2026-12-15T00:03:35Z",
@@ -3718,7 +3737,7 @@
   {
    "name": "wrong-nebula/sculta",
    "url": "https://github.com/wrong-nebula/sculta",
-   "stars": 42200,
+   "stars": 42458,
    "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
    "language": "Rust",
    "created": "2026-12-02T18:09:07Z"
@@ -3726,7 +3745,7 @@
   {
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
-   "stars": 10053,
+   "stars": 10094,
    "about": "Game-Anything: Play Games. Learn Anything",
    "language": "JavaScript",
    "created": "2026-12-06T05:12:35Z",
@@ -3735,7 +3754,7 @@
   {
    "name": "future-agi/omega",
    "url": "https://github.com/future-agi/omega",
-   "stars": 7903,
+   "stars": 8151,
    "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
    "language": "TypeScript",
    "created": "2026-12-10T07:24:56Z"
@@ -3743,7 +3762,7 @@
   {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "stars": 5081,
+   "stars": 5203,
    "about": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
    "language": "Python",
    "created": "2026-12-18T20:56:48Z"
@@ -3751,7 +3770,7 @@
   {
    "name": "NVlabs/nanolize",
    "url": "https://github.com/NVlabs/nanolize",
-   "stars": 4563,
+   "stars": 4629,
    "about": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
    "language": "Python",
    "created": "2026-12-04T16:03:58Z",
@@ -3760,7 +3779,7 @@
   {
    "name": "stencil-hq/tern",
    "url": "https://github.com/stencil-hq/tern",
-   "stars": 3579,
+   "stars": 3605,
    "about": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
    "language": "Rust",
    "created": "2026-12-08T23:15:03Z"
@@ -3768,7 +3787,7 @@
   {
    "name": "erkamyaman/sleepytoken",
    "url": "https://github.com/erkamyaman/sleepytoken",
-   "stars": 2969,
+   "stars": 2982,
    "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
    "language": "Rust",
    "created": "2026-12-08T11:07:44Z",
@@ -3777,34 +3796,34 @@
   {
    "name": "nexu-io/opentv",
    "url": "https://github.com/nexu-io/opentv",
-   "stars": 2907,
+   "stars": 2924,
    "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
    "language": "TypeScript",
    "created": "2026-12-14T16:35:31Z"
   },
   {
-   "name": "andrew-babo/gflow4ai",
-   "url": "https://github.com/andrew-babo/gflow4ai",
-   "stars": 2123,
-   "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-   "language": "TypeScript",
-   "created": "2026-12-29T09:47:29Z"
-  },
-  {
    "name": "mirabase/mirabase",
    "url": "https://github.com/mirabase/mirabase",
-   "stars": 2110,
+   "stars": 2139,
    "about": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. O",
    "language": "TypeScript",
    "created": "2026-12-07T09:34:39Z"
   },
   {
-   "name": "superdesk-one/superdesk",
-   "url": "https://github.com/superdesk-one/superdesk",
-   "stars": 2048,
-   "about": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents.",
-   "language": "",
-   "created": "2026-12-20T10:29:22Z"
+   "name": "andrew-babo/gflow4ai",
+   "url": "https://github.com/andrew-babo/gflow4ai",
+   "stars": 2121,
+   "about": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+   "language": "TypeScript",
+   "created": "2026-12-29T09:47:29Z"
+  },
+  {
+   "name": "thom-heinrich/piratecontextprotocol",
+   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+   "stars": 2079,
+   "about": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything",
+   "language": "Python",
+   "created": "2026-12-20T12:23:43Z"
   }
  ],
  "releases": [
