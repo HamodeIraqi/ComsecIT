@@ -1,11 +1,105 @@
 {
- "updated": "2026-12-31T21:26:42+00:00",
- "problems": [],
+ "updated": "2027-01-01T10:58:39+00:00",
+ "problems": [
+  "Packet Pushers",
+  "Industry Analysts"
+ ],
  "health": {
-  "sources_ok": 29,
+  "sources_ok": 27,
   "sources_total": 29
  },
  "news": [
+  {
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2027-01-01T10:32:44+00:00"
+  },
+  {
+   "title": "The rise of the alt AI accelerators",
+   "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2027-01-01T09:14:00+00:00"
+  },
+  {
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2027-01-01T07:02:29+00:00"
+  },
+  {
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2027-01-01T06:54:38+00:00"
+  },
+  {
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2027-01-01T05:47:13+00:00"
+  },
+  {
+   "title": "STH Q4 2026 Letter from the Editor Everything is Different",
+   "url": "https://www.servethehome.com/sth-q4-2026-letter-from-the-editor-everything-is-different/",
+   "source": "ServeTheHome",
+   "section": "servers",
+   "date": "2027-01-01T03:58:25+00:00"
+  },
+  {
+   "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+   "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2027-01-01T03:55:00+00:00"
+  },
+  {
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2027-01-01T02:03:26+00:00"
+  },
+  {
+   "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2027-01-01T00:48:02+00:00"
+  },
+  {
+   "title": "US to set 15% tariff on refined copper imports",
+   "url": "https://www.datacenterdynamics.com/en/news/us-to-set-15-tariff-on-refined-copper-imports/",
+   "source": "DataCenterDynamics",
+   "section": "servers",
+   "date": "2026-12-31T22:30:31+00:00"
+  },
+  {
+   "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
+   "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-31T22:27:26+00:00"
+  },
+  {
+   "title": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]",
+   "url": "https://9to5mac.com/2026/12/31/homepod-mini-2-default-mac-speaker-low-latency-troubleshooting-help-5-ghz-6-ghz-airplay-direct/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-31T22:22:02+00:00"
+  },
+  {
+   "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
+   "url": "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2026-12-31T22:05:48+00:00"
+  },
   {
    "title": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete",
    "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/",
@@ -732,7 +826,7 @@
    "url": "https://www.networkworld.com/article/4265725/quantum-safe-encryption-deadlines-move-to-2027-some-as-early-as-march.html",
    "source": "Network World",
    "section": "networking",
-   "date": "2026-12-30T16:34:09+00:00"
+   "date": "2026-12-30T16:33:20+00:00"
   },
   {
    "title": "Princess Cruises phishing emails use real customer booking data",
@@ -1701,13 +1795,6 @@
    "date": "2026-12-29T11:11:02+00:00"
   },
   {
-   "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins",
-   "url": "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-29T11:00:00+00:00"
-  },
-  {
    "title": "Con Kolivas Posts New MuQSS Scheduler Patches For The Linux Kernel",
    "url": "https://www.phoronix.com/news/MuQSS-Linux-7.4-ck2",
    "source": "Phoronix",
@@ -1862,13 +1949,6 @@
    "date": "2026-12-29T01:28:51+00:00"
   },
   {
-   "title": "What’s new in Android’s December 2026 Google System Updates",
-   "url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-29T01:21:00+00:00"
-  },
-  {
    "title": "Japan suspends some online services after My Number Portal breach",
    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
    "source": "BleepingComputer",
@@ -1888,13 +1968,6 @@
    "source": "TechCrunch",
    "section": "ai",
    "date": "2026-12-28T22:30:28+00:00"
-  },
-  {
-   "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
-   "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-28T22:15:19+00:00"
   },
   {
    "title": "Anthropic under fire for hoovering up metadata on Claude users",
@@ -2247,13 +2320,6 @@
    "date": "2026-12-28T09:57:23+00:00"
   },
   {
-   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-   "source": "SecurityWeek",
-   "section": "security",
-   "date": "2026-12-28T09:04:53+00:00"
-  },
-  {
    "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
    "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
    "source": "The Register Networks",
@@ -2266,34 +2332,6 @@
    "source": "DataCenterDynamics",
    "section": "servers",
    "date": "2026-12-28T08:01:07+00:00"
-  },
-  {
-   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
-   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
-   "source": "SecurityWeek",
-   "section": "security",
-   "date": "2026-12-28T07:50:08+00:00"
-  },
-  {
-   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-   "source": "SecurityWeek",
-   "section": "security",
-   "date": "2026-12-28T07:27:09+00:00"
-  },
-  {
-   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-   "source": "The Hacker News",
-   "section": "security",
-   "date": "2026-12-28T05:46:55+00:00"
-  },
-  {
-   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
-   "source": "SecurityWeek",
-   "section": "security",
-   "date": "2026-12-28T05:41:08+00:00"
   },
   {
    "title": "Dynatron J25 4U AMD SP7 Cooler Quick Look",
@@ -2539,27 +2577,6 @@
    "source": "TechCrunch",
    "section": "ai",
    "date": "2026-12-25T23:25:29+00:00"
-  },
-  {
-   "title": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
-   "url": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-25T20:45:15+00:00"
-  },
-  {
-   "title": "AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5",
-   "url": "https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-25T18:35:51+00:00"
-  },
-  {
-   "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks",
-   "url": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-25T15:28:00+00:00"
   },
   {
    "title": "Marconi Claims the First Wireless Signal Across the Atlantic",
@@ -3178,20 +3195,6 @@
    "date": "2026-12-22T15:00:00+00:00"
   },
   {
-   "title": "Italy probes Google and Microsoft over moving subscription goalposts",
-   "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-22T14:16:13+00:00"
-  },
-  {
-   "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-22T13:30:00+00:00"
-  },
-  {
    "title": "Happy Holidays from Printing Impressions",
    "url": "https://www.piworld.com/article/happy-holidays-from-printing-impressions/",
    "source": "Printing Impressions",
@@ -3749,24 +3752,16 @@
   {
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 48250,
+   "stars": 48474,
    "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "language": "Python",
    "created": "2026-12-15T00:03:35Z",
    "ar": "وكيل صوتي يتحكم بشاشة macOS ويعمل مع أي نموذج"
   },
   {
-   "name": "wrong-nebula/sculta",
-   "url": "https://github.com/wrong-nebula/sculta",
-   "stars": 43062,
-   "about": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "language": "Rust",
-   "created": "2026-12-02T18:09:07Z"
-  },
-  {
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
-   "stars": 10192,
+   "stars": 10237,
    "about": "Game-Anything: Play Games. Learn Anything",
    "language": "JavaScript",
    "created": "2026-12-06T05:12:35Z",
@@ -3775,7 +3770,7 @@
   {
    "name": "future-agi/omega",
    "url": "https://github.com/future-agi/omega",
-   "stars": 8440,
+   "stars": 8500,
    "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
    "language": "TypeScript",
    "created": "2026-12-10T07:24:56Z"
@@ -3783,7 +3778,7 @@
   {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "stars": 5420,
+   "stars": 5478,
    "about": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
    "language": "Python",
    "created": "2026-12-18T20:56:48Z"
@@ -3791,7 +3786,7 @@
   {
    "name": "NVlabs/nanolize",
    "url": "https://github.com/NVlabs/nanolize",
-   "stars": 4733,
+   "stars": 4775,
    "about": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
    "language": "Python",
    "created": "2026-12-04T16:03:58Z",
@@ -3800,7 +3795,7 @@
   {
    "name": "DeadInternetStudios/wet-pixels",
    "url": "https://github.com/DeadInternetStudios/wet-pixels",
-   "stars": 3736,
+   "stars": 4510,
    "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
    "language": "Python",
    "created": "2026-12-30T17:21:59Z"
@@ -3808,7 +3803,7 @@
   {
    "name": "stencil-hq/tern",
    "url": "https://github.com/stencil-hq/tern",
-   "stars": 3655,
+   "stars": 3675,
    "about": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
    "language": "Rust",
    "created": "2026-12-08T23:15:03Z"
@@ -3816,7 +3811,7 @@
   {
    "name": "erkamyaman/sleepytoken",
    "url": "https://github.com/erkamyaman/sleepytoken",
-   "stars": 3024,
+   "stars": 3042,
    "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
    "language": "Rust",
    "created": "2026-12-08T11:07:44Z",
@@ -3825,7 +3820,7 @@
   {
    "name": "nexu-io/opentv",
    "url": "https://github.com/nexu-io/opentv",
-   "stars": 2979,
+   "stars": 2994,
    "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
    "language": "TypeScript",
    "created": "2026-12-14T16:35:31Z"
@@ -3833,15 +3828,23 @@
   {
    "name": "mirabase/mirabase",
    "url": "https://github.com/mirabase/mirabase",
-   "stars": 2207,
+   "stars": 2250,
    "about": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. O",
    "language": "TypeScript",
    "created": "2026-12-07T09:34:39Z"
   },
   {
+   "name": "pingdotgg/t3os",
+   "url": "https://github.com/pingdotgg/t3os",
+   "stars": 2246,
+   "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+   "language": "Python",
+   "created": "2026-12-21T09:14:37Z"
+  },
+  {
    "name": "thom-heinrich/piratecontextprotocol",
    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-   "stars": 2162,
+   "stars": 2203,
    "about": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything",
    "language": "Python",
    "created": "2026-12-20T12:23:43Z"
