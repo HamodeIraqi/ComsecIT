@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:43:31+00:00",
+ "updated": "2027-01-02T10:15:51+00:00",
  "problems": [],
  "health": {
   "sources_ok": 29,
@@ -7,11 +7,74 @@
  },
  "news": [
   {
+   "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+   "url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+   "source": "The Register Networks",
+   "section": "networking",
+   "date": "2027-01-02T10:15:00+00:00"
+  },
+  {
+   "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
+   "url": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2027-01-02T04:32:46+00:00"
+  },
+  {
+   "title": "China Calls for Strict Controls on AI to Curb 'Extreme Risks' in New Draft Law",
+   "url": "https://broadbandbreakfast.com/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/",
+   "source": "Broadband Breakfast",
+   "section": "internet",
+   "date": "2027-01-02T02:44:58+00:00"
+  },
+  {
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "source": "The Hacker News",
+   "section": "security",
+   "date": "2027-01-02T01:52:58+00:00"
+  },
+  {
+   "title": "Steam On Linux Ends 2026 With 4.4% Marketshare",
+   "url": "https://www.phoronix.com/news/Steam-Survey-December-2026",
+   "source": "Phoronix",
+   "section": "servers",
+   "date": "2027-01-02T00:25:26+00:00"
+  },
+  {
+   "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
+   "url": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/",
+   "source": "9to5Mac",
+   "section": "apps",
+   "date": "2027-01-01T23:35:10+00:00"
+  },
+  {
+   "title": "Google Antigravity kicks off 2027 with Gemini quota reset",
+   "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2027-01-01T23:13:16+00:00"
+  },
+  {
+   "title": "JetKVM Mini Wired Quick Look",
+   "url": "https://www.servethehome.com/jetkvm-mini-wired-quick-look/",
+   "source": "ServeTheHome",
+   "section": "servers",
+   "date": "2027-01-01T22:34:47+00:00"
+  },
+  {
    "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
    "url": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
    "source": "Phoronix",
    "section": "servers",
    "date": "2027-01-01T20:48:16+00:00"
+  },
+  {
+   "title": "Google botched the Pixel HiLight launch, but potential remains",
+   "url": "https://9to5google.com/2027/01/01/pixel-hilight-potential/",
+   "source": "9to5Google",
+   "section": "apps",
+   "date": "2027-01-01T20:00:00+00:00"
   },
   {
    "title": "HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out",
@@ -784,7 +847,7 @@
    "date": "2026-12-31T01:09:00+00:00"
   },
   {
-   "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+   "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts [U]",
    "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
    "source": "9to5Mac",
    "section": "apps",
@@ -1617,34 +1680,6 @@
    "date": "2026-12-29T17:58:28+00:00"
   },
   {
-   "title": "Samsung’s latest Galaxy Buds Pro update introduces hearing aid support",
-   "url": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-29T17:10:00+00:00"
-  },
-  {
-   "title": "Hands-on: This MagSafe accessory optimizes the way you charge your iPhone [Video]",
-   "url": "https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video/",
-   "source": "9to5Mac",
-   "section": "apps",
-   "date": "2026-12-29T17:03:22+00:00"
-  },
-  {
-   "title": "Pixel Watch 5 long-term review: Maybe this ain’t for me anymore [Video]",
-   "url": "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-29T17:00:00+00:00"
-  },
-  {
-   "title": "Fitbit Air is already tracking your breathing quality stats ahead of Google Health support",
-   "url": "https://9to5google.com/2026/12/29/fitbit-air-breathing-quality-stats/",
-   "source": "9to5Google",
-   "section": "apps",
-   "date": "2026-12-29T16:55:00+00:00"
-  },
-  {
    "title": "Wyoming declares state of emergency after flood of cyberattacks",
    "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
    "source": "BleepingComputer",
@@ -2317,13 +2352,6 @@
    "date": "2026-12-28T12:26:50+00:00"
   },
   {
-   "title": "Academic publishing giant Springer Nature hit by cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-   "source": "BleepingComputer",
-   "section": "security",
-   "date": "2026-12-28T12:23:41+00:00"
-  },
-  {
    "title": "Future-Ready Credentials: Designing for Today’s Needs While Preparing for Tomorrow’s Identity Strategy",
    "url": "https://industryanalysts.com/future-ready-credentials-identity-strategy-hid/",
    "source": "Industry Analysts",
@@ -2546,20 +2574,6 @@
    "source": "ServeTheHome",
    "section": "servers",
    "date": "2026-12-26T15:34:48+00:00"
-  },
-  {
-   "title": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
-   "url": "https://www.phoronix.com/review/omarchy-snapdragon-x2",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-26T14:39:09+00:00"
-  },
-  {
-   "title": "Linux 7.5 Crypto Improvements For Modern Intel & AMD CPUs",
-   "url": "https://www.phoronix.com/news/Linux-7.5-Crypto",
-   "source": "Phoronix",
-   "section": "servers",
-   "date": "2026-12-26T13:16:51+00:00"
   },
   {
    "title": "Congress Makes the Public Interest a Condition of Broadcasting",
@@ -3185,13 +3199,6 @@
    "date": "2026-12-22T16:05:00+00:00"
   },
   {
-   "title": "Memory-centric design helps AI data centers work smarter, not harder",
-   "url": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
-   "source": "The Register Networks",
-   "section": "networking",
-   "date": "2026-12-22T16:00:00+00:00"
-  },
-  {
    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
    "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
    "source": "TechCrunch",
@@ -3570,13 +3577,6 @@
    "date": "2026-12-16T16:00:00+00:00"
   },
   {
-   "title": "How Safe Are Our Organisations from US Sanctions?",
-   "url": "https://labs.ripe.net/author/timo-hilbrink/how-safe-are-our-organisations-from-us-sanctions/",
-   "source": "RIPE Labs",
-   "section": "internet",
-   "date": "2026-12-16T14:52:52+00:00"
-  },
-  {
    "title": "Bots have taken over the internet. The data confirms it",
    "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
    "source": "MIT Tech Review",
@@ -3749,7 +3749,7 @@
   {
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 48716,
+   "stars": 48970,
    "about": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "language": "Python",
    "created": "2026-12-15T00:03:35Z",
@@ -3758,7 +3758,7 @@
   {
    "name": "HKUDS/Game-Anything",
    "url": "https://github.com/HKUDS/Game-Anything",
-   "stars": 10287,
+   "stars": 10328,
    "about": "Game-Anything: Play Games. Learn Anything",
    "language": "JavaScript",
    "created": "2026-12-06T05:12:35Z",
@@ -3767,7 +3767,7 @@
   {
    "name": "future-agi/omega",
    "url": "https://github.com/future-agi/omega",
-   "stars": 8624,
+   "stars": 8740,
    "about": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
    "language": "TypeScript",
    "created": "2026-12-10T07:24:56Z"
@@ -3775,7 +3775,7 @@
   {
    "name": "Bndrwe/bob",
    "url": "https://github.com/Bndrwe/bob",
-   "stars": 5677,
+   "stars": 5831,
    "about": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
    "language": "Python",
    "created": "2026-12-18T20:56:48Z"
@@ -3783,7 +3783,7 @@
   {
    "name": "DeadInternetStudios/wet-pixels",
    "url": "https://github.com/DeadInternetStudios/wet-pixels",
-   "stars": 5151,
+   "stars": 5711,
    "about": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
    "language": "Python",
    "created": "2026-12-30T17:21:59Z"
@@ -3791,7 +3791,7 @@
   {
    "name": "NVlabs/nanolize",
    "url": "https://github.com/NVlabs/nanolize",
-   "stars": 4845,
+   "stars": 4967,
    "about": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
    "language": "Python",
    "created": "2026-12-04T16:03:58Z",
@@ -3800,7 +3800,7 @@
   {
    "name": "stencil-hq/tern",
    "url": "https://github.com/stencil-hq/tern",
-   "stars": 3693,
+   "stars": 3717,
    "about": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
    "language": "Rust",
    "created": "2026-12-08T23:15:03Z"
@@ -3808,7 +3808,7 @@
   {
    "name": "erkamyaman/sleepytoken",
    "url": "https://github.com/erkamyaman/sleepytoken",
-   "stars": 3061,
+   "stars": 3081,
    "about": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
    "language": "Rust",
    "created": "2026-12-08T11:07:44Z",
@@ -3817,15 +3817,23 @@
   {
    "name": "nexu-io/opentv",
    "url": "https://github.com/nexu-io/opentv",
-   "stars": 3012,
+   "stars": 3032,
    "about": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
    "language": "TypeScript",
    "created": "2026-12-14T16:35:31Z"
   },
   {
+   "name": "colombo-77/Trapman",
+   "url": "https://github.com/colombo-77/Trapman",
+   "stars": 2797,
+   "about": "Endless honeypot maze for AI attack agents",
+   "language": "JavaScript",
+   "created": "2026-12-28T20:59:58Z"
+  },
+  {
    "name": "pingdotgg/t3os",
    "url": "https://github.com/pingdotgg/t3os",
-   "stars": 2352,
+   "stars": 2411,
    "about": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
    "language": "Python",
    "created": "2026-12-21T09:14:37Z"
@@ -3833,18 +3841,10 @@
   {
    "name": "mirabase/mirabase",
    "url": "https://github.com/mirabase/mirabase",
-   "stars": 2286,
+   "stars": 2335,
    "about": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. O",
    "language": "TypeScript",
    "created": "2026-12-07T09:34:39Z"
-  },
-  {
-   "name": "thom-heinrich/piratecontextprotocol",
-   "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-   "stars": 2253,
-   "about": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything",
-   "language": "Python",
-   "created": "2026-12-20T12:23:43Z"
   }
  ],
  "releases": [
